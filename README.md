@@ -52,3 +52,5 @@ python3 tools/collatz.py --self-test
 ```
 
 標準ライブラリだけで動きます。
+
+記録更新の流れは [RECORDS.md](RECORDS.md) を参照してください。
