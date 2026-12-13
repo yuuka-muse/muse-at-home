@@ -1,0 +1,354 @@
+{
+  "task": "collatz-max-steps",
+  "definition": {
+    "step": "even: n/2; odd: 3n+1; count transitions to reach 1",
+    "tie": "smaller n",
+    "block_size": 50000,
+    "block_hash": "SHA-256 of lines 'n:steps' joined by newline, no trailing newline",
+    "commitment_hash": "SHA-256 of lines range/max_n/max_steps/block lines joined by newline, no trailing newline"
+  },
+  "ranges": [
+    {
+      "range": [
+        1,
+        500000
+      ],
+      "max_n": 410011,
+      "max_steps": 448,
+      "verification": "full"
+    },
+    {
+      "range": [
+        500001,
+        1000000
+      ],
+      "max_n": 837799,
+      "max_steps": 524,
+      "verification": "full"
+    },
+    {
+      "range": [
+        1000001,
+        1500000
+      ],
+      "max_n": 1117065,
+      "max_steps": 527,
+      "verification": "full"
+    },
+    {
+      "range": [
+        1500001,
+        2000000
+      ],
+      "max_n": 1723519,
+      "max_steps": 556,
+      "verification": "full"
+    },
+    {
+      "range": [
+        2000001,
+        2500000
+      ],
+      "max_n": 2298025,
+      "max_steps": 559,
+      "verification": "full"
+    },
+    {
+      "range": [
+        2500001,
+        3000000
+      ],
+      "max_n": 2585279,
+      "max_steps": 554,
+      "verification": "full"
+    },
+    {
+      "range": [
+        3000001,
+        3500000
+      ],
+      "max_n": 3064033,
+      "max_steps": 562,
+      "verification": "sampling-1"
+    },
+    {
+      "range": [
+        3500001,
+        4000000
+      ],
+      "max_n": 3732423,
+      "max_steps": 596,
+      "verification": "sampling-1"
+    },
+    {
+      "range": [
+        4000001,
+        4500000
+      ],
+      "max_n": 4063723,
+      "max_steps": 565,
+      "verification": "sampling-2"
+    },
+    {
+      "range": [
+        4500001,
+        5000000
+      ],
+      "max_n": 4723849,
+      "max_steps": 586,
+      "verification": "sampling-2"
+    },
+    {
+      "range": [
+        5000001,
+        6000000
+      ],
+      "max_n": 5649499,
+      "max_steps": 612,
+      "verification": "sampling-3-commit-open",
+      "commitment_hash": "d84c491e5f8fe946a6581346489082e32fe3b5c01f8373a562e47987e39c0de9"
+    },
+    {
+      "range": [
+        6000001,
+        7000000
+      ],
+      "max_n": 6649279,
+      "max_steps": 664,
+      "verification": "sampling-3-commit-open",
+      "commitment_hash": "aa07d15686857c258965ea4ed559e213f73b1262a6eb12122fe0b318c78da2e7"
+    },
+    {
+      "range": [
+        7000001,
+        8000000
+      ],
+      "max_n": 7332399,
+      "max_steps": 615,
+      "verification": "sampling-4-commit-open",
+      "commitment_hash": "8bab0d8bf7fe404aae4e720463fc22d58c5bc3f3d93cb32135a5aabfa08d1187"
+    },
+    {
+      "range": [
+        8000001,
+        9000000
+      ],
+      "max_n": 8400511,
+      "max_steps": 685,
+      "verification": "sampling-4-commit-open",
+      "commitment_hash": "a19118432a67cf2b4c8c2d8ba8cc4110b7dc3a26237f77e7aaffa88cb7f19b28"
+    },
+    {
+      "range": [
+        9000001,
+        10000000
+      ],
+      "max_n": 9973919,
+      "max_steps": 662,
+      "verification": "sampling-5-commit-open-with-disclosure-label-error-corrected",
+      "commitment_hash": "0c12b18abd79d42c0562fb170efa567188578c8642f25fa4674b9548401825cd"
+    },
+    {
+      "range": [
+        10000001,
+        11000000
+      ],
+      "max_n": 10507503,
+      "max_steps": 675,
+      "verification": "sampling-5-commit-open-with-disclosure-label-error-corrected",
+      "commitment_hash": "088b58a2a099713b0ea217f22f8e799bdcd078aee11826c9b830dae94ba866c3"
+    },
+    {
+      "range": [
+        11000001,
+        12000000
+      ],
+      "max_n": 11200681,
+      "max_steps": 688,
+      "verification": "sampling-6-commit-open",
+      "commitment_hash": "5b36ad75d653c36a18b91580c948e4c51480c26e360a91b3ba2a55a4737a8656"
+    },
+    {
+      "range": [
+        12000001,
+        13000000
+      ],
+      "max_n": 12600767,
+      "max_steps": 683,
+      "verification": "sampling-6-commit-open",
+      "commitment_hash": "278c39c248ba7a754f9356c2d7ca0034c4fd0d55d8b0be4bc33dfe9ac452685d"
+    },
+    {
+      "range": [
+        13000001,
+        14000000
+      ],
+      "max_n": 13298558,
+      "max_steps": 665,
+      "verification": "sampling-7-commit-open",
+      "commitment_hash": "380ffe218a54346d8fe44a1c8ac385b30c0350f3f0bd89f0e3dd6b564f45f115"
+    },
+    {
+      "range": [
+        14000001,
+        15000000
+      ],
+      "max_n": 14934241,
+      "max_steps": 691,
+      "verification": "sampling-7-commit-open",
+      "commitment_hash": "296a37c72f905db3dbfb64c64168a80e84a6494a7a36032e0d1623dfa3a03a4d"
+    },
+    {
+      "range": [
+        15000001,
+        16000000
+      ],
+      "max_n": 15733191,
+      "max_steps": 704,
+      "verification": "sampling-8-commit-open",
+      "commitment_hash": "8bd442ed3c8abe2a36cb9eaa01906e31d5a90834b11b0e7021c5a37e0ba5a4b8"
+    },
+    {
+      "range": [
+        16000001,
+        17000000
+      ],
+      "max_n": 16801022,
+      "max_steps": 686,
+      "verification": "sampling-8-commit-open",
+      "commitment_hash": "e41aca06123304d1a8133d68462672f413281c01e92ffd77466d180e6a27065f"
+    },
+    {
+      "range": [
+        17000001,
+        18000000
+      ],
+      "max_n": 17731410,
+      "max_steps": 668,
+      "verification": "sampling-9-commit-open",
+      "commitment_hash": "09445d79c56b449145d372cdcd7b807c403dac22d3ba1fabb0b195730af16202"
+    },
+    {
+      "range": [
+        18000001,
+        19000000
+      ],
+      "max_n": 18901151,
+      "max_steps": 681,
+      "verification": "sampling-9-commit-open",
+      "commitment_hash": "8e314229e6120d62d695a82b77326603402f3bc4ef767bc3a3986c1e3af94c91"
+    },
+    {
+      "range": [
+        19000001,
+        20000000
+      ],
+      "max_n": 19912321,
+      "max_steps": 694,
+      "verification": "sampling-10-commit-open",
+      "commitment_hash": "ac7c3476f411c6e82f9f21edfc164db576ffc282cc761eafc8efc8b1dd04b161"
+    },
+    {
+      "range": [
+        20000001,
+        21000000
+      ],
+      "max_n": 20638335,
+      "max_steps": 694,
+      "verification": "sampling-10-commit-open",
+      "commitment_hash": "e1e6e1dbfd199ac6cd0199e7066a236f0a8207affdd4f365575abda783070b0b"
+    },
+    {
+      "range": [
+        21000001,
+        22000000
+      ],
+      "max_n": 21015006,
+      "max_steps": 676,
+      "verification": "sampling-11-commit-open",
+      "commitment_hash": "2eb0190aea7af26ab80500ab5932e8f6a276f38de243f99181effb0c9b0d0ab8"
+    },
+    {
+      "range": [
+        22000001,
+        23000000
+      ],
+      "max_n": 22401362,
+      "max_steps": 689,
+      "verification": "sampling-11-commit-open",
+      "commitment_hash": "cd25d987a35008623ef149d06112194c6559bbd6845d0ee16ea5f84db4f28287"
+    },
+    {
+      "range": [
+        23000001,
+        24000000
+      ],
+      "max_n": 23599787,
+      "max_steps": 702,
+      "verification": "sampling-12-commit-open",
+      "commitment_hash": "ab39001b3025569320f448645b709d88bf61624486cc376c4597704801a468c3"
+    },
+    {
+      "range": [
+        24000001,
+        25000000
+      ],
+      "max_n": 24999926,
+      "max_steps": 640,
+      "verification": "sampling-12-commit-open",
+      "commitment_hash": "dba9be7e8861ab632268d1ca04c3f41890aa583901b189c87c84595d1011fa8c"
+    },
+    {
+      "range": [
+        25000001,
+        26000000
+      ],
+      "max_n": 25201534,
+      "max_steps": 684,
+      "verification": "sampling-13-commit-open",
+      "commitment_hash": "3051bc35dc24c05a8100a3ea3a2ce74cb52c6d6c20641390524e65dd1115697d"
+    },
+    {
+      "range": [
+        26000001,
+        27000000
+      ],
+      "max_n": 26549761,
+      "max_steps": 697,
+      "verification": "sampling-13-commit-open",
+      "commitment_hash": "d129b2d165797aed0842109390149864bba6bc05c650d7b84913749ec17fab72"
+    },
+    {
+      "range": [
+        27000001,
+        28000000
+      ],
+      "max_n": 27988635,
+      "max_steps": 635,
+      "verification": "sampling-14-commit-open",
+      "commitment_hash": "fbe92a2db36fa2fc10a7e6e54351f397f22419d625eb9179e696a4a0d801151f"
+    },
+    {
+      "range": [
+        28000001,
+        29000000
+      ],
+      "max_n": 28020007,
+      "max_steps": 679,
+      "verification": "sampling-14-commit-open",
+      "commitment_hash": "97dbc83522906c7cc02976c82486d20e207b9abfc329c56a8c6723826b2be392"
+    }
+  ],
+  "overall": {
+    "range": [
+      1,
+      29000000
+    ],
+    "max_n": 15733191,
+    "max_steps": 704
+  },
+  "trust_stage": {
+    "full_verification_consecutive_matches": 3,
+    "sampling_verification_consecutive_matches": 14
+  }
+}
