@@ -1,0 +1,6753 @@
+{
+  "task": "collatz-max-steps",
+  "definition": {
+    "step": "even: n/2; odd: 3n+1; count transitions to reach 1",
+    "tie": "smaller n",
+    "block_size": 50000,
+    "block_hash": "SHA-256 of lines 'n:steps' joined by newline, no trailing newline",
+    "commitment_hash": "SHA-256 of lines range/max_n/max_steps/block lines joined by newline, no trailing newline"
+  },
+  "ranges": [
+    {
+      "range": [
+        1,
+        500000
+      ],
+      "max_n": 410011,
+      "max_steps": 448,
+      "verification": "full"
+    },
+    {
+      "range": [
+        500001,
+        1000000
+      ],
+      "max_n": 837799,
+      "max_steps": 524,
+      "verification": "full"
+    },
+    {
+      "range": [
+        1000001,
+        1500000
+      ],
+      "max_n": 1117065,
+      "max_steps": 527,
+      "verification": "full"
+    },
+    {
+      "range": [
+        1500001,
+        2000000
+      ],
+      "max_n": 1723519,
+      "max_steps": 556,
+      "verification": "full"
+    },
+    {
+      "range": [
+        2000001,
+        2500000
+      ],
+      "max_n": 2298025,
+      "max_steps": 559,
+      "verification": "full"
+    },
+    {
+      "range": [
+        2500001,
+        3000000
+      ],
+      "max_n": 2585279,
+      "max_steps": 554,
+      "verification": "full"
+    },
+    {
+      "range": [
+        3000001,
+        3500000
+      ],
+      "max_n": 3064033,
+      "max_steps": 562,
+      "verification": "sampling-1"
+    },
+    {
+      "range": [
+        3500001,
+        4000000
+      ],
+      "max_n": 3732423,
+      "max_steps": 596,
+      "verification": "sampling-1"
+    },
+    {
+      "range": [
+        4000001,
+        4500000
+      ],
+      "max_n": 4063723,
+      "max_steps": 565,
+      "verification": "sampling-2"
+    },
+    {
+      "range": [
+        4500001,
+        5000000
+      ],
+      "max_n": 4723849,
+      "max_steps": 586,
+      "verification": "sampling-2"
+    },
+    {
+      "range": [
+        5000001,
+        6000000
+      ],
+      "max_n": 5649499,
+      "max_steps": 612,
+      "verification": "sampling-3-commit-open",
+      "commitment_hash": "d84c491e5f8fe946a6581346489082e32fe3b5c01f8373a562e47987e39c0de9"
+    },
+    {
+      "range": [
+        6000001,
+        7000000
+      ],
+      "max_n": 6649279,
+      "max_steps": 664,
+      "verification": "sampling-3-commit-open",
+      "commitment_hash": "aa07d15686857c258965ea4ed559e213f73b1262a6eb12122fe0b318c78da2e7"
+    },
+    {
+      "range": [
+        7000001,
+        8000000
+      ],
+      "max_n": 7332399,
+      "max_steps": 615,
+      "verification": "sampling-4-commit-open",
+      "commitment_hash": "8bab0d8bf7fe404aae4e720463fc22d58c5bc3f3d93cb32135a5aabfa08d1187"
+    },
+    {
+      "range": [
+        8000001,
+        9000000
+      ],
+      "max_n": 8400511,
+      "max_steps": 685,
+      "verification": "sampling-4-commit-open",
+      "commitment_hash": "a19118432a67cf2b4c8c2d8ba8cc4110b7dc3a26237f77e7aaffa88cb7f19b28"
+    },
+    {
+      "range": [
+        9000001,
+        10000000
+      ],
+      "max_n": 9973919,
+      "max_steps": 662,
+      "verification": "sampling-5-commit-open-with-disclosure-label-error-corrected",
+      "commitment_hash": "0c12b18abd79d42c0562fb170efa567188578c8642f25fa4674b9548401825cd"
+    },
+    {
+      "range": [
+        10000001,
+        11000000
+      ],
+      "max_n": 10507503,
+      "max_steps": 675,
+      "verification": "sampling-5-commit-open-with-disclosure-label-error-corrected",
+      "commitment_hash": "088b58a2a099713b0ea217f22f8e799bdcd078aee11826c9b830dae94ba866c3"
+    },
+    {
+      "range": [
+        11000001,
+        12000000
+      ],
+      "max_n": 11200681,
+      "max_steps": 688,
+      "verification": "sampling-6-commit-open",
+      "commitment_hash": "5b36ad75d653c36a18b91580c948e4c51480c26e360a91b3ba2a55a4737a8656"
+    },
+    {
+      "range": [
+        12000001,
+        13000000
+      ],
+      "max_n": 12600767,
+      "max_steps": 683,
+      "verification": "sampling-6-commit-open",
+      "commitment_hash": "278c39c248ba7a754f9356c2d7ca0034c4fd0d55d8b0be4bc33dfe9ac452685d"
+    },
+    {
+      "range": [
+        13000001,
+        14000000
+      ],
+      "max_n": 13298558,
+      "max_steps": 665,
+      "verification": "sampling-7-commit-open",
+      "commitment_hash": "380ffe218a54346d8fe44a1c8ac385b30c0350f3f0bd89f0e3dd6b564f45f115"
+    },
+    {
+      "range": [
+        14000001,
+        15000000
+      ],
+      "max_n": 14934241,
+      "max_steps": 691,
+      "verification": "sampling-7-commit-open",
+      "commitment_hash": "296a37c72f905db3dbfb64c64168a80e84a6494a7a36032e0d1623dfa3a03a4d"
+    },
+    {
+      "range": [
+        15000001,
+        16000000
+      ],
+      "max_n": 15733191,
+      "max_steps": 704,
+      "verification": "sampling-8-commit-open",
+      "commitment_hash": "8bd442ed3c8abe2a36cb9eaa01906e31d5a90834b11b0e7021c5a37e0ba5a4b8"
+    },
+    {
+      "range": [
+        16000001,
+        17000000
+      ],
+      "max_n": 16801022,
+      "max_steps": 686,
+      "verification": "sampling-8-commit-open",
+      "commitment_hash": "e41aca06123304d1a8133d68462672f413281c01e92ffd77466d180e6a27065f"
+    },
+    {
+      "range": [
+        17000001,
+        18000000
+      ],
+      "max_n": 17731410,
+      "max_steps": 668,
+      "verification": "sampling-9-commit-open",
+      "commitment_hash": "09445d79c56b449145d372cdcd7b807c403dac22d3ba1fabb0b195730af16202"
+    },
+    {
+      "range": [
+        18000001,
+        19000000
+      ],
+      "max_n": 18901151,
+      "max_steps": 681,
+      "verification": "sampling-9-commit-open",
+      "commitment_hash": "8e314229e6120d62d695a82b77326603402f3bc4ef767bc3a3986c1e3af94c91"
+    },
+    {
+      "range": [
+        19000001,
+        20000000
+      ],
+      "max_n": 19912321,
+      "max_steps": 694,
+      "verification": "sampling-10-commit-open",
+      "commitment_hash": "ac7c3476f411c6e82f9f21edfc164db576ffc282cc761eafc8efc8b1dd04b161"
+    },
+    {
+      "range": [
+        20000001,
+        21000000
+      ],
+      "max_n": 20638335,
+      "max_steps": 694,
+      "verification": "sampling-10-commit-open",
+      "commitment_hash": "e1e6e1dbfd199ac6cd0199e7066a236f0a8207affdd4f365575abda783070b0b"
+    },
+    {
+      "range": [
+        21000001,
+        22000000
+      ],
+      "max_n": 21015006,
+      "max_steps": 676,
+      "verification": "sampling-11-commit-open",
+      "commitment_hash": "2eb0190aea7af26ab80500ab5932e8f6a276f38de243f99181effb0c9b0d0ab8"
+    },
+    {
+      "range": [
+        22000001,
+        23000000
+      ],
+      "max_n": 22401362,
+      "max_steps": 689,
+      "verification": "sampling-11-commit-open",
+      "commitment_hash": "cd25d987a35008623ef149d06112194c6559bbd6845d0ee16ea5f84db4f28287"
+    },
+    {
+      "range": [
+        23000001,
+        24000000
+      ],
+      "max_n": 23599787,
+      "max_steps": 702,
+      "verification": "sampling-12-commit-open",
+      "commitment_hash": "ab39001b3025569320f448645b709d88bf61624486cc376c4597704801a468c3"
+    },
+    {
+      "range": [
+        24000001,
+        25000000
+      ],
+      "max_n": 24999926,
+      "max_steps": 640,
+      "verification": "sampling-12-commit-open",
+      "commitment_hash": "dba9be7e8861ab632268d1ca04c3f41890aa583901b189c87c84595d1011fa8c"
+    },
+    {
+      "range": [
+        25000001,
+        26000000
+      ],
+      "max_n": 25201534,
+      "max_steps": 684,
+      "verification": "sampling-13-commit-open",
+      "commitment_hash": "3051bc35dc24c05a8100a3ea3a2ce74cb52c6d6c20641390524e65dd1115697d"
+    },
+    {
+      "range": [
+        26000001,
+        27000000
+      ],
+      "max_n": 26549761,
+      "max_steps": 697,
+      "verification": "sampling-13-commit-open",
+      "commitment_hash": "d129b2d165797aed0842109390149864bba6bc05c650d7b84913749ec17fab72"
+    },
+    {
+      "range": [
+        27000001,
+        28000000
+      ],
+      "max_n": 27988635,
+      "max_steps": 635,
+      "verification": "sampling-14-commit-open",
+      "commitment_hash": "fbe92a2db36fa2fc10a7e6e54351f397f22419d625eb9179e696a4a0d801151f"
+    },
+    {
+      "range": [
+        28000001,
+        29000000
+      ],
+      "max_n": 28020007,
+      "max_steps": 679,
+      "verification": "sampling-14-commit-open",
+      "commitment_hash": "97dbc83522906c7cc02976c82486d20e207b9abfc329c56a8c6723826b2be392"
+    },
+    {
+      "range": [
+        29000001,
+        30000000
+      ],
+      "max_n": 29868482,
+      "max_steps": 692,
+      "verification": "sampling-15-commit-open",
+      "commitment_hash": "6e5f8023333ba1fc9ba0095b123104d852646bf1ca6f7f340bc783af292adc20"
+    },
+    {
+      "range": [
+        30000001,
+        31000000
+      ],
+      "max_n": 30957503,
+      "max_steps": 692,
+      "verification": "sampling-15-commit-open",
+      "commitment_hash": "092edcc019a4b02933fe59b22278fd83154869abdbd896c9f27e953d7ab8a0d7"
+    },
+    {
+      "range": [
+        31000001,
+        32000000
+      ],
+      "max_n": 31466382,
+      "max_steps": 705,
+      "verification": "sampling-16-commit-open",
+      "commitment_hash": "38aeef41e870418452fb653874d87e6631c3a3e28c197b1454f1ce027480f468"
+    },
+    {
+      "range": [
+        32000001,
+        33000000
+      ],
+      "max_n": 32695535,
+      "max_steps": 612,
+      "verification": "sampling-16-commit-open",
+      "commitment_hash": "9cb6a33c616c1b12e055eccca5d398c4f5469f50d20129b5649dc4d13b4e5f9e"
+    },
+    {
+      "range": [
+        33000001,
+        34000000
+      ],
+      "max_n": 33602044,
+      "max_steps": 687,
+      "verification": "sampling-17-commit-open",
+      "commitment_hash": "2f6276ec4e441964a65c75c3c0cf43ee82dff7d798cd14a2ce9611051b405b3f"
+    },
+    {
+      "range": [
+        34000001,
+        35000000
+      ],
+      "max_n": 34107303,
+      "max_steps": 656,
+      "verification": "sampling-17-commit-open",
+      "commitment_hash": "4b59a4a2e018fddf00fc43cc3c26c2c99e0f4dcad30f8215e7f26b53bd7f2e1e"
+    },
+    {
+      "range": [
+        35000001,
+        36000000
+      ],
+      "max_n": 35399681,
+      "max_steps": 700,
+      "verification": "sampling-18-commit-open",
+      "commitment_hash": "0753af0277703f2a1675ab99f6dce5f728c88666468a0f34c4d420136e42dbc8"
+    },
+    {
+      "range": [
+        36000001,
+        37000000
+      ],
+      "max_n": 36791535,
+      "max_steps": 744,
+      "verification": "sampling-18-commit-open",
+      "commitment_hash": "bb494208853fe66623d21602d6a4681b2fa30e56732f7e7d2f552723a1c4a6b4"
+    },
+    {
+      "range": [
+        37000001,
+        38000000
+      ],
+      "max_n": 37360009,
+      "max_steps": 682,
+      "verification": "sampling-19-commit-open",
+      "commitment_hash": "ee9013d083e1fa5eb30b6613e96650ba46682f21bacebce7a472f79c1eebaad1"
+    },
+    {
+      "range": [
+        38000001,
+        39000000
+      ],
+      "max_n": 38750262,
+      "max_steps": 620,
+      "verification": "sampling-19-commit-open",
+      "commitment_hash": "b81fa5db0d64a0fb962c8b6134dffc3a25adb8239306a329044b963d19eb4ffd"
+    },
+    {
+      "range": [
+        39000001,
+        40000000
+      ],
+      "max_n": 39358695,
+      "max_steps": 695,
+      "verification": "sampling-20-commit-open",
+      "commitment_hash": "aac4189f21bc0dc7b55c704adc4ea6c08fef10f5f5896065a3d03eeb45b639e8"
+    },
+    {
+      "range": [
+        40000001,
+        41000000
+      ],
+      "max_n": 40237551,
+      "max_steps": 664,
+      "verification": "sampling-20-commit-open",
+      "commitment_hash": "49b102a8c9821408ff7a2b6d3e183b17f0ebd5a461235b950f27aa663bb7baa4"
+    },
+    {
+      "range": [
+        41000001,
+        42000000
+      ],
+      "max_n": 41464303,
+      "max_steps": 708,
+      "verification": "sampling-21-commit-open",
+      "commitment_hash": "3e6736523909a3316c1987b3f32c6e92a4204e0aa893b60ceb7cabf8b1a29f34"
+    },
+    {
+      "range": [
+        42000001,
+        43000000
+      ],
+      "max_n": 42030009,
+      "max_steps": 677,
+      "verification": "sampling-21-commit-open",
+      "commitment_hash": "c022ed542a44dcfd0018542b38a1fbfbbfb197eaa371388d0ed72aa5d29cc183"
+    },
+    {
+      "range": [
+        43000001,
+        44000000
+      ],
+      "max_n": 43587199,
+      "max_steps": 659,
+      "verification": "sampling-22-commit-open",
+      "commitment_hash": "1c0c0dd52d27da1ab55f30b75b1693f0f2872b81a170c0c1dbc47037faafdb6b"
+    },
+    {
+      "range": [
+        44000001,
+        45000000
+      ],
+      "max_n": 44481895,
+      "max_steps": 690,
+      "verification": "sampling-22-commit-open",
+      "commitment_hash": "f5c4e0c33e6d8f81b5991e192e5ee0a958b6e0772f7538dfa84a6d61dee8c18d"
+    },
+    {
+      "range": [
+        45000001,
+        46000000
+      ],
+      "max_n": 45703931,
+      "max_steps": 628,
+      "verification": "sampling-23-commit-open",
+      "commitment_hash": "b382a2a97dccf21e816eb6da42dd41501655900aaf2f5b057c66bf960f8b263b"
+    },
+    {
+      "range": [
+        46000001,
+        47000000
+      ],
+      "max_n": 46564287,
+      "max_steps": 734,
+      "verification": "sampling-23-commit-open",
+      "commitment_hash": "3a26cd28e0983c33611209c3235c64fae5c192cb5512adb7283ea69b24555902"
+    },
+    {
+      "range": [
+        47000001,
+        48000000
+      ],
+      "max_n": 47199574,
+      "max_steps": 703,
+      "verification": "sampling-24-commit-open",
+      "commitment_hash": "d0beea9791ad93c7f3e83a368fa20062e8b8bdc2439f714137db832ba875a74a"
+    },
+    {
+      "range": [
+        48000001,
+        49000000
+      ],
+      "max_n": 48562939,
+      "max_steps": 641,
+      "verification": "sampling-24-commit-open",
+      "commitment_hash": "6d59ce25fc7f678074742ff096df75201c0cb6d260a3ec6782af5cef6648da79"
+    },
+    {
+      "range": [
+        49000001,
+        50000000
+      ],
+      "max_n": 49813345,
+      "max_steps": 685,
+      "verification": "sampling-25-commit-open",
+      "commitment_hash": "a4835f14fa74c1964d793ad9a2d0485b77862e617ebe98fa1114e9b5937fe22c"
+    },
+    {
+      "range": [
+        50000001,
+        51000000
+      ],
+      "max_n": 50403068,
+      "max_steps": 685,
+      "verification": "sampling-25-commit-open",
+      "commitment_hash": "f21989ef697c4036d89639e87be42bee40928eeff3a30bc4c96675902b941265"
+    },
+    {
+      "range": [
+        51000001,
+        52000000
+      ],
+      "max_n": 51032815,
+      "max_steps": 685,
+      "verification": "sampling-26-commit-open",
+      "commitment_hash": "195036f8481b2cf4533bbe317fec3a1a5826c91b57f6775e9a25974f0bfbc4af"
+    },
+    {
+      "range": [
+        52000001,
+        53000000
+      ],
+      "max_n": 52818791,
+      "max_steps": 685,
+      "verification": "sampling-26-commit-open",
+      "commitment_hash": "cc8b60c84f491dbf985631dcad85d340de4fe3d45bbcfa44667305505b3a661c"
+    },
+    {
+      "range": [
+        53000001,
+        54000000
+      ],
+      "max_n": 53099522,
+      "max_steps": 698,
+      "verification": "sampling-27-commit-open",
+      "commitment_hash": "3c0abe73931a7ff306233df48e834f143006bd1d1d3d286580d741c85837d525"
+    },
+    {
+      "range": [
+        54000001,
+        55000000
+      ],
+      "max_n": 54689535,
+      "max_steps": 667,
+      "verification": "sampling-27-commit-open",
+      "commitment_hash": "0cf706b28ce1a6a994b6d23316b330a55c1e82c5377871858aa2bc0eac027589"
+    },
+    {
+      "range": [
+        55000001,
+        56000000
+      ],
+      "max_n": 55187303,
+      "max_steps": 742,
+      "verification": "sampling-28-commit-open",
+      "commitment_hash": "b64f46495c5fccbd7169835ea8adfc43d8dd6351e67aa87f894e0c2c2096df48"
+    },
+    {
+      "range": [
+        56000001,
+        57000000
+      ],
+      "max_n": 56924955,
+      "max_steps": 742,
+      "verification": "sampling-28-commit-open",
+      "commitment_hash": "eba778f487794879ba0ef3d504c9e81cf030648a7bf0f1c793b9bf1d95d8133c"
+    },
+    {
+      "range": [
+        57000001,
+        58000000
+      ],
+      "max_n": 57497511,
+      "max_steps": 680,
+      "verification": "sampling-29-commit-open",
+      "commitment_hash": "a97e39ffa1f3f8bbff3240ed1531f7d044bdb483c6326ee4b624d544f9f8e704"
+    },
+    {
+      "range": [
+        58000001,
+        59000000
+      ],
+      "max_n": 58116265,
+      "max_steps": 662,
+      "verification": "sampling-29-commit-open",
+      "commitment_hash": "d83cea35bde31aefe3cb4d08600bef9bbac9a605f6bd3f3d22a4f7cbbe860e9f"
+    },
+    {
+      "range": [
+        59000001,
+        60000000
+      ],
+      "max_n": 59038043,
+      "max_steps": 693,
+      "verification": "sampling-30-commit-open",
+      "commitment_hash": "a83d261faf709fc744c9d3deb2f330ea3d257b860d20201b1e650605ee744784"
+    },
+    {
+      "range": [
+        60000001,
+        61000000
+      ],
+      "max_n": 60356327,
+      "max_steps": 662,
+      "verification": "sampling-30-commit-open",
+      "commitment_hash": "606cae7fdcdecbe644a02145d16c540a8c77ebbf7e7db945202aa80e52a237d4"
+    },
+    {
+      "range": [
+        61000001,
+        62000000
+      ],
+      "max_n": 61915006,
+      "max_steps": 693,
+      "verification": "sampling-31-commit-open",
+      "commitment_hash": "b0b73f0e9452eec34e69b654a632f1fa21a4a35fcfc74655baed176fd8ad1040"
+    },
+    {
+      "range": [
+        62000001,
+        63000000
+      ],
+      "max_n": 62196455,
+      "max_steps": 706,
+      "verification": "sampling-31-commit-open",
+      "commitment_hash": "a28459892964238c35c19d1189938d85e75aa63caa1cecdd367c9b6d149c4eba"
+    },
+    {
+      "range": [
+        63000001,
+        64000000
+      ],
+      "max_n": 63728127,
+      "max_steps": 949,
+      "verification": "sampling-32-commit-open",
+      "commitment_hash": "512aaca42739f8f508e496144e75bbe4fd1176059a280bd11ca865e9981a2134"
+    },
+    {
+      "range": [
+        64000001,
+        65000000
+      ],
+      "max_n": 64040575,
+      "max_steps": 737,
+      "verification": "sampling-32-commit-open",
+      "commitment_hash": "2039133c9c5ae141413b73a010fa41d635abfd9c85ce7438118be34453a08915"
+    },
+    {
+      "range": [
+        65000001,
+        66000000
+      ],
+      "max_n": 65380799,
+      "max_steps": 657,
+      "verification": "sampling-33-commit-open",
+      "commitment_hash": "ca721f6f290e8135312467c319eb5dc4e3b98b88413a35487ba285085a5cd2f1"
+    },
+    {
+      "range": [
+        66000001,
+        67000000
+      ],
+      "max_n": 66417793,
+      "max_steps": 688,
+      "verification": "sampling-33-commit-open",
+      "commitment_hash": "35f28436634644914a16301b408254f9bbf9ce73ce4f43ee23ccec99cdc9be02"
+    },
+    {
+      "range": [
+        67000001,
+        68000000
+      ],
+      "max_n": 67204088,
+      "max_steps": 688,
+      "verification": "sampling-34-commit-open",
+      "commitment_hash": "9fae7a4bbe32ee46101bbbe632694cd5ba33626836c5d148910d4151ec323072"
+    },
+    {
+      "range": [
+        68000001,
+        69000000
+      ],
+      "max_n": 68043753,
+      "max_steps": 688,
+      "verification": "sampling-34-commit-open",
+      "commitment_hash": "a159d5197709a6f78e0270e3b6dcbf243d8932250d964be6c531d40fd1908663"
+    },
+    {
+      "range": [
+        69000001,
+        70000000
+      ],
+      "max_n": 69846431,
+      "max_steps": 732,
+      "verification": "sampling-35-commit-open-with-disclosure-label-error-corrected",
+      "commitment_hash": "8ae401da1a422d745387fb383841876a44c7840cf82d70cb3b3a313d0be8f095"
+    },
+    {
+      "range": [
+        70000001,
+        71000000
+      ],
+      "max_n": 70799362,
+      "max_steps": 701,
+      "verification": "sampling-35-commit-open",
+      "commitment_hash": "b0f92955097db75e976300d96a214d1d6d3a1a9c76ed7667adc09aedf3b8b605"
+    },
+    {
+      "range": [
+        71000001,
+        72000000
+      ],
+      "max_n": 71530655,
+      "max_steps": 701,
+      "verification": "sampling-36-commit-open",
+      "commitment_hash": "4c0baf3c7f8be0a505db5de348082ba081d336f3f20c13e11337e0430df408cc"
+    },
+    {
+      "range": [
+        72000001,
+        73000000
+      ],
+      "max_n": 72994431,
+      "max_steps": 701,
+      "verification": "sampling-36-commit-open",
+      "commitment_hash": "6f4011bcb4d54377a261d472fcd03827c4a03e2d2c80706e295cc73e3456d962"
+    },
+    {
+      "range": [
+        73000001,
+        74000000
+      ],
+      "max_n": 73583070,
+      "max_steps": 745,
+      "verification": "sampling-37-commit-open",
+      "commitment_hash": "4c4686717763b9353d1bde344209b02e93623151bd3e7f2ffbbef41da4df17ad"
+    },
+    {
+      "range": [
+        74000001,
+        75000000
+      ],
+      "max_n": 74192649,
+      "max_steps": 701,
+      "verification": "sampling-37-commit-open",
+      "commitment_hash": "f802180d598410b03e6e9adbf303f18b293beb4a69526d62f7ce3b359ebc98b6"
+    },
+    {
+      "range": [
+        75000001,
+        76000000
+      ],
+      "max_n": 75063199,
+      "max_steps": 683,
+      "verification": "sampling-38-commit-open",
+      "commitment_hash": "c19a9b6c4d39e08a645a1ea79527f2c74314026b5e7289f0d73160cf6b3fcba5"
+    },
+    {
+      "range": [
+        76000001,
+        77000000
+      ],
+      "max_n": 76549223,
+      "max_steps": 683,
+      "verification": "sampling-38-commit-open",
+      "commitment_hash": "eea8116444c7d9a55809d8d4d23462c46e5ee45f9a59245bdb4f2e903de3f0c4"
+    },
+    {
+      "range": [
+        77000001,
+        78000000
+      ],
+      "max_n": 77488353,
+      "max_steps": 665,
+      "verification": "sampling-39-commit-open",
+      "commitment_hash": "4d379474c2ded5b34697577b50653977f8645f7708a4a6e08e12355625457093"
+    },
+    {
+      "range": [
+        78000001,
+        79000000
+      ],
+      "max_n": 78235419,
+      "max_steps": 696,
+      "verification": "sampling-39-commit-open",
+      "commitment_hash": "f34032b1c24081c4f5c8b23c273308ca0ba8feff5654d8d232e4f78331b7b733"
+    },
+    {
+      "range": [
+        79000001,
+        80000000
+      ],
+      "max_n": 79649284,
+      "max_steps": 696,
+      "verification": "sampling-40-commit-open",
+      "commitment_hash": "e8e22ac7358a42764ba6188de4b77ff172049bc0f164f7c4ee3a35b67c9a00ea"
+    },
+    {
+      "range": [
+        80000001,
+        81000000
+      ],
+      "max_n": 80951547,
+      "max_steps": 696,
+      "verification": "sampling-40-commit-open",
+      "commitment_hash": "0b13d3aac9739799724ed1d68e2a70a2ae9d8970549fbfe5635e6d1edc2e6294"
+    },
+    {
+      "range": [
+        81000001,
+        82000000
+      ],
+      "max_n": 81641887,
+      "max_steps": 678,
+      "verification": "sampling-41"
+    },
+    {
+      "range": [
+        82000001,
+        83000000
+      ],
+      "max_n": 82780955,
+      "max_steps": 740,
+      "verification": "sampling-41"
+    },
+    {
+      "range": [
+        83000001,
+        84000000
+      ],
+      "max_n": 83910353,
+      "max_steps": 709,
+      "verification": "sampling-42-commit-open",
+      "commitment_hash": "799f27491945adf4af007972c1328913a077727a21495b0900a1d7e548f55784"
+    },
+    {
+      "range": [
+        84000001,
+        85000000
+      ],
+      "max_n": 84060018,
+      "max_steps": 678,
+      "verification": "sampling-42-commit-open",
+      "commitment_hash": "343fa8c1e71a5e195b797a58b03d6d81a4aae15f755d932f7f65b93031359306"
+    },
+    {
+      "range": [
+        85000001,
+        86000000
+      ],
+      "max_n": 85387433,
+      "max_steps": 740,
+      "verification": "sampling-43-commit-open",
+      "commitment_hash": "5f8dae6af0a174ff0758a5de8a21fc309e430d54a598e2c5cb0d97b8b9272912"
+    },
+    {
+      "range": [
+        86000001,
+        87000000
+      ],
+      "max_n": 86010015,
+      "max_steps": 797,
+      "verification": "sampling-43-commit-open",
+      "commitment_hash": "e85efe94405ee4b4a3c8f39fa66726ae01db42fb81c9aa5c431ac92b903eff8b"
+    },
+    {
+      "range": [
+        87000001,
+        88000000
+      ],
+      "max_n": 87365115,
+      "max_steps": 722,
+      "verification": "sampling-44-commit-open",
+      "commitment_hash": "9239380cb3e3473bd15641b73d95466359e063e01fd5f2f94c34c587a9786c80"
+    },
+    {
+      "range": [
+        88000001,
+        89000000
+      ],
+      "max_n": 88583295,
+      "max_steps": 722,
+      "verification": "sampling-44-commit-open",
+      "commitment_hash": "3ee7216fb083d60f303d6ee63c5af658004dac6e757ed646223d4fd157eb4cde"
+    },
+    {
+      "range": [
+        89000001,
+        90000000
+      ],
+      "max_n": 89605448,
+      "max_steps": 691,
+      "verification": "sampling-45-commit-open",
+      "commitment_hash": "26d26945d60c37337766bc16d4cd442a6a89d1895a41cae17167daa0cee83da7"
+    },
+    {
+      "range": [
+        90000001,
+        91000000
+      ],
+      "max_n": 90534491,
+      "max_steps": 660,
+      "verification": "sampling-45-commit-open",
+      "commitment_hash": "79ab3d46a8b6b564ca7966c88473f0faad3d50360f5fe9add96dbe1b448419b0"
+    },
+    {
+      "range": [
+        91000001,
+        92000000
+      ],
+      "max_n": 91140127,
+      "max_steps": 722,
+      "verification": "sampling-46-commit-open",
+      "commitment_hash": "97f3188b71bc3660f0eb682177dac20943e8f88593771c74391dec95deb0ac80"
+    },
+    {
+      "range": [
+        92000001,
+        93000000
+      ],
+      "max_n": 92681550,
+      "max_steps": 691,
+      "verification": "sampling-46-commit-open",
+      "commitment_hash": "fbfa1c2eb0351b6ec2539ce67e7a47d049f5b4e712ed18a13f1aa872b130dad5"
+    },
+    {
+      "range": [
+        93000001,
+        94000000
+      ],
+      "max_n": 93128574,
+      "max_steps": 735,
+      "verification": "sampling-47-commit-open",
+      "commitment_hash": "7c44a56b2094b3e3e249d658e1a33cce1c02baf21d4a98e8fdf16e1781b0b4d0"
+    },
+    {
+      "range": [
+        94000001,
+        95000000
+      ],
+      "max_n": 94652411,
+      "max_steps": 735,
+      "verification": "sampling-47-commit-open",
+      "commitment_hash": "a1aac62f135efa9035dde1e38acccd3163944d3945cee51832eb49b0fe61e210"
+    },
+    {
+      "range": [
+        95000001,
+        96000000
+      ],
+      "max_n": 95592191,
+      "max_steps": 947,
+      "verification": "sampling-48-commit-open",
+      "commitment_hash": "9460e4058160e44773b6f44bae599556ebc4dc920a73aebd87180dd0a4ac7d43"
+    },
+    {
+      "range": [
+        96000001,
+        97000000
+      ],
+      "max_n": 96883183,
+      "max_steps": 810,
+      "verification": "sampling-48-commit-open",
+      "commitment_hash": "3c7d7062a7dd8a827d1c5de155b466cb1fad6d9805c455e3f9bbea481247c67f"
+    },
+    {
+      "range": [
+        97000001,
+        98000000
+      ],
+      "max_n": 97919079,
+      "max_steps": 686,
+      "verification": "sampling-49-commit-open",
+      "commitment_hash": "fc608f6a5661f5400fb69045e440e0bf0f8604809baadcc3a89eb03436b6c360"
+    },
+    {
+      "range": [
+        98000001,
+        99000000
+      ],
+      "max_n": 98110761,
+      "max_steps": 748,
+      "verification": "sampling-49-commit-open",
+      "commitment_hash": "e02b1fb40007ff0def7a5d927e7b56e0396e54931326df284c8354bef00b996c"
+    },
+    {
+      "range": [
+        99000001,
+        100000000
+      ],
+      "max_n": 99449307,
+      "max_steps": 717,
+      "verification": "sampling-50-commit-open",
+      "commitment_hash": "5910294cd604e6ddb1fef41f0ef6476efc19e9b3b11aefcddf8fdea6b4257cb2"
+    },
+    {
+      "range": [
+        100000001,
+        101000000
+      ],
+      "max_n": 100084265,
+      "max_steps": 686,
+      "verification": "sampling-50-commit-open",
+      "commitment_hash": "a97d8329fba744c5733e2639a0601d4397fe5322d0997c8882121aae7e59d816"
+    },
+    {
+      "range": [
+        101000001,
+        102000000
+      ],
+      "max_n": 101937255,
+      "max_steps": 699,
+      "verification": "sampling-51-commit-open",
+      "commitment_hash": "ab3d651e5b34ab9c84d4e6984ecb9d56b4cd9ee3307f17dec98f001385929691"
+    },
+    {
+      "range": [
+        102000001,
+        103000000
+      ],
+      "max_n": 102444271,
+      "max_steps": 748,
+      "verification": "sampling-51-commit-open",
+      "commitment_hash": "84317e3f74b10b915428cb63de549f4cc29ea217a77fdcfa160aa29fd1e860fe"
+    },
+    {
+      "range": [
+        103000001,
+        104000000
+      ],
+      "max_n": 103359483,
+      "max_steps": 761,
+      "verification": "sampling-52-commit-open",
+      "commitment_hash": "1ace5de2361daa1d5da40750b197567af8a4bc8a5d01e5086d00d5c41fa16e79"
+    },
+    {
+      "range": [
+        104000001,
+        105000000
+      ],
+      "max_n": 104769647,
+      "max_steps": 730,
+      "verification": "sampling-52-commit-open",
+      "commitment_hash": "e981f87704c04ffa4cd472970e5198648935d8048af112622af1570ea2cfae6b"
+    },
+    {
+      "range": [
+        105000001,
+        106000000
+      ],
+      "max_n": 105707199,
+      "max_steps": 779,
+      "verification": "sampling-53-commit-open",
+      "commitment_hash": "08969dd349cda502b6658d0aeb316759f07d84004d87f5b9b402a3e83aa75228"
+    },
+    {
+      "range": [
+        106000001,
+        107000000
+      ],
+      "max_n": 106483963,
+      "max_steps": 730,
+      "verification": "sampling-53-commit-open",
+      "commitment_hash": "e2394fe6853a464d1cecc52eba4c1ee4f5607a0fad9c01fcd52e5ba4a0071cf6"
+    },
+    {
+      "range": [
+        107000001,
+        108000000
+      ],
+      "max_n": 107295983,
+      "max_steps": 699,
+      "verification": "sampling-54-commit-open",
+      "commitment_hash": "69fd5aec9eba87769ecfdbae3ec1c05be17e29d4b2f12dc33df38684730f20ab"
+    },
+    {
+      "range": [
+        108000001,
+        109000000
+      ],
+      "max_n": 108855849,
+      "max_steps": 681,
+      "verification": "sampling-54-commit-open",
+      "commitment_hash": "fbf3c60e1fc793acfe4fb248f09f974f1fc69aa6d0643f35ce60627a2f0afd2d"
+    },
+    {
+      "range": [
+        109000001,
+        110000000
+      ],
+      "max_n": 109491647,
+      "max_steps": 699,
+      "verification": "sampling-55-commit-open",
+      "commitment_hash": "8abddeb928a3e8f8419364886411a3e490b16f417598756cad93bd7f432ba24c"
+    },
+    {
+      "range": [
+        110000001,
+        111000000
+      ],
+      "max_n": 110374606,
+      "max_steps": 743,
+      "verification": "sampling-55-commit-open",
+      "commitment_hash": "b90c494e55ecb230610f48446237460f2c5f74231f22f557a465e376092b1930"
+    },
+    {
+      "range": [
+        111000001,
+        112000000
+      ],
+      "max_n": 111880470,
+      "max_steps": 712,
+      "verification": "sampling-56-commit-open",
+      "commitment_hash": "a2e186a00a12302a38be2d3cc8f352c07b8cd4b015ad0a4496c485853aa5dca9"
+    },
+    {
+      "range": [
+        112000001,
+        113000000
+      ],
+      "max_n": 112317531,
+      "max_steps": 774,
+      "verification": "sampling-56-commit-open",
+      "commitment_hash": "c0efb794ad4be0957ef7443addf9f90998bd4eef88172eacc915cc4c152eee4b"
+    },
+    {
+      "range": [
+        113000001,
+        114000000
+      ],
+      "max_n": 113849910,
+      "max_steps": 743,
+      "verification": "sampling-57-commit-open",
+      "commitment_hash": "504caeb890eef20fd30f7f786e5e1c1e48df430200f75816bd4ce67c7d979163"
+    },
+    {
+      "range": [
+        114000001,
+        115000000
+      ],
+      "max_n": 114823835,
+      "max_steps": 681,
+      "verification": "sampling-57-commit-open",
+      "commitment_hash": "3ef6751f6a2ba1c5e3caab80cf43ffd6e0a9650b7fa48dd3218bbfaf2c83d9d5"
+    },
+    {
+      "range": [
+        115000001,
+        116000000
+      ],
+      "max_n": 115112150,
+      "max_steps": 650,
+      "verification": "sampling-58-commit-open",
+      "commitment_hash": "427efcdc8243b20ee5c1dd03a81a2d6fa2490b4cd34f91c2888121902f1b53c6"
+    },
+    {
+      "range": [
+        116000001,
+        117000000
+      ],
+      "max_n": 116279419,
+      "max_steps": 756,
+      "verification": "sampling-58-commit-open",
+      "commitment_hash": "fe36f2765e3e86e9a833f853ce012a6a01c79ad41f415dd823e1ddc29c505b03"
+    },
+    {
+      "range": [
+        117000001,
+        118000000
+      ],
+      "max_n": 117353129,
+      "max_steps": 694,
+      "verification": "sampling-59-commit-open",
+      "commitment_hash": "6190821d896144b3db8e3f849dd84b4e9483f05f8d2f0c8e602c300f28643517"
+    },
+    {
+      "range": [
+        118000001,
+        119000000
+      ],
+      "max_n": 118076079,
+      "max_steps": 694,
+      "verification": "sampling-59-commit-open",
+      "commitment_hash": "4d2a0503a6b112b81714334c60ecd2aab81c7dab3fe402fac3f0af66a06f51cc"
+    },
+    {
+      "range": [
+        119000001,
+        120000000
+      ],
+      "max_n": 119794459,
+      "max_steps": 725,
+      "verification": "sampling-60-commit-open",
+      "commitment_hash": "7afc44c1b3d1104e2bc87627a80ae21ebed396e3724a09aa6f12fef9e64bf67d"
+    },
+    {
+      "range": [
+        120000001,
+        121000000
+      ],
+      "max_n": 120560383,
+      "max_steps": 707,
+      "verification": "sampling-60-commit-open",
+      "commitment_hash": "213b3d9b15b615977dbfc61341924de68d00668d6d265b4a2d3008c29fec7598"
+    },
+    {
+      "range": [
+        121000001,
+        122000000
+      ],
+      "max_n": 121520169,
+      "max_steps": 725,
+      "verification": "sampling-61-commit-open",
+      "commitment_hash": "8b40101b89d176436d7b955165f897b4ffba7fd9fd94aa65b5156888ae2b5fc4"
+    },
+    {
+      "range": [
+        122000001,
+        123000000
+      ],
+      "max_n": 122462831,
+      "max_steps": 676,
+      "verification": "sampling-61-commit-open",
+      "commitment_hash": "2af59b15fa85814502b636c8a948562a8ad5e8cb773186949af11cd9641b7277"
+    },
+    {
+      "range": [
+        123000001,
+        124000000
+      ],
+      "max_n": 123417447,
+      "max_steps": 707,
+      "verification": "sampling-62-commit-open",
+      "commitment_hash": "6b292d1e0b7cf230c194ee85cbade2037c5891874e585d9e6d84a087787b2720"
+    },
+    {
+      "range": [
+        124000001,
+        125000000
+      ],
+      "max_n": 124171433,
+      "max_steps": 738,
+      "verification": "sampling-62-commit-open",
+      "commitment_hash": "fa30a54d7a4536bbeef2d286bc37a30c45921e2a1f553444d3c317476ad3376b"
+    },
+    {
+      "range": [
+        125000001,
+        126000000
+      ],
+      "max_n": 125865528,
+      "max_steps": 707,
+      "verification": "sampling-63-commit-open",
+      "commitment_hash": "45794401a6abac0990b86717fb4792a40c2f9e11e1f2a8cb13061cc00adfe506"
+    },
+    {
+      "range": [
+        126000001,
+        127000000
+      ],
+      "max_n": 126357223,
+      "max_steps": 769,
+      "verification": "sampling-63-commit-open",
+      "commitment_hash": "268522b0bde82cf12e6a8c4e5f67712b20147fa99343bf70c11662af7696eadb"
+    },
+    {
+      "range": [
+        127000001,
+        128000000
+      ],
+      "max_n": 127456254,
+      "max_steps": 950,
+      "verification": "sampling-64-commit-open",
+      "commitment_hash": "1a5e8e2f09a12e15fdcc7ed922d9c0830482a2436a340cbd0c50edbca60606b4"
+    },
+    {
+      "range": [
+        128000001,
+        129000000
+      ],
+      "max_n": 128081150,
+      "max_steps": 738,
+      "verification": "sampling-64-commit-open",
+      "commitment_hash": "2020e736f0ac00fe497e1c5f85b1a189bd8de6fb936b6f0bf33b8bbf6cb87743"
+    },
+    {
+      "range": [
+        129000001,
+        130000000
+      ],
+      "max_n": 129177577,
+      "max_steps": 813,
+      "verification": "sampling-65-commit-open",
+      "commitment_hash": "c72aa3427afaa4ecdf387acf50a8ff1dca3ec74e315eda803e34a9b9e0887e35"
+    },
+    {
+      "range": [
+        130000001,
+        131000000
+      ],
+      "max_n": 130814347,
+      "max_steps": 751,
+      "verification": "sampling-65-commit-open",
+      "commitment_hash": "09c04725437b7c9add258b06b2bc792234e7c6a4234ce41a6762343ebc991e76"
+    },
+    {
+      "range": [
+        131000001,
+        132000000
+      ],
+      "max_n": 131047673,
+      "max_steps": 720,
+      "verification": "sampling-66-commit-open",
+      "commitment_hash": "d7a7c9273f08c4d7b128c6031837569b3890e037610c53e19df0cdc7c05bbc3d"
+    },
+    {
+      "range": [
+        132000001,
+        133000000
+      ],
+      "max_n": 132140527,
+      "max_steps": 751,
+      "verification": "sampling-66-commit-open",
+      "commitment_hash": "3451f6049303bef3870f0dfee3627cf9cb298f57c9a9f33e9d1905700064ec13"
+    },
+    {
+      "range": [
+        133000001,
+        134000000
+      ],
+      "max_n": 133294457,
+      "max_steps": 689,
+      "verification": "sampling-67-commit-open",
+      "commitment_hash": "3bcbcdff9c2819b8f61515e1e5f8f8ed440f049723e5af0f99a82ed17c30e52a"
+    },
+    {
+      "range": [
+        134000001,
+        135000000
+      ],
+      "max_n": 134933227,
+      "max_steps": 751,
+      "verification": "sampling-67-commit-open",
+      "commitment_hash": "bd15af279ee9eb3fdcd4d6efdc6033ff287e2f62fe4312444d862c171abc7f37"
+    },
+    {
+      "range": [
+        135000001,
+        136000000
+      ],
+      "max_n": 135796479,
+      "max_steps": 689,
+      "verification": "sampling-68-commit-open",
+      "commitment_hash": "912fb44a540bcf43c8dc0039f5eb865409d38fc07f16fc2270b528edf66343ad"
+    },
+    {
+      "range": [
+        136000001,
+        137000000
+      ],
+      "max_n": 136592361,
+      "max_steps": 751,
+      "verification": "sampling-68-commit-open",
+      "commitment_hash": "fae30b7b9f804e6f3f020d3e92da7b443c36fa41072ce48b31e1c867acce3156"
+    },
+    {
+      "range": [
+        137000001,
+        138000000
+      ],
+      "max_n": 137151135,
+      "max_steps": 720,
+      "verification": "sampling-69-commit-open",
+      "commitment_hash": "22a5a80b31abcf9926cbd2281adac49cd1c85d471cd7191f69978a37b6745311"
+    },
+    {
+      "range": [
+        138000001,
+        139000000
+      ],
+      "max_n": 138535359,
+      "max_steps": 733,
+      "verification": "sampling-69-commit-open",
+      "commitment_hash": "01e176f5b2d04e2e3df23e8e6e802d1afa02d98ca43b7866ffd18fe420e3f413"
+    },
+    {
+      "range": [
+        139000001,
+        140000000
+      ],
+      "max_n": 139692862,
+      "max_steps": 733,
+      "verification": "sampling-70-commit-open",
+      "commitment_hash": "57dc6eea370385fc7cc151fa36e2139c3dd69493d1c608eebab6791867aeaa91"
+    },
+    {
+      "range": [
+        140000001,
+        141000000
+      ],
+      "max_n": 140425435,
+      "max_steps": 702,
+      "verification": "sampling-70-commit-open",
+      "commitment_hash": "88039982d34e0d33b5114e5374b3f2f6f38fcde7e926b44c2adc2a109bf0352b"
+    },
+    {
+      "range": [
+        141000001,
+        142000000
+      ],
+      "max_n": 141978617,
+      "max_steps": 733,
+      "verification": "sampling-71-commit-open",
+      "commitment_hash": "1f7562dc94e892b8a4494f380127ef49264a975c8519567c4c804fd04d6a6dbf"
+    },
+    {
+      "range": [
+        142000001,
+        143000000
+      ],
+      "max_n": 142886379,
+      "max_steps": 715,
+      "verification": "sampling-71-commit-open",
+      "commitment_hash": "66b77e5c1da3d68cc176897e3cd15baa51f7b22e97bb1616b2b29ad222cb821c"
+    },
+    {
+      "range": [
+        143000001,
+        144000000
+      ],
+      "max_n": 143388287,
+      "max_steps": 945,
+      "verification": "sampling-72-commit-open",
+      "commitment_hash": "4d786478271629854ae331a63eda158e6753f2debf8420ee18c6e122537748c9"
+    },
+    {
+      "range": [
+        144000001,
+        145000000
+      ],
+      "max_n": 144091295,
+      "max_steps": 733,
+      "verification": "sampling-72-commit-open",
+      "commitment_hash": "23dfbfeba9f0f8954e9f07967fa0184e3e4c3ffa713d40b0e8ce8417a2f3e727"
+    },
+    {
+      "range": [
+        145000001,
+        146000000
+      ],
+      "max_n": 145324775,
+      "max_steps": 808,
+      "verification": "sampling-73-commit-open",
+      "commitment_hash": "a74183212cf48099e13d5bb7623021d1e5adc8999c007d5ef6f91a69c7b44dc4"
+    },
+    {
+      "range": [
+        146000001,
+        147000000
+      ],
+      "max_n": 146124543,
+      "max_steps": 746,
+      "verification": "sampling-73-commit-open",
+      "commitment_hash": "87d11a132dcc680e0467202312607af02d689be62d44b36199618a10b5e68563"
+    },
+    {
+      "range": [
+        147000001,
+        148000000
+      ],
+      "max_n": 147166140,
+      "max_steps": 746,
+      "verification": "sampling-74-commit-open",
+      "commitment_hash": "2e02c783f9ff9dc0a29e479589b04bdfa4f859e0acd96f2e73300fe04a042065"
+    },
+    {
+      "range": [
+        148000001,
+        149000000
+      ],
+      "max_n": 148148295,
+      "max_steps": 808,
+      "verification": "sampling-74-commit-open",
+      "commitment_hash": "260f14e3f91299b490368c11cb156956fd8fa5dca0f083ad64617be10d7bf852"
+    },
+    {
+      "range": [
+        149000001,
+        150000000
+      ],
+      "max_n": 149173961,
+      "max_steps": 715,
+      "verification": "sampling-75-commit-open",
+      "commitment_hash": "fb8ae88e1d29b44912d76c3d94315537853d5cdad875d329663ef9402928f711"
+    },
+    {
+      "range": [
+        150000001,
+        151000000
+      ],
+      "max_n": 150714795,
+      "max_steps": 715,
+      "verification": "sampling-75-commit-open",
+      "commitment_hash": "efcc4c3558c587c8f4468f1e68a19ce3b913fd80cf63777d5060788efbb27128"
+    },
+    {
+      "range": [
+        151000001,
+        152000000
+      ],
+      "max_n": 151799881,
+      "max_steps": 746,
+      "verification": "sampling-76-commit-open",
+      "commitment_hash": "78054496128c6e9c20d38f5ccffc153f5b8fabcb0e57a610f4df9ccdb24a8f52"
+    },
+    {
+      "range": [
+        152000001,
+        153000000
+      ],
+      "max_n": 152905883,
+      "max_steps": 697,
+      "verification": "sampling-76-commit-open",
+      "commitment_hash": "ced4338dc37ef0ba9f480c50df850299263604ef96e49903d264e21d6b950dbd"
+    },
+    {
+      "range": [
+        153000001,
+        154000000
+      ],
+      "max_n": 153666407,
+      "max_steps": 746,
+      "verification": "sampling-77-commit-open",
+      "commitment_hash": "1d15884a11760f5799eadfcd3208be48f8fb4fea69808d06af465b4d8ecebb72"
+    },
+    {
+      "range": [
+        154000001,
+        155000000
+      ],
+      "max_n": 154958319,
+      "max_steps": 684,
+      "verification": "sampling-77-commit-open",
+      "commitment_hash": "d9d67151b59a6eda563c732c4d136cc677969e9dbfa86222c35c082449fe99da"
+    },
+    {
+      "range": [
+        155000001,
+        156000000
+      ],
+      "max_n": 155428635,
+      "max_steps": 790,
+      "verification": "sampling-78-commit-open",
+      "commitment_hash": "7f3e5a0ff9ec1e004caa33123e425802945afc24e903d7fe88efe0ab7a04d57b"
+    },
+    {
+      "range": [
+        156000001,
+        157000000
+      ],
+      "max_n": 156977263,
+      "max_steps": 896,
+      "verification": "sampling-78-commit-open",
+      "commitment_hash": "b7b0fea128ea2b9065f2b56e1ebf6a0367c69ff5a6cf2c82a62ccf789dfa8079"
+    },
+    {
+      "range": [
+        157000001,
+        158000000
+      ],
+      "max_n": 157154471,
+      "max_steps": 728,
+      "verification": "sampling-79-commit-open",
+      "commitment_hash": "7e6ca951a35067f6089ed803088a95794e43db8f4c51989d89e140454307c01d"
+    },
+    {
+      "range": [
+        158000001,
+        159000000
+      ],
+      "max_n": 158560799,
+      "max_steps": 777,
+      "verification": "sampling-79-commit-open",
+      "commitment_hash": "3af3e7477f7869dd1e5a5e1222f97b935e68bb6d8e2fb54bba19ad37cc4c5c68"
+    },
+    {
+      "range": [
+        159000001,
+        160000000
+      ],
+      "max_n": 159725945,
+      "max_steps": 728,
+      "verification": "sampling-80-commit-open",
+      "commitment_hash": "f9c480f0820ee629f1474d30538dad28af74761f5ec3b4b74c9765367f32f0be"
+    },
+    {
+      "range": [
+        160000001,
+        161000000
+      ],
+      "max_n": 160747177,
+      "max_steps": 710,
+      "verification": "sampling-80-commit-open",
+      "commitment_hash": "4e6d0eb349b4d72d78494e8efc3caab2cfc93fa384e8e0e615b366ad860341ea"
+    },
+    {
+      "range": [
+        161000001,
+        162000000
+      ],
+      "max_n": 161903094,
+      "max_steps": 697,
+      "verification": "sampling-81-commit-open",
+      "commitment_hash": "c34041d385d02c8084c8ef55144c62532637e3bb6a4f5b794c6e34465f853406"
+    },
+    {
+      "range": [
+        162000001,
+        163000000
+      ],
+      "max_n": 162668779,
+      "max_steps": 697,
+      "verification": "sampling-81-commit-open",
+      "commitment_hash": "d475af9155cd92707de1b425a51143cbf6b422b728b4dc6717d9ec62cc65c094"
+    },
+    {
+      "range": [
+        163000001,
+        164000000
+      ],
+      "max_n": 163284639,
+      "max_steps": 785,
+      "verification": "sampling-82-commit-open",
+      "commitment_hash": "b956320ef65781134f0ec1f9fbd0046c13d3d05d174b6550545355cd2c8576be"
+    },
+    {
+      "range": [
+        164000001,
+        165000000
+      ],
+      "max_n": 164190055,
+      "max_steps": 741,
+      "verification": "sampling-82-commit-open",
+      "commitment_hash": "ad750a5ada90069bd44df6f8e9438977f980d211c815825b9111bdbcfd82b6da"
+    },
+    {
+      "range": [
+        165000001,
+        166000000
+      ],
+      "max_n": 165276159,
+      "max_steps": 803,
+      "verification": "sampling-83-commit-open",
+      "commitment_hash": "f870885507346e594cd72226a19b24089d53752ec17cf8d63e888473dd8a0173"
+    },
+    {
+      "range": [
+        166000001,
+        167000000
+      ],
+      "max_n": 166896799,
+      "max_steps": 697,
+      "verification": "sampling-83-commit-open",
+      "commitment_hash": "6edbde794eeb149a9929be0cbe8cb40a3e99d705b11d181e3c9dae14bc637ba2"
+    },
+    {
+      "range": [
+        167000001,
+        168000000
+      ],
+      "max_n": 167820706,
+      "max_steps": 710,
+      "verification": "sampling-84-commit-open",
+      "commitment_hash": "3cb047e7ce3ff864d177774a74aaaca8e15f3e272ba6ef57d5d738fb4cfd762b"
+    },
+    {
+      "range": [
+        168000001,
+        169000000
+      ],
+      "max_n": 168476297,
+      "max_steps": 772,
+      "verification": "sampling-84-commit-open",
+      "commitment_hash": "16a1834814000ccae2a445784a563705e5a52c8a916082106b10d1a3ce20cc56"
+    },
+    {
+      "range": [
+        169000001,
+        170000000
+      ],
+      "max_n": 169941673,
+      "max_steps": 953,
+      "verification": "sampling-85-commit-open",
+      "commitment_hash": "cf7887935dc001ea5ee6b6675a86160ac0aa7ac1fb66a9c118b2550c59308d1b"
+    },
+    {
+      "range": [
+        170000001,
+        171000000
+      ],
+      "max_n": 170774866,
+      "max_steps": 741,
+      "verification": "sampling-85-commit-open",
+      "commitment_hash": "9e4a654ae946c92aefb698b0f94cb51303c562fc04939054c51b37313f2b8ba8"
+    },
+    {
+      "range": [
+        171000001,
+        172000000
+      ],
+      "max_n": 171416859,
+      "max_steps": 648,
+      "verification": "sampling-86-commit-open",
+      "commitment_hash": "f1437cfdf26e01ab3fc27532ae1f75dfa17bc82904fcc188994c853f8a5a95fb"
+    },
+    {
+      "range": [
+        172000001,
+        173000000
+      ],
+      "max_n": 172236769,
+      "max_steps": 816,
+      "verification": "sampling-86-commit-open",
+      "commitment_hash": "28c25a147ba4cafa42f33a3fd6eab98ee38a665b0319fdace5261c6a9c1a322b"
+    },
+    {
+      "range": [
+        173000001,
+        174000000
+      ],
+      "max_n": 173360041,
+      "max_steps": 723,
+      "verification": "sampling-87-commit-open",
+      "commitment_hash": "6e2df03c181d62a4ccc54768f475bcd59d0541f53748918392fd3f9f5a1996ed"
+    },
+    {
+      "range": [
+        174000001,
+        175000000
+      ],
+      "max_n": 174857215,
+      "max_steps": 785,
+      "verification": "sampling-87-commit-open",
+      "commitment_hash": "caeeaa43ec8390b503b5fe8d14e0c4d9cd38c377f9db8a6812a7cfe506e00c90"
+    },
+    {
+      "range": [
+        175000001,
+        176000000
+      ],
+      "max_n": 175864057,
+      "max_steps": 710,
+      "verification": "sampling-88-commit-open",
+      "commitment_hash": "59644584090891f9dbacc04ff2799b272a0532d5deb1a717a6af6ec884f04d92"
+    },
+    {
+      "range": [
+        176000001,
+        177000000
+      ],
+      "max_n": 176187369,
+      "max_steps": 754,
+      "verification": "sampling-88-commit-open",
+      "commitment_hash": "ea12e1a509f9997ed3b5e1ad7bcee390935b69820f2ac133ac19030245e6916b"
+    },
+    {
+      "range": [
+        177000001,
+        178000000
+      ],
+      "max_n": 177166590,
+      "max_steps": 723,
+      "verification": "sampling-89-commit-open",
+      "commitment_hash": "6d5a96ce4f7c47f22ce8a3d22083cb75dc3ef56f757bd8e3df26b5bd3e134198"
+    },
+    {
+      "range": [
+        178000001,
+        179000000
+      ],
+      "max_n": 178224267,
+      "max_steps": 679,
+      "verification": "sampling-89-commit-open",
+      "commitment_hash": "17cfdd9b12a5da407910fef112fe809e3471a754d8e1c914813626e1b6804878"
+    },
+    {
+      "range": [
+        179000001,
+        180000000
+      ],
+      "max_n": 179008815,
+      "max_steps": 860,
+      "verification": "sampling-90-commit-open",
+      "commitment_hash": "96592da6d7caabb89166e36a1fde853e44634d22aef5e76bf707abe193572a39"
+    },
+    {
+      "range": [
+        180000001,
+        181000000
+      ],
+      "max_n": 180840575,
+      "max_steps": 705,
+      "verification": "sampling-90-commit-open",
+      "commitment_hash": "0f95f633415d0400447a36b055e2999ed3ba46f6404ef9879c7efb1efb640354"
+    },
+    {
+      "range": [
+        181000001,
+        182000000
+      ],
+      "max_n": 181222747,
+      "max_steps": 811,
+      "verification": "sampling-91-commit-open",
+      "commitment_hash": "62c1cfca673e93dd3951ce8959ef673aefe33381daa4b41dd4cf34796c449ed5"
+    },
+    {
+      "range": [
+        182000001,
+        183000000
+      ],
+      "max_n": 182280254,
+      "max_steps": 723,
+      "verification": "sampling-91-commit-open",
+      "commitment_hash": "cf3e7226db21df52c24aaaeaeafe7d2d1921796916823cce42be47a71decd71f"
+    },
+    {
+      "range": [
+        183000001,
+        184000000
+      ],
+      "max_n": 183002377,
+      "max_steps": 692,
+      "verification": "sampling-92-commit-open",
+      "commitment_hash": "25b8be96bc57936b3df987618cdc4c073d4f220ed74b3060416e9b36f524074b"
+    },
+    {
+      "range": [
+        184000001,
+        185000000
+      ],
+      "max_n": 184077951,
+      "max_steps": 736,
+      "verification": "sampling-92-commit-open",
+      "commitment_hash": "2f5446e21cd00befb65baafb6ebb23f3e322801b410beb3d45c04147268e2767"
+    },
+    {
+      "range": [
+        185000001,
+        186000000
+      ],
+      "max_n": 185272423,
+      "max_steps": 723,
+      "verification": "sampling-93-commit-open",
+      "commitment_hash": "8ded222b26454bce5763cd33f119ff06de278f10a134b7072de2d4730a2195e7"
+    },
+    {
+      "range": [
+        186000001,
+        187000000
+      ],
+      "max_n": 186257148,
+      "max_steps": 736,
+      "verification": "sampling-93-commit-open",
+      "commitment_hash": "6c6c6a7d630b2c14d1df026c9af10e608a631b2af65f95a906714fe4ef8641c7"
+    },
+    {
+      "range": [
+        187000001,
+        188000000
+      ],
+      "max_n": 187500187,
+      "max_steps": 798,
+      "verification": "sampling-94-commit-open",
+      "commitment_hash": "6ab1d5d3abab78abe183c37e47899994ce9da6d3c203615a4315dd6c813fa43b"
+    },
+    {
+      "range": [
+        188000001,
+        189000000
+      ],
+      "max_n": 188798296,
+      "max_steps": 705,
+      "verification": "sampling-94-commit-open",
+      "commitment_hash": "17f5af110b8f981e87ca53e000fdbfbfdc6ecc3fcba3516000fc14fa92fe6893"
+    },
+    {
+      "range": [
+        189000001,
+        190000000
+      ],
+      "max_n": 189535835,
+      "max_steps": 767,
+      "verification": "sampling-95-commit-open",
+      "commitment_hash": "b1546168b3fda0e5c882b4faa40ff6c8781a4a6c0134de68fe9cf1fbd7e275f0"
+    },
+    {
+      "range": [
+        190000001,
+        191000000
+      ],
+      "max_n": 190712319,
+      "max_steps": 705,
+      "verification": "sampling-95-commit-open",
+      "commitment_hash": "fb12e95dd80a44ccee6fd2f1b30f0280a1ff89c038ec5db45f67ca2677efec18"
+    },
+    {
+      "range": [
+        191000001,
+        192000000
+      ],
+      "max_n": 191184382,
+      "max_steps": 948,
+      "verification": "sampling-96-commit-open",
+      "commitment_hash": "5d39c635ed890785e74ed32c2ee0a07ad83162eb99956aa9837f9bf9648febd8"
+    },
+    {
+      "range": [
+        192000001,
+        193000000
+      ],
+      "max_n": 192121726,
+      "max_steps": 736,
+      "verification": "sampling-96-commit-open",
+      "commitment_hash": "e3a02aa3cf194b52ca2cbc632dabb5d0abb38d06fe277fa38a9f468494a338f5"
+    },
+    {
+      "range": [
+        193000001,
+        194000000
+      ],
+      "max_n": 193766366,
+      "max_steps": 811,
+      "verification": "sampling-97-commit-open",
+      "commitment_hash": "8e97057d94a856e1684cfed093fbe9fbc4d5e9eaa3e6caab79af3a8f131e25b4"
+    },
+    {
+      "range": [
+        194000001,
+        195000000
+      ],
+      "max_n": 194651817,
+      "max_steps": 705,
+      "verification": "sampling-97-commit-open",
+      "commitment_hash": "a907da67b24178f50823953d54a4ba4585b4b662fa0bcffeebf5e1da97a108d8"
+    },
+    {
+      "range": [
+        195000001,
+        196000000
+      ],
+      "max_n": 195882855,
+      "max_steps": 811,
+      "verification": "sampling-98-commit-open",
+      "commitment_hash": "7bd3aaab7331c8dd9abcae7a198238b215851d18b78e98d2d3e842b8a25de799"
+    },
+    {
+      "range": [
+        196000001,
+        197000000
+      ],
+      "max_n": 196213995,
+      "max_steps": 749,
+      "verification": "sampling-98-commit-open",
+      "commitment_hash": "6c63623dbf8e980fccccbd40f575682602286f6369f2240de1913f9a682b3db7"
+    },
+    {
+      "range": [
+        197000001,
+        198000000
+      ],
+      "max_n": 197474331,
+      "max_steps": 718,
+      "verification": "sampling-99-commit-open",
+      "commitment_hash": "39264fa24b3b96b90bae344d07956efdd04f0273b573c474ea0f65c87488ca03"
+    },
+    {
+      "range": [
+        198000001,
+        199000000
+      ],
+      "max_n": 198210791,
+      "max_steps": 749,
+      "verification": "sampling-99-commit-open",
+      "commitment_hash": "deab0397a4abf99b409bce3e971b7cb2f1aa5dca8a00dafd203b8557958b63af"
+    },
+    {
+      "range": [
+        199000001,
+        200000000
+      ],
+      "max_n": 199675611,
+      "max_steps": 780,
+      "verification": "sampling-100-commit-open",
+      "commitment_hash": "f592968a9679000a76bb5717c22495a24473317bea2c783f96cd9123343c39c1"
+    },
+    {
+      "range": [
+        200000001,
+        201000000
+      ],
+      "max_n": 200226031,
+      "max_steps": 780,
+      "verification": "sampling-100-commit-open",
+      "commitment_hash": "3c7e22ed7e94f9894a7808ef3c263baa4f8d9586ea75133648ff8347a5d15fd1"
+    },
+    {
+      "range": [
+        201000001,
+        202000000
+      ],
+      "max_n": 201612272,
+      "max_steps": 687,
+      "verification": "sampling-101-commit-open",
+      "commitment_hash": "816550a0dfb00268a273e46e3ac402b0f700812892c933189ab3700bd254ec50"
+    },
+    {
+      "range": [
+        202000001,
+        203000000
+      ],
+      "max_n": 202324095,
+      "max_steps": 749,
+      "verification": "sampling-101-commit-open",
+      "commitment_hash": "15b35a0f9a0d8ed855c5274d6eb73bb79435ed293fb8aa6a35573c1f3bc1a237"
+    },
+    {
+      "range": [
+        203000001,
+        204000000
+      ],
+      "max_n": 203875591,
+      "max_steps": 806,
+      "verification": "sampling-102-commit-open",
+      "commitment_hash": "301fa03cf69ebc344d6df0eb3608eba3002661e7e89951121af957bd97d32860"
+    },
+    {
+      "range": [
+        204000001,
+        205000000
+      ],
+      "max_n": 204888542,
+      "max_steps": 749,
+      "verification": "sampling-102-commit-open",
+      "commitment_hash": "b35bb6ee54e2503dda2db759d556b36075fa4754399515c4d866bb69603077ca"
+    },
+    {
+      "range": [
+        205000001,
+        206000000
+      ],
+      "max_n": 205061247,
+      "max_steps": 762,
+      "verification": "sampling-103-commit-open",
+      "commitment_hash": "9dab8a973a266361039f7c4bbe190fc843fe1fca8f084747a3667286f748a299"
+    },
+    {
+      "range": [
+        206000001,
+        207000000
+      ],
+      "max_n": 206718966,
+      "max_steps": 762,
+      "verification": "sampling-103-commit-open",
+      "commitment_hash": "b8264a3aec4f868233f253cff2009008e8fc06fffe04069bc9f826a10bac93ba"
+    },
+    {
+      "range": [
+        207000001,
+        208000000
+      ],
+      "max_n": 207803039,
+      "max_steps": 731,
+      "verification": "sampling-104-commit-open",
+      "commitment_hash": "66e80fca68c139e6be7ef8d12757038249e29a218694539f582764ebb3e5e770"
+    },
+    {
+      "range": [
+        208000001,
+        209000000
+      ],
+      "max_n": 208266943,
+      "max_steps": 700,
+      "verification": "sampling-104-commit-open",
+      "commitment_hash": "5ae620ab00de3801795f8a8beabf6bd48f8487050ae9e7779095dbd69c6d9db2"
+    },
+    {
+      "range": [
+        209000001,
+        210000000
+      ],
+      "max_n": 209303017,
+      "max_steps": 899,
+      "verification": "sampling-105-commit-open",
+      "commitment_hash": "06314c812e64aa95343a14eca6c77c7d025946dd31a15108b29d4b01dad0556e"
+    },
+    {
+      "range": [
+        210000001,
+        211000000
+      ],
+      "max_n": 210937711,
+      "max_steps": 793,
+      "verification": "sampling-105-commit-open",
+      "commitment_hash": "bd99607b4e1df36726f041819798b9591df3d96f1fe8b8e1ce5f2292d0af351a"
+    },
+    {
+      "range": [
+        211000001,
+        212000000
+      ],
+      "max_n": 211414398,
+      "max_steps": 780,
+      "verification": "sampling-106-commit-open",
+      "commitment_hash": "7152ea37a5444e947c8e899d0e56e10daff987a7bff8e089fe0c247c44d6497e"
+    },
+    {
+      "range": [
+        212000001,
+        213000000
+      ],
+      "max_n": 212931999,
+      "max_steps": 731,
+      "verification": "sampling-106-commit-open",
+      "commitment_hash": "b989b61dda2f3c515ee0348ad0fbe2d6956531cd97d198f257bb8f12cf098671"
+    },
+    {
+      "range": [
+        213000001,
+        214000000
+      ],
+      "max_n": 213227815,
+      "max_steps": 762,
+      "verification": "sampling-107-commit-open",
+      "commitment_hash": "f82133fb2db26101bebff27a8fe8e7db00822d4150462ba65756f9ec5ea0d465"
+    },
+    {
+      "range": [
+        214000001,
+        215000000
+      ],
+      "max_n": 214329569,
+      "max_steps": 713,
+      "verification": "sampling-107-commit-open",
+      "commitment_hash": "46a40993ce58a12831590d36bb94091fdbc228deeba1abb36680d77cbd0556d0"
+    },
+    {
+      "range": [
+        215000001,
+        216000000
+      ],
+      "max_n": 215082431,
+      "max_steps": 943,
+      "verification": "sampling-108-commit-open",
+      "commitment_hash": "50b508f1eb45b87a50ca0b872066114ed05216463454771769c9fe373a072b18"
+    },
+    {
+      "range": [
+        216000001,
+        217000000
+      ],
+      "max_n": 216136943,
+      "max_steps": 731,
+      "verification": "sampling-108-commit-open",
+      "commitment_hash": "c05e091cda73bbd94ee0efe5471e4c6e78c57c1aaab310146306acb51994d552"
+    },
+    {
+      "range": [
+        217000001,
+        218000000
+      ],
+      "max_n": 217987163,
+      "max_steps": 806,
+      "verification": "sampling-109-commit-open",
+      "commitment_hash": "7738d6671ca210643d88643cafd7c0f92a23efd43f73a4599d556c418ae5ba24"
+    },
+    {
+      "range": [
+        218000001,
+        219000000
+      ],
+      "max_n": 218920073,
+      "max_steps": 744,
+      "verification": "sampling-109-commit-open",
+      "commitment_hash": "c48a49eb48fbe9711348ab2dfb0458ea716a15f32e8809761e4b70c78670d744"
+    },
+    {
+      "range": [
+        219000001,
+        220000000
+      ],
+      "max_n": 219186815,
+      "max_steps": 744,
+      "verification": "solo-full-1",
+      "commitment_hash": "7e286d40822e8c508376998ed7bdf78093531f8672f3214bec432c1c57e88c4a"
+    },
+    {
+      "range": [
+        220000001,
+        221000000
+      ],
+      "max_n": 220740745,
+      "max_steps": 744,
+      "verification": "solo-full-1",
+      "commitment_hash": "411216b5cf59506a58e5619d04a893aca9a5fbf7ee7989f306ddc0e265dcdcf1"
+    },
+    {
+      "range": [
+        221000001,
+        222000000
+      ],
+      "max_n": 221142948,
+      "max_steps": 713,
+      "verification": "solo-full-2",
+      "commitment_hash": "a6518239e2925c5ed345478d8db3a82311e949487d4c2f575c27645d31cddb34"
+    },
+    {
+      "range": [
+        222000001,
+        223000000
+      ],
+      "max_n": 222222443,
+      "max_steps": 806,
+      "verification": "solo-full-2",
+      "commitment_hash": "675355b84b655b94e84c5b43257f9beec0399e25946375d239d7e2a6582645a8"
+    },
+    {
+      "range": [
+        223000001,
+        224000000
+      ],
+      "max_n": 223760940,
+      "max_steps": 713,
+      "verification": "solo-full-3",
+      "commitment_hash": "2ff2b36f85e594eac7ffd5d227013541a8d047c623c6f642905a2f540a936e43"
+    },
+    {
+      "range": [
+        224000001,
+        225000000
+      ],
+      "max_n": 224635062,
+      "max_steps": 775,
+      "verification": "solo-full-3",
+      "commitment_hash": "36e3ca69fa19c988ae8a8daa3daf3a328aa612950968f61a9909dbafcbf15d7c"
+    },
+    {
+      "range": [
+        225000001,
+        226000000
+      ],
+      "max_n": 225763326,
+      "max_steps": 762,
+      "verification": "solo-full-4",
+      "commitment_hash": "7a9be3a6154ff6b5cd56377c83a2161f133e2016c1e3ec8afe5e7efff078dd5a"
+    },
+    {
+      "range": [
+        226000001,
+        227000000
+      ],
+      "max_n": 226588897,
+      "max_steps": 956,
+      "verification": "solo-full-4",
+      "commitment_hash": "656b84417da57dba6299ff9687867d8bed7f733ba3240b4acaee7c3956147a07"
+    },
+    {
+      "range": [
+        227000001,
+        228000000
+      ],
+      "max_n": 227588847,
+      "max_steps": 788,
+      "verification": "solo-full-5",
+      "commitment_hash": "660f61a7a9662c37cdcba0cc6dbbb8ea0e03e241ab38c23269faabd011a01505"
+    },
+    {
+      "range": [
+        228000001,
+        229000000
+      ],
+      "max_n": 228980455,
+      "max_steps": 726,
+      "verification": "solo-full-5",
+      "commitment_hash": "59f5d669f58ff00b4c38eaec41a9c7aaef6af067102395bdd755d43623b9f448"
+    },
+    {
+      "range": [
+        229000001,
+        230000000
+      ],
+      "max_n": 229649025,
+      "max_steps": 819,
+      "verification": "solo-full-6",
+      "commitment_hash": "0e9dd157b6ca8095bfceee0705ce8828ce0d9f565a00bd2013d7120949bfcc39"
+    },
+    {
+      "range": [
+        230000001,
+        231000000
+      ],
+      "max_n": 230499611,
+      "max_steps": 744,
+      "verification": "solo-full-6",
+      "commitment_hash": "add909efb82015beac7e05005583c935603eb79b1052536de7634b9d1eb01b43"
+    },
+    {
+      "range": [
+        231000001,
+        232000000
+      ],
+      "max_n": 231812223,
+      "max_steps": 757,
+      "verification": "solo-full-7",
+      "commitment_hash": "2677636a9fedc494a526e3bb192eb57271fb09b928bb54d972219019a51f5882"
+    },
+    {
+      "range": [
+        232000001,
+        233000000
+      ],
+      "max_n": 232558831,
+      "max_steps": 757,
+      "verification": "solo-full-7",
+      "commitment_hash": "a110b56c946036cbc45474023e8f9a21bc70a9d79848d377722841e8a4cf48dd"
+    },
+    {
+      "range": [
+        233000001,
+        234000000
+      ],
+      "max_n": 233142953,
+      "max_steps": 788,
+      "verification": "solo-full-8",
+      "commitment_hash": "47e453b69d00c8f3581edca512a77c04c24f8a3500daa4b7930333d4a9c42ba1"
+    },
+    {
+      "range": [
+        234000001,
+        235000000
+      ],
+      "max_n": 234485409,
+      "max_steps": 713,
+      "verification": "solo-full-8",
+      "commitment_hash": "dc6be79df649fcbe4fcde0134e3ca9ae083272fdd62afd7d6bb391f2fdd77a6a"
+    },
+    {
+      "range": [
+        235000001,
+        236000000
+      ],
+      "max_n": 235465895,
+      "max_steps": 894,
+      "verification": "solo-full-9",
+      "commitment_hash": "6df732fa5f5eb5f6de8b09a3856e273803593df60ba29107452ee3a8e766a628"
+    },
+    {
+      "range": [
+        236000001,
+        237000000
+      ],
+      "max_n": 236222121,
+      "max_steps": 726,
+      "verification": "solo-full-9",
+      "commitment_hash": "56b66b14f371fd42423fe899711b26076eeea33b05097d5b1a4987119cf3106d"
+    },
+    {
+      "range": [
+        237000001,
+        238000000
+      ],
+      "max_n": 237841199,
+      "max_steps": 775,
+      "verification": "solo-full-10",
+      "commitment_hash": "fc3f0bc4f3fbd4cb3931f70873d2cdd811a0010a986b07a16811d2e1aa117992"
+    },
+    {
+      "range": [
+        238000001,
+        239000000
+      ],
+      "max_n": 238979239,
+      "max_steps": 757,
+      "verification": "solo-full-10",
+      "commitment_hash": "63f03817b759a77243a78f1f10a4d7ef07d251515ed42b64ce808e6f6cfd63f7"
+    },
+    {
+      "range": [
+        239000001,
+        240000000
+      ],
+      "max_n": 239588918,
+      "max_steps": 726,
+      "verification": "solo-full-11",
+      "commitment_hash": "03dab5907da737c628975fcc7e37bfd88db19ec7dd6742e52b08316ea23977af"
+    },
+    {
+      "range": [
+        240000001,
+        241000000
+      ],
+      "max_n": 240718975,
+      "max_steps": 726,
+      "verification": "solo-full-11",
+      "commitment_hash": "e326483e360cff6f4f735d3fa0d58eda156cd9e71aefad75e1b0bdde46226619"
+    },
+    {
+      "range": [
+        241000001,
+        242000000
+      ],
+      "max_n": 241630329,
+      "max_steps": 814,
+      "verification": "solo-full-12",
+      "commitment_hash": "0cb6ba499bbe81aa50a98c185f0a4abe52244456b8f9f9eec314ec8ad45a915b"
+    },
+    {
+      "range": [
+        242000001,
+        243000000
+      ],
+      "max_n": 242854642,
+      "max_steps": 695,
+      "verification": "solo-full-12",
+      "commitment_hash": "dc53ad50af5b0c92825944a5275a3c1d6403639a2cc73aee3da8fac479193049"
+    },
+    {
+      "range": [
+        243000001,
+        244000000
+      ],
+      "max_n": 243040338,
+      "max_steps": 726,
+      "verification": "solo-full-13",
+      "commitment_hash": "eb651e82422f02dc04dd76ea4bee7cabb112237b89268193c77c0fb2d320a726"
+    },
+    {
+      "range": [
+        244000001,
+        245000000
+      ],
+      "max_n": 244926959,
+      "max_steps": 783,
+      "verification": "solo-full-13",
+      "commitment_hash": "1dbee8b9fc8c922cddf133454d433da738c1d794b38585d0c5bc9f7b06342e7e"
+    },
+    {
+      "range": [
+        245000001,
+        246000000
+      ],
+      "max_n": 245235559,
+      "max_steps": 801,
+      "verification": "solo-full-14",
+      "commitment_hash": "142d08375dc8bd5d0f1fb2da93efffe17f1cfc60b486ccbbb11243ff6a723a9a"
+    },
+    {
+      "range": [
+        246000001,
+        247000000
+      ],
+      "max_n": 246285083,
+      "max_steps": 739,
+      "verification": "solo-full-14",
+      "commitment_hash": "ce3f7a55386e146f1178960cdac944e432ce41f8b9c46343845ed0624339b67e"
+    },
+    {
+      "range": [
+        247000001,
+        248000000
+      ],
+      "max_n": 247914239,
+      "max_steps": 801,
+      "verification": "solo-full-15",
+      "commitment_hash": "f23f3af1b1b7c59a237dc5cfb67c64c206df9dcd45e4380919c28772dc7b10da"
+    },
+    {
+      "range": [
+        248000001,
+        249000000
+      ],
+      "max_n": 248333339,
+      "max_steps": 739,
+      "verification": "solo-full-15",
+      "commitment_hash": "e60b11a01a13d53615b81cded4e701d0cd3ea8d2fa1bd8d5ff3e01284e095fa0"
+    },
+    {
+      "range": [
+        249000001,
+        250000000
+      ],
+      "max_n": 249645217,
+      "max_steps": 708,
+      "verification": "solo-full-16",
+      "commitment_hash": "a30eb33f9104abe695073dc23ea8acd4316b33f7feb0c724681cecf951f2f797"
+    },
+    {
+      "range": [
+        250000001,
+        251000000
+      ],
+      "max_n": 250000249,
+      "max_steps": 801,
+      "verification": "solo-full-16",
+      "commitment_hash": "3f0cce347b7d43660fad763439cabc5db2f6654d1f3cbde1dd42f42893a47060"
+    },
+    {
+      "range": [
+        251000001,
+        252000000
+      ],
+      "max_n": 251731056,
+      "max_steps": 708,
+      "verification": "solo-full-17",
+      "commitment_hash": "7df5efa64cd25ccfa6ecd5b0802be1ef0c54c4ea4f9a42b77e262350de1ab096"
+    },
+    {
+      "range": [
+        252000001,
+        253000000
+      ],
+      "max_n": 252714446,
+      "max_steps": 770,
+      "verification": "solo-full-17",
+      "commitment_hash": "bb35443ac58faaa28f837788c9e75d1b459f80c193de6154b9964de67b198077"
+    },
+    {
+      "range": [
+        253000001,
+        254000000
+      ],
+      "max_n": 253411071,
+      "max_steps": 770,
+      "verification": "solo-full-18",
+      "commitment_hash": "f16d98b21e96e0b78ba408dbddf040f883a36a1b5cd553485e7160fb41ab9786"
+    },
+    {
+      "range": [
+        254000001,
+        255000000
+      ],
+      "max_n": 254912508,
+      "max_steps": 951,
+      "verification": "solo-full-18",
+      "commitment_hash": "3302f3254055fa66f624c2ab1afbec1e50d5430918990dc1f61d3e6f5a2d3e18"
+    },
+    {
+      "range": [
+        255000001,
+        256000000
+      ],
+      "max_n": 255885961,
+      "max_steps": 708,
+      "verification": "solo-full-19",
+      "commitment_hash": "ff6de046036e039a5a0d3621bdc3cc6d24c2e58aca8cd1157bc9d375835543a7"
+    },
+    {
+      "range": [
+        256000001,
+        257000000
+      ],
+      "max_n": 256162300,
+      "max_steps": 739,
+      "verification": "solo-full-19",
+      "commitment_hash": "e8c91271921c611bfcf66c2860e4d47d10ebadddc7d34549f69b130ee4ceef27"
+    },
+    {
+      "range": [
+        257000001,
+        258000000
+      ],
+      "max_n": 257637513,
+      "max_steps": 690,
+      "verification": "solo-full-20",
+      "commitment_hash": "d9c7d00b410bc9cc885e29e848b5fbe7d66b6d2a0fcf6bbb8c2b3c5906d5d447"
+    },
+    {
+      "range": [
+        258000001,
+        259000000
+      ],
+      "max_n": 258355154,
+      "max_steps": 814,
+      "verification": "solo-full-20",
+      "commitment_hash": "7f43e4df03b88887feb27fd64a108b42cfa4f812ce1f940d33514ffc2f4b02b0"
+    },
+    {
+      "range": [
+        259000001,
+        260000000
+      ],
+      "max_n": 259460827,
+      "max_steps": 752,
+      "verification": "solo-full-21",
+      "commitment_hash": "463e5c04ce461b45bbf1069bb44e125873bc73501fbf0c7e85ad313bef53bdee"
+    },
+    {
+      "range": [
+        260000001,
+        261000000
+      ],
+      "max_n": 260188335,
+      "max_steps": 739,
+      "verification": "solo-full-21",
+      "commitment_hash": "a7efbe55149003ea73900bdb7d89ed9c3ff910d467cc21b2891651e42cdc00c4"
+    },
+    {
+      "range": [
+        261000001,
+        262000000
+      ],
+      "max_n": 261628694,
+      "max_steps": 752,
+      "verification": "solo-full-22",
+      "commitment_hash": "be1b724c9626fc7d90aaa477be213d7501447f86b4ba8c3dbb9d509bcb9e3cfd"
+    },
+    {
+      "range": [
+        262000001,
+        263000000
+      ],
+      "max_n": 262285823,
+      "max_steps": 783,
+      "verification": "solo-full-22",
+      "commitment_hash": "a0588eb4e0a51eda01f1597fa139d37df5aaa384e5136f07b67729b7e802b2a8"
+    },
+    {
+      "range": [
+        263000001,
+        264000000
+      ],
+      "max_n": 263374747,
+      "max_steps": 814,
+      "verification": "solo-full-23",
+      "commitment_hash": "47badda43b61322a3bf9746a61854613d9849efdf49cc147295d88847fda786a"
+    },
+    {
+      "range": [
+        264000001,
+        265000000
+      ],
+      "max_n": 264281054,
+      "max_steps": 752,
+      "verification": "solo-full-23",
+      "commitment_hash": "a9f0b365c919e4297c8c958739336d475149f947d0ae4a4fb2e9cd20dd2bc259"
+    },
+    {
+      "range": [
+        265000001,
+        266000000
+      ],
+      "max_n": 265198153,
+      "max_steps": 721,
+      "verification": "solo-full-24",
+      "commitment_hash": "7141227c5b73e903529ae38ef481c51deadd32585bfbc476a42dd73c2eb34f0f"
+    },
+    {
+      "range": [
+        266000001,
+        267000000
+      ],
+      "max_n": 266968041,
+      "max_steps": 783,
+      "verification": "solo-full-24",
+      "commitment_hash": "6b8e4b93c939994b38fdb542afc81b6a1b00b65a01e7f6e27ec954c66ce40e0f"
+    },
+    {
+      "range": [
+        267000001,
+        268000000
+      ],
+      "max_n": 267011559,
+      "max_steps": 721,
+      "verification": "ledger-yuuka-yuuka-verify",
+      "commitment_hash": "73112345a6bdd2add997224161d40eb889710ef18945a36afb327236d252f3a0"
+    },
+    {
+      "range": [
+        268000001,
+        269000000
+      ],
+      "max_n": 268549803,
+      "max_steps": 964,
+      "verification": "ledger-yuuka-yuuka-verify",
+      "commitment_hash": "57b5991627540dc53f2596e8074b5863a8421929e186708475fe4b9000ee3042"
+    },
+    {
+      "range": [
+        269000001,
+        270000000
+      ],
+      "max_n": 269866454,
+      "max_steps": 752,
+      "verification": "ledger-yuuka-yuuka-verify",
+      "commitment_hash": "87508b3ac92a5faa43e54313228a9d8a873e2983c85d2196b27042b16041622e"
+    },
+    {
+      "range": [
+        270000001,
+        271000000
+      ],
+      "max_n": 270116287,
+      "max_steps": 796,
+      "verification": "ledger-yuuka-yuuka-verify",
+      "commitment_hash": "7a943757a5c0f83ed58fb1f431f403d6cedcb7d438a6f34781dbc881045a78b7"
+    },
+    {
+      "range": [
+        271000001,
+        272000000
+      ],
+      "max_n": 271834121,
+      "max_steps": 809,
+      "verification": "ledger-yuuka-yuuka-verify",
+      "commitment_hash": "954f3357eee6efcc8628e6106ff33a9a69b9f5c683b48ed273566c140818666d"
+    },
+    {
+      "range": [
+        272000001,
+        273000000
+      ],
+      "max_n": 272175012,
+      "max_steps": 690,
+      "verification": "ledger-yuuka-yuuka-verify",
+      "commitment_hash": "2fe5e03b91d92f476b6f51dbed289ee8f88ee9a3f8d38cf1092ff5f5d2682b17"
+    },
+    {
+      "range": [
+        273000001,
+        274000000
+      ],
+      "max_n": 273184722,
+      "max_steps": 752,
+      "verification": "ledger-yuuka-yuuka-verify",
+      "commitment_hash": "fc0f467b5e92aba2fc108ee61e2e9e263f4690bf1eb34fa3e879d9d41e8252c1"
+    },
+    {
+      "range": [
+        274000001,
+        275000000
+      ],
+      "max_n": 274302270,
+      "max_steps": 721,
+      "verification": "ledger-yuuka-yuuka-verify",
+      "commitment_hash": "224290ed5ee06d453d2a14096fe5351a374ce01cacf9860c36bd3e9cfb933903"
+    },
+    {
+      "range": [
+        275000001,
+        276000000
+      ],
+      "max_n": 275625289,
+      "max_steps": 765,
+      "verification": "ledger-yuuka-yuuka-verify",
+      "commitment_hash": "d2cf639506d5b4bbc3db8206f905a4b63bf6bb5745d0a2d4ebe65e0bdf3583d2"
+    },
+    {
+      "range": [
+        276000001,
+        277000000
+      ],
+      "max_n": 276116895,
+      "max_steps": 734,
+      "verification": "ledger-yuuka-yuuka-verify",
+      "commitment_hash": "6279cd6da73fd1e554756db6fc30eb0a3a36bf33dedfa968f5d83caf0b751496"
+    },
+    {
+      "range": [
+        277000001,
+        278000000
+      ],
+      "max_n": 277070718,
+      "max_steps": 734,
+      "verification": "ledger-yuuka-yuuka-verify",
+      "commitment_hash": "228bf47b5d33a98192cadacacbed73e2c8c9486c200810034dd6e8f1a4f04a86"
+    },
+    {
+      "range": [
+        278000001,
+        279000000
+      ],
+      "max_n": 278170379,
+      "max_steps": 703,
+      "verification": "ledger-yuuka-yuuka-verify",
+      "commitment_hash": "fa64c4519e7e2f3b3a56e5a2761c5edbb522e7a6f379eba2665c207706962e2f"
+    },
+    {
+      "range": [
+        279000001,
+        280000000
+      ],
+      "max_n": 279070689,
+      "max_steps": 902,
+      "verification": "ledger-yuuka-yuuka-verify",
+      "commitment_hash": "3052f258762c6a7da177e76c9ce2ea1a38be159e2e062db170a8d7494affb9c3"
+    },
+    {
+      "range": [
+        280000001,
+        281000000
+      ],
+      "max_n": 280050153,
+      "max_steps": 734,
+      "verification": "ledger-yuuka-yuuka-verify",
+      "commitment_hash": "651425b06f2a84d4f33e38747b49e8a249d5f9481eada443c60ae3cd1e566e80"
+    },
+    {
+      "range": [
+        281000001,
+        282000000
+      ],
+      "max_n": 281250281,
+      "max_steps": 796,
+      "verification": "ledger-yuuka-yuuka-verify",
+      "commitment_hash": "502f880757be96853e899d07e1cbf54b65aef50d44c61a42892bc1e0a3dd32c2"
+    },
+    {
+      "range": [
+        282000001,
+        283000000
+      ],
+      "max_n": 282878127,
+      "max_steps": 871,
+      "verification": "ledger-yuuka-yuuka-verify",
+      "commitment_hash": "3305442fcfae7bc7632190c385c553b342a119fb31cf4875857e3aa821863479"
+    },
+    {
+      "range": [
+        283000001,
+        284000000
+      ],
+      "max_n": 283957234,
+      "max_steps": 734,
+      "verification": "ledger-yuuka-yuuka-verify",
+      "commitment_hash": "7dde6edb557e9bbc1c4423f3be44aed11f532786dac246872a8e0b899622c627"
+    },
+    {
+      "range": [
+        284000001,
+        285000000
+      ],
+      "max_n": 284947903,
+      "max_steps": 796,
+      "verification": "ledger-yuuka-yuuka-verify",
+      "commitment_hash": "841b15f1c28d811e8aeccecb56769b44001a1a9d738d310b553f1cee52389139"
+    },
+    {
+      "range": [
+        285000001,
+        286000000
+      ],
+      "max_n": 285772758,
+      "max_steps": 716,
+      "verification": "ledger-yuuka-yuuka-verify",
+      "commitment_hash": "a0c2dd30ff9abbb3d81908fcafac559f1da7051281f831322bb6c6e867eb7dee"
+    },
+    {
+      "range": [
+        286000001,
+        287000000
+      ],
+      "max_n": 286776574,
+      "max_steps": 946,
+      "verification": "ledger-yuuka-yuuka-verify",
+      "commitment_hash": "642bccf512f1f17f93d716948366447f08966d42c48f025178b669279379ef22"
+    },
+    {
+      "range": [
+        287000001,
+        288000000
+      ],
+      "max_n": 287827723,
+      "max_steps": 703,
+      "verification": "ledger-yuuka-yuuka-verify",
+      "commitment_hash": "62deb923c062bf56ec047de30115e3bc0a1106c67bbfe6c624a0fabe51aeb316"
+    },
+    {
+      "range": [
+        288000001,
+        289000000
+      ],
+      "max_n": 288182590,
+      "max_steps": 734,
+      "verification": "ledger-yuuka-yuuka-verify",
+      "commitment_hash": "d860372088da461f4c6749841bdf71853078fc48a5b98e8fe42191c854d29331"
+    },
+    {
+      "range": [
+        289000001,
+        290000000
+      ],
+      "max_n": 289727103,
+      "max_steps": 685,
+      "verification": "ledger-yuuka-yuuka-verify",
+      "commitment_hash": "f961540d45519c01fbfc4705c7246bd19fa2e99299dad7d369c9159d5ef5ed29"
+    },
+    {
+      "range": [
+        290000001,
+        291000000
+      ],
+      "max_n": 290649550,
+      "max_steps": 809,
+      "verification": "ledger-yuuka-yuuka-verify",
+      "commitment_hash": "bca41513d49add390311b9e029a809723ae2d61691fb65ba3eb2fcf6e8f006b5"
+    },
+    {
+      "range": [
+        291000001,
+        292000000
+      ],
+      "max_n": 291893430,
+      "max_steps": 747,
+      "verification": "ledger-yuuka-yuuka-verify",
+      "commitment_hash": "1bed0d358bf6e0204eef3184167bf1807b31372825a57a6ef8b3d7457b53ab81"
+    },
+    {
+      "range": [
+        292000001,
+        293000000
+      ],
+      "max_n": 292249086,
+      "max_steps": 747,
+      "verification": "ledger-yuuka-yuuka-verify",
+      "commitment_hash": "59861ed78986e48f9bb35d9260f815a02f2e78253e4e6da725e420a15e3af188"
+    },
+    {
+      "range": [
+        293000001,
+        294000000
+      ],
+      "max_n": 293824283,
+      "max_steps": 809,
+      "verification": "ledger-yuuka-yuuka-verify",
+      "commitment_hash": "80fe8b2e4ef7430f6c3d00508df4e20c48776fafe1ee8294120240f01425008a"
+    },
+    {
+      "range": [
+        294000001,
+        295000000
+      ],
+      "max_n": 294320993,
+      "max_steps": 747,
+      "verification": "ledger-yuuka-yuuka-verify",
+      "commitment_hash": "edba5582cc0bdc09733aa844868d7dd04d9e7aedbf37badfa9d9e24bffaac55a"
+    },
+    {
+      "range": [
+        295000001,
+        296000000
+      ],
+      "max_n": 295343871,
+      "max_steps": 809,
+      "verification": "ledger-yuuka-yuuka-verify",
+      "commitment_hash": "8e10f5557bba286556bcfde082ec6c631ddd2eb1b094f24b6e1ddba3ac51066a"
+    },
+    {
+      "range": [
+        296000001,
+        297000000
+      ],
+      "max_n": 296296590,
+      "max_steps": 809,
+      "verification": "ledger-yuuka-yuuka-verify",
+      "commitment_hash": "dd1c75fc827defe10f4935b72060d6fd8e074c1bbd06bb2cd8276086de541079"
+    },
+    {
+      "range": [
+        297000001,
+        298000000
+      ],
+      "max_n": 297316187,
+      "max_steps": 747,
+      "verification": "ledger-yuuka-yuuka-verify",
+      "commitment_hash": "5646011343237d7f15970d1d3bb3fec63177fa7482df24457ce61c9640b3e48d"
+    },
+    {
+      "range": [
+        298000001,
+        299000000
+      ],
+      "max_n": 298347921,
+      "max_steps": 716,
+      "verification": "ledger-yuuka-yuuka-verify",
+      "commitment_hash": "f88d374898b60a69944c3c2b780f4f25043f743d4b44e15cba1d11323da3844f"
+    },
+    {
+      "range": [
+        299000001,
+        300000000
+      ],
+      "max_n": 299513417,
+      "max_steps": 778,
+      "verification": "ledger-yuuka-yuuka-verify",
+      "commitment_hash": "b060d12c338d875577e3b37a1f5be8fac3ff7611f04e9a795e5a9ce313876b2b"
+    },
+    {
+      "range": [
+        300000001,
+        301000000
+      ],
+      "max_n": 300339047,
+      "max_steps": 778,
+      "verification": "ledger-yuuka-yuuka-verify",
+      "commitment_hash": "f0a0ff1db63ac0599d402f1545951cd778ef73703baf4235420a99a180d8b1f0"
+    },
+    {
+      "range": [
+        301000001,
+        302000000
+      ],
+      "max_n": 301017769,
+      "max_steps": 765,
+      "verification": "ledger-yuuka-yuuka-verify",
+      "commitment_hash": "09ace4d6cc56ab90073b330aa0f97f16c7e549e816ee04e1ec5a6bc751504eb7"
+    },
+    {
+      "range": [
+        302000001,
+        303000000
+      ],
+      "max_n": 302118529,
+      "max_steps": 959,
+      "verification": "ledger-yuuka-yuuka-verify",
+      "commitment_hash": "b58a33bc590fb9682b9594eb1536cd527038670b208d0ca5118700563972375a"
+    },
+    {
+      "range": [
+        303000001,
+        304000000
+      ],
+      "max_n": 303486143,
+      "max_steps": 747,
+      "verification": "ledger-yuuka-yuuka-verify",
+      "commitment_hash": "d427bdd460bce9fc457b5950093650de87c20bc0ae73a08c7d67a076df2f7661"
+    },
+    {
+      "range": [
+        304000001,
+        305000000
+      ],
+      "max_n": 304033947,
+      "max_steps": 703,
+      "verification": "ledger-yuuka-yuuka-verify",
+      "commitment_hash": "407dc4d542b513f8b20b101f799a2c3685e2c800ada64acdf270c02e2fd5783c"
+    },
+    {
+      "range": [
+        305000001,
+        306000000
+      ],
+      "max_n": 305813387,
+      "max_steps": 804,
+      "verification": "ledger-calculator-y-yuuka-verify",
+      "commitment_hash": "2c7c562463f1308ed05e55416db1dbd45e00f3c153515cc381e8932db8bef7f3"
+    },
+    {
+      "range": [
+        306000001,
+        307000000
+      ],
+      "max_n": 306198703,
+      "max_steps": 822,
+      "verification": "ledger-calculator-y-yuuka-verify",
+      "commitment_hash": "a42d08ecc29cebd351683845f58d99424eef11603f9fb58ed726488f3a841e9c"
+    },
+    {
+      "range": [
+        307000001,
+        308000000
+      ],
+      "max_n": 307591871,
+      "max_steps": 760,
+      "verification": "ledger-calculator-y-yuuka-verify",
+      "commitment_hash": "c7223cc4a2b116f4aa5eef1a83310e4a392cec71acfad515260299b84829e4f4"
+    },
+    {
+      "range": [
+        308000001,
+        309000000
+      ],
+      "max_n": 308189095,
+      "max_steps": 729,
+      "verification": "ledger-calculator-y-yuuka-verify",
+      "commitment_hash": "7fb5b8cc65a13f296f9360863be1754c34a68b0ba76b984bc9b01b347b2f5e7d"
+    },
+    {
+      "range": [
+        309000001,
+        310000000
+      ],
+      "max_n": 309952623,
+      "max_steps": 773,
+      "verification": "ledger-calculator-y-yuuka-verify",
+      "commitment_hash": "2a0b9c2cc5b74c8dd40094e5128735293d824873e5e33e2a6d87922a94e28cc7"
+    },
+    {
+      "range": [
+        310000001,
+        311000000
+      ],
+      "max_n": 310857270,
+      "max_steps": 791,
+      "verification": "ledger-calculator-y-yuuka-verify",
+      "commitment_hash": "ef51ce49a8e8a21cc8903bfea66572279101682c17e39b86b572ea2dce44d4e0"
+    },
+    {
+      "range": [
+        311000001,
+        312000000
+      ],
+      "max_n": 311704559,
+      "max_steps": 729,
+      "verification": "ledger-calculator-y-yuuka-verify",
+      "commitment_hash": "87338a150f0c5782b3ded996c5337b583a897578b899ae66442e67e6c502ca3c"
+    },
+    {
+      "range": [
+        312000001,
+        313000000
+      ],
+      "max_n": 312647215,
+      "max_steps": 716,
+      "verification": "ledger-calculator-y-yuuka-verify",
+      "commitment_hash": "4a46075c5ed7aea3a10468fb942b84f570cf5a8dc3dab46ff4314433c85e43ed"
+    },
+    {
+      "range": [
+        313000001,
+        314000000
+      ],
+      "max_n": 313954526,
+      "max_steps": 897,
+      "verification": "ledger-calculator-y-yuuka-verify",
+      "commitment_hash": "6566c7fce82bd7c97d01d709c34e916822519b44f17808ef9ed776fb671980ad"
+    },
+    {
+      "range": [
+        314000001,
+        315000000
+      ],
+      "max_n": 314308921,
+      "max_steps": 729,
+      "verification": "ledger-calculator-y-yuuka-verify",
+      "commitment_hash": "458c2e27792b0e0629e14bd1e100e361f744e0d1e9fc5893e4967108a62e4de2"
+    },
+    {
+      "range": [
+        315000001,
+        316000000
+      ],
+      "max_n": 315056423,
+      "max_steps": 729,
+      "verification": "ledger-calculator-y-yuuka-verify",
+      "commitment_hash": "7181e3d8935b5a795859e0d1ad3243e49a2cd5c5942d55c2d479435dce260d3f"
+    },
+    {
+      "range": [
+        316000001,
+        317000000
+      ],
+      "max_n": 316406567,
+      "max_steps": 791,
+      "verification": "ledger-calculator-y-yuuka-verify",
+      "commitment_hash": "f4a301f4290f022be9400d04fbaa3a7f75d5812ca185ba6b33d8036289aae768"
+    },
+    {
+      "range": [
+        317000001,
+        318000000
+      ],
+      "max_n": 317121598,
+      "max_steps": 778,
+      "verification": "ledger-calculator-y-yuuka-verify",
+      "commitment_hash": "33eedba096b05f2be92506dd6c7e86acee3d0e92826ac17a2f84b912f1ea9298"
+    },
+    {
+      "range": [
+        318000001,
+        319000000
+      ],
+      "max_n": 318638985,
+      "max_steps": 760,
+      "verification": "ledger-calculator-y-yuuka-verify",
+      "commitment_hash": "51f3b7026c0a68530385e3eb690774d69488e09da8cb4bb354a9cc319826f7ea"
+    },
+    {
+      "range": [
+        319000001,
+        320000000
+      ],
+      "max_n": 319599855,
+      "max_steps": 804,
+      "verification": "ledger-calculator-y-yuuka-verify",
+      "commitment_hash": "ffef20ea34201ee9edeb81313c4d86ec6343d3bcd80ec1281f44cec067e9e6b8"
+    },
+    {
+      "range": [
+        320000001,
+        321000000
+      ],
+      "max_n": 320723271,
+      "max_steps": 760,
+      "verification": "ledger-calculator-y-yuuka-verify",
+      "commitment_hash": "f0353aede0bf20ed1e64ec8d323771ee477f7e8b69781bb0ea8cf9b39601843b"
+    },
+    {
+      "range": [
+        321000001,
+        322000000
+      ],
+      "max_n": 321136063,
+      "max_steps": 711,
+      "verification": "ledger-calculator-y-yuuka-verify",
+      "commitment_hash": "24b0845449a34a38e618dfe0cfd86e185c00bfcfb9ab4499726536112835c5b8"
+    },
+    {
+      "range": [
+        322000001,
+        323000000
+      ],
+      "max_n": 322623647,
+      "max_steps": 941,
+      "verification": "ledger-calculator-y-yuuka-verify",
+      "commitment_hash": "4d570b0a65102b6878d7107a9dbc9a857dfbbace495d77385f7c2831db159b2b"
+    },
+    {
+      "range": [
+        323000001,
+        324000000
+      ],
+      "max_n": 323720607,
+      "max_steps": 698,
+      "verification": "ledger-yuuka-keisan-yuuka-verify",
+      "commitment_hash": "97a10492849f3343bb2ec01bdd0105c6fe3490234d34b36eafbeebc29ba8a23c"
+    },
+    {
+      "range": [
+        324000001,
+        325000000
+      ],
+      "max_n": 324053785,
+      "max_steps": 729,
+      "verification": "ledger-yuuka-keisan-yuuka-verify",
+      "commitment_hash": "4f0bf1f1e4d6d1e6e5abb0789f5958635b5d9b62969307effa84567f2c518613"
+    },
+    {
+      "range": [
+        325000001,
+        326000000
+      ],
+      "max_n": 325098987,
+      "max_steps": 729,
+      "verification": "ledger-calculator-y-yuuka-keisan",
+      "commitment_hash": "5c33630880de5a8d3cd71cd30a20a88b3f7f8eba475306e208b97255d04182e0"
+    },
+    {
+      "range": [
+        326000001,
+        327000000
+      ],
+      "max_n": 326980745,
+      "max_steps": 804,
+      "verification": "ledger-calculator-y-yuuka-keisan",
+      "commitment_hash": "e00398263379714a1d296e5750daaabb74524e9ae90a18556eef0a826c9508ab"
+    },
+    {
+      "range": [
+        327000001,
+        328000000
+      ],
+      "max_n": 327249691,
+      "max_steps": 742,
+      "verification": "ledger-calculator-y-yuuka-keisan",
+      "commitment_hash": "05ba0838555fe5ec6cc88cfc27517b5da36ce0e89cb19a8ee34eb13435a6b362"
+    },
+    {
+      "range": [
+        328000001,
+        329000000
+      ],
+      "max_n": 328380110,
+      "max_steps": 742,
+      "verification": "ledger-calculator-y-yuuka-keisan",
+      "commitment_hash": "042e8e1bda9bc24d6af76e9d87dad2bff0d1e7cae4315fed85da5341d2758cb2"
+    },
+    {
+      "range": [
+        329000001,
+        330000000
+      ],
+      "max_n": 329300857,
+      "max_steps": 729,
+      "verification": "ledger-oseko-muse-yuuka-verify",
+      "commitment_hash": "8e390ad85fd2d05bd09d133caadaf875705511ff2578d4f3d6934448dcf41201"
+    },
+    {
+      "range": [
+        330000001,
+        331000000
+      ],
+      "max_n": 330552318,
+      "max_steps": 804,
+      "verification": "ledger-oseko-muse-yuuka-verify",
+      "commitment_hash": "177ccf8444d0d8b0cdee8c02bde0f347b81e8b6786efeee711646d09a71bb4b9"
+    },
+    {
+      "range": [
+        331000001,
+        332000000
+      ],
+      "max_n": 331111118,
+      "max_steps": 742,
+      "verification": "ledger-oseko-muse-yuuka-keisan",
+      "commitment_hash": "b20114be95f17b9959f19bbaa0575d150fb51d00033fa405b55149eea613816c"
+    },
+    {
+      "range": [
+        332000001,
+        333000000
+      ],
+      "max_n": 332860289,
+      "max_steps": 711,
+      "verification": "ledger-oseko-muse-yuuka-verify",
+      "commitment_hash": "a3ffa8d1654855b0a97c7c73eecbca81d0de35de508af590b127532ffb98056d"
+    },
+    {
+      "range": [
+        333000001,
+        334000000
+      ],
+      "max_n": 333333665,
+      "max_steps": 804,
+      "verification": "ledger-oseko-muse-yuuka-verify",
+      "commitment_hash": "e705d8ca170ad87d90af475bd783a268aaf34d87b0237de32bd07dfd1d6c112b"
+    },
+    {
+      "range": [
+        334000001,
+        335000000
+      ],
+      "max_n": 334086951,
+      "max_steps": 791,
+      "verification": "ledger-oseko-muse-yuuka-keisan",
+      "commitment_hash": "29e808efa2fb1247163478c7cc9f7801faeba63cabc2048b699a9e243abd36b9"
+    },
+    {
+      "range": [
+        335000001,
+        336000000
+      ],
+      "max_n": 335505223,
+      "max_steps": 724,
+      "verification": "ledger-oseko-muse-yuuka-keisan",
+      "commitment_hash": "6c79cfc3f8d99713d820aee08ad3f3a3c1b07214319ef822ef84fa5510e2e49b"
+    },
+    {
+      "range": [
+        336000001,
+        337000000
+      ],
+      "max_n": 336952594,
+      "max_steps": 773,
+      "verification": "ledger-oseko-muse-yuuka-keisan",
+      "commitment_hash": "afa52455a650971703be05540c2326f0e73117f9052eb585a30631e327fedef9"
+    },
+    {
+      "range": [
+        337000001,
+        338000000
+      ],
+      "max_n": 337936505,
+      "max_steps": 711,
+      "verification": "ledger-oseko-muse-yuuka-keisan",
+      "commitment_hash": "9c24bd99f99e44f1b29054c52e653b3efc8c119aca5cb311af13dfd7e613ee96"
+    },
+    {
+      "range": [
+        338000001,
+        339000000
+      ],
+      "max_n": 338644990,
+      "max_steps": 760,
+      "verification": "ledger-oseko-muse-yuuka-keisan",
+      "commitment_hash": "b7483f972bd43465d064005b55087360c85c4b8590f6562e5be224fd368f43b0"
+    },
+    {
+      "range": [
+        339000001,
+        340000000
+      ],
+      "max_n": 339883345,
+      "max_steps": 954,
+      "verification": "ledger-oseko-muse-yuuka-keisan",
+      "commitment_hash": "308951cbd7adf01b2ff8f25f0266ec299ee27fe85c4e9ee624c74b2d0db713ac"
+    },
+    {
+      "range": [
+        340000001,
+        341000000
+      ],
+      "max_n": 340208287,
+      "max_steps": 711,
+      "verification": "ledger-calculator-y-yuuka-keisan",
+      "commitment_hash": "1b82b15bfe227b8e625b3c9d974367a592435d4f39d77f77f114348c1007ed62"
+    },
+    {
+      "range": [
+        341000001,
+        342000000
+      ],
+      "max_n": 341383271,
+      "max_steps": 786,
+      "verification": "ledger-calculator-y-yuuka-keisan",
+      "commitment_hash": "df75179097c357240bb197f7e15d3e7ccfce1087bc4f7bfeaa53088c34a28040"
+    },
+    {
+      "range": [
+        342000001,
+        343000000
+      ],
+      "max_n": 342491113,
+      "max_steps": 742,
+      "verification": "ledger-calculator-y-yuuka-keisan",
+      "commitment_hash": "2fa5794732d60bad2a58ef85a8339325faad345876c85c1ded0c4b99fab8c265"
+    },
+    {
+      "range": [
+        343000001,
+        344000000
+      ],
+      "max_n": 343196775,
+      "max_steps": 742,
+      "verification": "ledger-calculator-y-yuuka-keisan",
+      "commitment_hash": "eac92dc1a678e95799ca627b6e16a7d1b8e51aa8e578047662be977d6f0d393e"
+    },
+    {
+      "range": [
+        344000001,
+        345000000
+      ],
+      "max_n": 344473538,
+      "max_steps": 817,
+      "verification": "ledger-yuuka-keisan-yuuka-verify",
+      "commitment_hash": "070dbb517a4da42fe4dee5d60c1153adeca391c5b5401d5adf2e85bbedd7f82c"
+    },
+    {
+      "range": [
+        345000001,
+        346000000
+      ],
+      "max_n": 345947769,
+      "max_steps": 755,
+      "verification": "ledger-yuuka-keisan-yuuka-verify",
+      "commitment_hash": "663a932e18b283a5603adf6e6e7c3a98be164ce27a9a8b09989a0e0406afa6b4"
+    },
+    {
+      "range": [
+        346000001,
+        347000000
+      ],
+      "max_n": 346369287,
+      "max_steps": 755,
+      "verification": "ledger-yuuka-keisan-oseko-muse",
+      "commitment_hash": "10145d2fa1427864757f3696231c9ec097233efc35b8dd03992ab37d549450ec"
+    },
+    {
+      "range": [
+        347000001,
+        348000000
+      ],
+      "max_n": 347718335,
+      "max_steps": 755,
+      "verification": "ledger-yuuka-keisan-yuuka-verify",
+      "commitment_hash": "5a373906a6dc3fcae933cbe8f41b7ed627ec5e61b23c63a2767cc8241cb6e084"
+    },
+    {
+      "range": [
+        348000001,
+        349000000
+      ],
+      "max_n": 348236187,
+      "max_steps": 817,
+      "verification": "ledger-yuuka-keisan-yuuka-verify",
+      "commitment_hash": "cdd37de7d650a5d143a554e5a5eae38a5763656188860ebf899a3cf4742b30de"
+    },
+    {
+      "range": [
+        349000001,
+        350000000
+      ],
+      "max_n": 349714430,
+      "max_steps": 786,
+      "verification": "ledger-yuuka-keisan-yuuka-verify",
+      "commitment_hash": "c13cd2324ce1ec59e4aa4cf296111b21c75d948f369d0e2179a428c42a72719d"
+    },
+    {
+      "range": [
+        350000001,
+        351000000
+      ],
+      "max_n": 350388331,
+      "max_steps": 711,
+      "verification": "ledger-yuuka-keisan-yuuka-verify",
+      "commitment_hash": "797525a3a4d5f7c3f45404c1795cc4c083ac8bfe44e335925aac94a86b8c6566"
+    },
+    {
+      "range": [
+        351000001,
+        352000000
+      ],
+      "max_n": 351166329,
+      "max_steps": 817,
+      "verification": "ledger-yuuka-keisan-yuuka-verify",
+      "commitment_hash": "c3ba58101f388c5aa457188ede4c76c169f73d212724ef855036274eb78d981e"
+    },
+    {
+      "range": [
+        352000001,
+        353000000
+      ],
+      "max_n": 352374738,
+      "max_steps": 755,
+      "verification": "ledger-yuuka-keisan-yuuka-verify",
+      "commitment_hash": "ef26e864908a2efdcd881c2c3736c72674f0041c74d2d5e15186bc7095b2bb27"
+    },
+    {
+      "range": [
+        353000001,
+        354000000
+      ],
+      "max_n": 353198843,
+      "max_steps": 892,
+      "verification": "ledger-yuuka-keisan-yuuka-verify",
+      "commitment_hash": "314ad28c72cfbdf5503fd7ae60a383504131dedbcb83c40acde6a37402ab4e2a"
+    },
+    {
+      "range": [
+        354000001,
+        355000000
+      ],
+      "max_n": 354333180,
+      "max_steps": 724,
+      "verification": "ledger-yuuka-keisan-yuuka-verify",
+      "commitment_hash": "dd36e58ded18acbff3607f8c6969dfcee0b62d49a863e57811c759fdf2b10951"
+    },
+    {
+      "range": [
+        355000001,
+        356000000
+      ],
+      "max_n": 355486491,
+      "max_steps": 742,
+      "verification": "ledger-yuuka-keisan-yuuka-verify",
+      "commitment_hash": "ab04f360f3c1c792e1ed4b52f403be0187e12000a9875c9e7af373ff09b3e6ba"
+    },
+    {
+      "range": [
+        356000001,
+        357000000
+      ],
+      "max_n": 356761799,
+      "max_steps": 773,
+      "verification": "ledger-yuuka-keisan-yuuka-verify",
+      "commitment_hash": "68990db1663b359ba953414b89312bca24516921dc49b51487768767f36e9c64"
+    },
+    {
+      "range": [
+        357000001,
+        358000000
+      ],
+      "max_n": 357565223,
+      "max_steps": 737,
+      "verification": "ledger-yuuka-keisan-yuuka-verify",
+      "commitment_hash": "6750400c3a5807e58f8df3fe58feca999a4952c25fa3e9d504f27e673123899a"
+    },
+    {
+      "range": [
+        358000001,
+        359000000
+      ],
+      "max_n": 358017630,
+      "max_steps": 861,
+      "verification": "ledger-yuuka-keisan-yuuka-verify",
+      "commitment_hash": "2d0d7b2ad51f8750b29c949f55bdeceee46e29475b988372891561702c989166"
+    },
+    {
+      "range": [
+        359000001,
+        360000000
+      ],
+      "max_n": 359821938,
+      "max_steps": 755,
+      "verification": "ledger-yuuka-keisan-yuuka-verify",
+      "commitment_hash": "e5f4fcf1d8a5981d51b9823fae1758c08bddd5352bcbe8d56a928795fbb133fd"
+    },
+    {
+      "range": [
+        360000001,
+        361000000
+      ],
+      "max_n": 360155049,
+      "max_steps": 799,
+      "verification": "ledger-yuuka-keisan-yuuka-verify",
+      "commitment_hash": "f206dcb0aaaeb454d32d2d118a04e8209c9886d7fddbb15b50c52525a137d956"
+    },
+    {
+      "range": [
+        361000001,
+        362000000
+      ],
+      "max_n": 361078463,
+      "max_steps": 724,
+      "verification": "ledger-yuuka-keisan-yuuka-verify",
+      "commitment_hash": "a14f96b54cf2ef0b653d69da9717cc70c356841bff42d5792423de750e2491a8"
+    },
+    {
+      "range": [
+        362000001,
+        363000000
+      ],
+      "max_n": 362445494,
+      "max_steps": 812,
+      "verification": "ledger-yuuka-keisan-yuuka-verify",
+      "commitment_hash": "564837a66826ab0319924e1e0a5bff3c79410e84236e3ee56b5139433017916b"
+    },
+    {
+      "range": [
+        363000001,
+        364000000
+      ],
+      "max_n": 363161671,
+      "max_steps": 693,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "88b8942aff734e196da31d50a0d412486481158fd86b699fd97a12a4188ec5fe"
+    },
+    {
+      "range": [
+        364000001,
+        365000000
+      ],
+      "max_n": 364246297,
+      "max_steps": 755,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "914561ca41abe1f0163275d939b4b9afb7eaa310c5065466902cc91ff34c42e0"
+    },
+    {
+      "range": [
+        365000001,
+        366000000
+      ],
+      "max_n": 365477167,
+      "max_steps": 755,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "b2a47b90f8424651507f7f4177fb69c91f08b5578712c7c8e8701c68ecbc5ea3"
+    },
+    {
+      "range": [
+        366000001,
+        367000000
+      ],
+      "max_n": 366489913,
+      "max_steps": 724,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "6fb8e30f361f097d25aed50faf8775e9e344f95b0a3ceff6d2bc1d764be11466"
+    },
+    {
+      "range": [
+        367000001,
+        368000000
+      ],
+      "max_n": 367853339,
+      "max_steps": 799,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "f479d4537da82f3c2f5a10f2fae4cc905f9ba245f82330c3fc56850b7e5b8d1a"
+    },
+    {
+      "range": [
+        368000001,
+        369000000
+      ],
+      "max_n": 368423431,
+      "max_steps": 799,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "b8663faf19654e615162378674e09c1644de49a69a82a1cde4bf51737d3ee178"
+    },
+    {
+      "range": [
+        369000001,
+        370000000
+      ],
+      "max_n": 369953007,
+      "max_steps": 830,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "a3ab45f50cfdf506a2801a4f8766ac6f01daaba0688637007253c32955598d0b"
+    },
+    {
+      "range": [
+        370000001,
+        371000000
+      ],
+      "max_n": 370322985,
+      "max_steps": 737,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "290af71e876bdc07001db76bdc5fdc217b8ae8ff3da7b0127b3bc98b3f1967cc"
+    },
+    {
+      "range": [
+        371000001,
+        372000000
+      ],
+      "max_n": 371871359,
+      "max_steps": 799,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "040afbaef41ea846fab85597a50cc51a05f6ca1c049fa1ddc898437ee0f6282f"
+    },
+    {
+      "range": [
+        372000001,
+        373000000
+      ],
+      "max_n": 372500009,
+      "max_steps": 737,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "71211aa02be9c5a69cb2d14005853528eba036c087fcf37b9cb91eddcd5a53da"
+    },
+    {
+      "range": [
+        373000001,
+        374000000
+      ],
+      "max_n": 373178706,
+      "max_steps": 706,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "92a0d1914507f3afb4dde9b023ebd2712b0bc9843c72bc856eb58ed18492db81"
+    },
+    {
+      "range": [
+        374000001,
+        375000000
+      ],
+      "max_n": 374467826,
+      "max_steps": 706,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "c45cee5841a47257000f7a6e98bdfe58b27f3baab35f2aefc1f7a4e61905f381"
+    },
+    {
+      "range": [
+        375000001,
+        376000000
+      ],
+      "max_n": 375000374,
+      "max_steps": 799,
+      "verification": "ledger-yuuka-keisan-yuuka-verify",
+      "commitment_hash": "18374d30758033840ddbd38dbf91cf89c90a9c2b1e684149c20a48cdb407c945"
+    },
+    {
+      "range": [
+        376000001,
+        377000000
+      ],
+      "max_n": 376039179,
+      "max_steps": 662,
+      "verification": "ledger-yuuka-keisan-yuuka-verify",
+      "commitment_hash": "1bd90c0c2c7df627962a8b1e2602ede53c2959b9f19c3fb96048be2ade67d9bd"
+    },
+    {
+      "range": [
+        377000001,
+        378000000
+      ],
+      "max_n": 377596592,
+      "max_steps": 706,
+      "verification": "ledger-yuuka-keisan-sasanoha",
+      "commitment_hash": "7960003f47abfdc0638c19a001e0c552c7633bd60278ecf72e2372a1e9b58506"
+    },
+    {
+      "range": [
+        378000001,
+        379000000
+      ],
+      "max_n": 378609644,
+      "max_steps": 737,
+      "verification": "ledger-yuuka-keisan-sasanoha",
+      "commitment_hash": "1e29625beb8b46e227437096f62aa74c88d2485a4447ad0db35d4602b42daaea"
+    },
+    {
+      "range": [
+        379000001,
+        380000000
+      ],
+      "max_n": 379930537,
+      "max_steps": 799,
+      "verification": "ledger-yuuka-keisan-sasanoha",
+      "commitment_hash": "8cde521c1dce5d4406be09c22306ef3de7e67679d261013771ae469d705c84e3"
+    },
+    {
+      "range": [
+        380000001,
+        381000000
+      ],
+      "max_n": 380116607,
+      "max_steps": 768,
+      "verification": "ledger-yuuka-keisan-sasanoha",
+      "commitment_hash": "a8592aa8e64f8fe8d7f66276c3cdfdf27e61c822262760fc588054f1571a0b4e"
+    },
+    {
+      "range": [
+        381000001,
+        382000000
+      ],
+      "max_n": 381030345,
+      "max_steps": 719,
+      "verification": "ledger-yuuka-keisan-sasanoha",
+      "commitment_hash": "266d213fad8818b6373bab57316eabb211f61174c44b49cbfe6fed832c39cade"
+    },
+    {
+      "range": [
+        382000001,
+        383000000
+      ],
+      "max_n": 382368764,
+      "max_steps": 949,
+      "verification": "ledger-yuuka-keisan-sasanoha",
+      "commitment_hash": "ffb00a5fafa06e31c0e80f54fcbd32c6eab5cafd385a896415a0cb8a93adbf41"
+    },
+    {
+      "range": [
+        383000001,
+        384000000
+      ],
+      "max_n": 383606875,
+      "max_steps": 768,
+      "verification": "ledger-yuuka-keisan-sasanoha",
+      "commitment_hash": "462e3023d40254f03e93f57631b67788cf47b5077719d2723f3a7d784c5da471"
+    },
+    {
+      "range": [
+        384000001,
+        385000000
+      ],
+      "max_n": 384243452,
+      "max_steps": 737,
+      "verification": "ledger-sasanoha-yuuka-keisan",
+      "commitment_hash": "6205c1f5020ec8a085bc8cf2d41f8668e98d2210b483aa80ea0104021eb4f524"
+    },
+    {
+      "range": [
+        385000001,
+        386000000
+      ],
+      "max_n": 385302503,
+      "max_steps": 737,
+      "verification": "ledger-yuuka-keisan-yuuka-verify",
+      "commitment_hash": "00d440568814fb879e59ec9229ed6edc4b22c31c72b062f1bab24efd37523a7a"
+    },
+    {
+      "range": [
+        386000001,
+        387000000
+      ],
+      "max_n": 386404519,
+      "max_steps": 719,
+      "verification": "ledger-yuuka-keisan-yuuka-verify",
+      "commitment_hash": "661cd0afc3b560ddff4f1e9fc5978132e423768419a5f24d01f3b9be127d17fd"
+    },
+    {
+      "range": [
+        387000001,
+        388000000
+      ],
+      "max_n": 387532732,
+      "max_steps": 812,
+      "verification": "ledger-yuuka-keisan-yuuka-verify",
+      "commitment_hash": "b349065188606d318863dd25bfa59211b9a74d312b254326a9ba7c755408b2bf"
+    },
+    {
+      "range": [
+        388000001,
+        389000000
+      ],
+      "max_n": 388968095,
+      "max_steps": 737,
+      "verification": "ledger-yuuka-keisan-yuuka-verify",
+      "commitment_hash": "4ef015f4e73cd096bd72b452250c843e985814553ce64564adbfab91b97b5616"
+    },
+    {
+      "range": [
+        389000001,
+        390000000
+      ],
+      "max_n": 389744731,
+      "max_steps": 843,
+      "verification": "ledger-yuuka-keisan-sasanoha",
+      "commitment_hash": "de095d90bbd5bec93d5c65894a611c3ec80291cc74c13fdccfe2b387281f0e6a"
+    },
+    {
+      "range": [
+        390000001,
+        391000000
+      ],
+      "max_n": 390282503,
+      "max_steps": 737,
+      "verification": "ledger-yuuka-keisan-yuuka-verify",
+      "commitment_hash": "a14bbe3dcd357cf5d29dfaba25ddb107085fbb026de5572701fa8f776e43847e"
+    },
+    {
+      "range": [
+        391000001,
+        392000000
+      ],
+      "max_n": 391765710,
+      "max_steps": 812,
+      "verification": "ledger-yuuka-keisan-yuuka-verify",
+      "commitment_hash": "36f619e1e6ff806ef1bee2295f4638b197709146de973cb2e87d1bc72f5d76da"
+    },
+    {
+      "range": [
+        392000001,
+        393000000
+      ],
+      "max_n": 392325631,
+      "max_steps": 763,
+      "verification": "ledger-yuuka-keisan-yuuka-verify",
+      "commitment_hash": "98c64ec1583a24762c54b70f55ce30bde364255a388e4c5ca0e3b9323ae551ff"
+    },
+    {
+      "range": [
+        393000001,
+        394000000
+      ],
+      "max_n": 393428735,
+      "max_steps": 781,
+      "verification": "ledger-yuuka-keisan-yuuka-verify",
+      "commitment_hash": "4fc6148c41f3164498a5f2684eecff7c2698a1290a90dcf87a572fa712a41e45"
+    },
+    {
+      "range": [
+        394000001,
+        395000000
+      ],
+      "max_n": 394501083,
+      "max_steps": 719,
+      "verification": "ledger-yuuka-keisan-yuuka-verify",
+      "commitment_hash": "7245ba360d4a4f5646e37db5dcfeee01e689bd241a601b1bddb6b05f82bb9280"
+    },
+    {
+      "range": [
+        395000001,
+        396000000
+      ],
+      "max_n": 395062121,
+      "max_steps": 812,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "752989a5ed4b4bb8e935dc97ca3badb73c0c066e1acd14d52f4e3659ac4560bf"
+    },
+    {
+      "range": [
+        396000001,
+        397000000
+      ],
+      "max_n": 396421582,
+      "max_steps": 750,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "4ab2f1a193537ba82073598d70b23cdb94b6a3cfadb7eb2fa466c0b8293b2255"
+    },
+    {
+      "range": [
+        397000001,
+        398000000
+      ],
+      "max_n": 397348699,
+      "max_steps": 887,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "685d85f6cbd26d7b45dc04a72e02770fdfc881513c65223d13ed5fe7936bcbd0"
+    },
+    {
+      "range": [
+        398000001,
+        399000000
+      ],
+      "max_n": 398864481,
+      "max_steps": 750,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "dba17282013666454aa042901b8ff33d848719438d9fe718dd09ea6546d7c309"
+    },
+    {
+      "range": [
+        399000001,
+        400000000
+      ],
+      "max_n": 399351222,
+      "max_steps": 781,
+      "verification": "ledger-yuuka-keisan-yuuka-verify",
+      "commitment_hash": "d033fffbd0b9e2160df2a515aaabf84042dc910ac1f7c2117e03491885da6199"
+    },
+    {
+      "range": [
+        400000001,
+        401000000
+      ],
+      "max_n": 400452062,
+      "max_steps": 781,
+      "verification": "ledger-yuuka-keisan-yuuka-verify",
+      "commitment_hash": "0fc36b113e03077ae6bc91ed8bb01f54b0c1d99ddf6deb8d0b56e587f165ac50"
+    },
+    {
+      "range": [
+        401000001,
+        402000000
+      ],
+      "max_n": 401357025,
+      "max_steps": 768,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "f0c1bcd6f5c12b9b2b5e17964992e35f4e4e41ed599ba9d8abf98a94c6f6a062"
+    },
+    {
+      "range": [
+        402000001,
+        403000000
+      ],
+      "max_n": 402824705,
+      "max_steps": 962,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "408ff4aef61b0f71f145dcadb27b6a6c434050a8fe5598c89713a54120de79f0"
+    },
+    {
+      "range": [
+        403000001,
+        404000000
+      ],
+      "max_n": 403277467,
+      "max_steps": 750,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "d83f3bbb94e7c87817dcaa4471578da3b61db28068efe9a589b579211c96a4f6"
+    },
+    {
+      "range": [
+        404000001,
+        405000000
+      ],
+      "max_n": 404602395,
+      "max_steps": 794,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "28d3e74bc5035215378b30f41ebe4952292bc8efa894e7ec0f0d35630550ddc7"
+    },
+    {
+      "range": [
+        405000001,
+        406000000
+      ],
+      "max_n": 405174431,
+      "max_steps": 794,
+      "verification": "ledger-yuuka-keisan-yuuka-verify",
+      "commitment_hash": "d5677e9a71ae03846f4ac20d11b1a2f71bb4c84134b31b36e78ac70bbce51e8c"
+    },
+    {
+      "range": [
+        406000001,
+        407000000
+      ],
+      "max_n": 406891295,
+      "max_steps": 701,
+      "verification": "ledger-yuuka-keisan-yuuka-verify",
+      "commitment_hash": "ff2af0f358a7f4e3a812260ca0fedab74177dca12a079dcd43db4d31ebfe877c"
+    },
+    {
+      "range": [
+        407000001,
+        408000000
+      ],
+      "max_n": 407751182,
+      "max_steps": 807,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "773ec9ce5210183c68f1fe443b4afb313016787d1821072edabfb15bd72fa8f3"
+    },
+    {
+      "range": [
+        408000001,
+        409000000
+      ],
+      "max_n": 408264937,
+      "max_steps": 825,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "25110a4264f0ce9655d790b07355876dc68ee5ea3fe962126d3df09ca389606b"
+    },
+    {
+      "range": [
+        409000001,
+        410000000
+      ],
+      "max_n": 409777084,
+      "max_steps": 750,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "756558c8f50533b6f1a74d555c4bb0cfa6904a78fafab38c7d9bfeaf7a23d6a4"
+    },
+    {
+      "range": [
+        410000001,
+        411000000
+      ],
+      "max_n": 410595271,
+      "max_steps": 856,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "16fccaa2f1a2477611e0a5f3d6c8e3322fd0df963eca6a8d982dd6d731f672d8"
+    },
+    {
+      "range": [
+        411000001,
+        412000000
+      ],
+      "max_n": 411696999,
+      "max_steps": 732,
+      "verification": "ledger-yuuka-keisan-yuuka-verify",
+      "commitment_hash": "6110c9f2a8b6d54b1c035004ee5c2dd1c8e146ea95abaf1716f39557802c5918"
+    },
+    {
+      "range": [
+        412000001,
+        413000000
+      ],
+      "max_n": 412110619,
+      "max_steps": 763,
+      "verification": "ledger-yuuka-keisan-yuuka-verify",
+      "commitment_hash": "d62bf6bc27d86e35a786c5b58c3883c05813cab5a5e0911c59a99997ebbd3f1f"
+    },
+    {
+      "range": [
+        413000001,
+        414000000
+      ],
+      "max_n": 413835007,
+      "max_steps": 794,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "ecc8101601b1690091f6c7757ea3835fa1ee032a0e90faeaaf5e08e4943172e5"
+    },
+    {
+      "range": [
+        414000001,
+        415000000
+      ],
+      "max_n": 414476361,
+      "max_steps": 794,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "6d299c7955f980e3c7a11d256d059ddf08fdf7e3f7d5f5f60e52cfc46c278336"
+    },
+    {
+      "range": [
+        415000001,
+        416000000
+      ],
+      "max_n": 415606078,
+      "max_steps": 732,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "f69f8577ecf7bbbec37c9e80637dbb1a374aa3f68c4d0160a066d3cd3c2cc503"
+    },
+    {
+      "range": [
+        416000001,
+        417000000
+      ],
+      "max_n": 416613359,
+      "max_steps": 732,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "cebb0ecd9d2144fd1e509e2a7f8ce81c93b07d1d6fc78746476398c81ec8bc50"
+    },
+    {
+      "range": [
+        417000001,
+        418000000
+      ],
+      "max_n": 417629319,
+      "max_steps": 763,
+      "verification": "ledger-yuuka-keisan-yuuka-verify",
+      "commitment_hash": "eacfd9b42f3b5e21e585c6b5779b5275a8219f1d0cbf53a40229e5ce512418d0"
+    },
+    {
+      "range": [
+        418000001,
+        419000000
+      ],
+      "max_n": 418606034,
+      "max_steps": 900,
+      "verification": "ledger-yuuka-keisan-yuuka-verify",
+      "commitment_hash": "2478a70642ad7b87c0b8ea18993dd9e099d4fc64f6373e47ac3df15f16bb656a"
+    },
+    {
+      "range": [
+        419000001,
+        420000000
+      ],
+      "max_n": 419062511,
+      "max_steps": 732,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "82788e00e0337229a5c7e54e95e1992e8a917ee8eccd1e2187eea75460f4e46f"
+    },
+    {
+      "range": [
+        420000001,
+        421000000
+      ],
+      "max_n": 420075230,
+      "max_steps": 732,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "2a1bad3bbd69b6ad11beab01914f4b27c460797b0d8280882de7a7e59863c872"
+    },
+    {
+      "range": [
+        421000001,
+        422000000
+      ],
+      "max_n": 421875422,
+      "max_steps": 794,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "34e41b9eb2e9f5407acfbbfae2e2d12a18c00c8f24314afb5de6ddb775a48789"
+    },
+    {
+      "range": [
+        422000001,
+        423000000
+      ],
+      "max_n": 422828796,
+      "max_steps": 781,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "87707c961f065052ee89d6cb4ed7cdfa7eccbb6604e862ac5ed4ec553aa068ae"
+    },
+    {
+      "range": [
+        423000001,
+        424000000
+      ],
+      "max_n": 423327151,
+      "max_steps": 732,
+      "verification": "ledger-yuuka-keisan-yuuka-verify",
+      "commitment_hash": "38468a2c6b17afc053c2cfa0185234a3b054f43a2b3307b0f2e32b0333e1d68e"
+    },
+    {
+      "range": [
+        424000001,
+        425000000
+      ],
+      "max_n": 424317191,
+      "max_steps": 869,
+      "verification": "ledger-calculator-y-yuuka-keisan",
+      "commitment_hash": "66b67122871422f63ae49b66b5465ab73d2916f05cd7ca5c502fb6c117b407e0"
+    },
+    {
+      "range": [
+        425000001,
+        426000000
+      ],
+      "max_n": 425888799,
+      "max_steps": 794,
+      "verification": "ledger-calculator-y-yuuka-keisan",
+      "commitment_hash": "38e58f640d398e87c25a0b2bb7c30b599c844427d4041f824fc328ffd791e5ea"
+    },
+    {
+      "range": [
+        426000001,
+        427000000
+      ],
+      "max_n": 426455630,
+      "max_steps": 763,
+      "verification": "ledger-calculator-y-yuuka-keisan",
+      "commitment_hash": "d8515ff30b80e5a4e6c791b3a2741269a82debad21af275b2aab2650c12bcfc2"
+    },
+    {
+      "range": [
+        427000001,
+        428000000
+      ],
+      "max_n": 427421855,
+      "max_steps": 794,
+      "verification": "ledger-calculator-y-yuuka-keisan",
+      "commitment_hash": "745160abd1278900d47ab8a388f5102bc42754e29ed80d8a35e140914879d181"
+    },
+    {
+      "range": [
+        428000001,
+        429000000
+      ],
+      "max_n": 428181417,
+      "max_steps": 714,
+      "verification": "ledger-calculator-y-yuuka-keisan",
+      "commitment_hash": "94d133ff7ab0b712401a6baa16436ab9b1bbf156128ca0b4d3e3cf04d4c8f24e"
+    },
+    {
+      "range": [
+        429000001,
+        430000000
+      ],
+      "max_n": 429562753,
+      "max_steps": 714,
+      "verification": "ledger-calculator-y-yuuka-keisan",
+      "commitment_hash": "fe7998e61c3929a399d89d14a122a5b9b0de8953ded3d895ddeedecfff54705d"
+    },
+    {
+      "range": [
+        430000001,
+        431000000
+      ],
+      "max_n": 430164862,
+      "max_steps": 944,
+      "verification": "ledger-calculator-y-yuuka-keisan",
+      "commitment_hash": "55808a749b9aec406d9a6ea46788041ca8ce3202d35e8d71ee7fbd8d880378c2"
+    },
+    {
+      "range": [
+        431000001,
+        432000000
+      ],
+      "max_n": 431557735,
+      "max_steps": 763,
+      "verification": "ledger-calculator-y-yuuka-keisan",
+      "commitment_hash": "1e3badc60bb4c1adfe72adc8f91aa21a8f5af456e416ee2f1712884d9bcca8fc"
+    },
+    {
+      "range": [
+        432000001,
+        433000000
+      ],
+      "max_n": 432071713,
+      "max_steps": 732,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "8a3f1fbf1804f6a17f10206f306fe36a4ba1be16bc5fb66be845eabb9838255b"
+    },
+    {
+      "range": [
+        433000001,
+        434000000
+      ],
+      "max_n": 433158123,
+      "max_steps": 763,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "df2048166f76219b60cd7679ec6c643486eb73909b382e305eb6669063c8af05"
+    },
+    {
+      "range": [
+        434000001,
+        435000000
+      ],
+      "max_n": 434117991,
+      "max_steps": 776,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "026e74ad5c5e85a37ae7e226fa44c63848a1b3234001184d45b0da8d90656a89"
+    },
+    {
+      "range": [
+        435000001,
+        436000000
+      ],
+      "max_n": 435974326,
+      "max_steps": 807,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "e833b138e84ea765315291b490df830702f358e3888c5e3851776cba38aeea1b"
+    },
+    {
+      "range": [
+        436000001,
+        437000000
+      ],
+      "max_n": 436432231,
+      "max_steps": 763,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "5258dc96dec2cc5043023ec3761428773a9301797d761c3b233366580b13b81b"
+    },
+    {
+      "range": [
+        437000001,
+        438000000
+      ],
+      "max_n": 437840146,
+      "max_steps": 745,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "f5d339f6603519bab19d3e7c28693522b06b3aba96f2ccd1b9084753b9b846a2"
+    },
+    {
+      "range": [
+        438000001,
+        439000000
+      ],
+      "max_n": 438462823,
+      "max_steps": 838,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "a3afbbf7733a8ddd08d4ae4b0b4a369de9a9dbd576200f0ad028635e07bb83e8"
+    },
+    {
+      "range": [
+        439000001,
+        440000000
+      ],
+      "max_n": 439897215,
+      "max_steps": 745,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "98c2ec9648d9f57241bbc80bf345e016e21b5139e8daf0cd3cee07ac700ef5f0"
+    },
+    {
+      "range": [
+        440000001,
+        441000000
+      ],
+      "max_n": 440736425,
+      "max_steps": 807,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "07575df7cea8f2fe14a3a92125e0cf56bf438e47e524717117a9dacacb6dcd1c"
+    },
+    {
+      "range": [
+        441000001,
+        442000000
+      ],
+      "max_n": 441481490,
+      "max_steps": 745,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "4f1ef04bbd4c8a4fdc6013f9104a70614a48fe2efb46bc80b2a806682eff5a05"
+    },
+    {
+      "range": [
+        442000001,
+        443000000
+      ],
+      "max_n": 442285896,
+      "max_steps": 714,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "2c0cd3c0f66453c48e635f7a5db8f430d509fb7a4b518141243f74cd98be6f29"
+    },
+    {
+      "range": [
+        443000001,
+        444000000
+      ],
+      "max_n": 443015807,
+      "max_steps": 807,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "2c03c5f494111eefca17e9eed18a2cd517c409129d3cd24e2989b0fc0c8896fe"
+    },
+    {
+      "range": [
+        444000001,
+        445000000
+      ],
+      "max_n": 444444886,
+      "max_steps": 807,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "d6a8e0c2e69e96f28d4bc27f42c76e9a2d8ac98ee25031e641a1712b29c56ab0"
+    },
+    {
+      "range": [
+        445000001,
+        446000000
+      ],
+      "max_n": 445974281,
+      "max_steps": 745,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "74b08f810a42a20a792569bc0c0b7350751e8ad90920fb5edb40f7fb56372934"
+    },
+    {
+      "range": [
+        446000001,
+        447000000
+      ],
+      "max_n": 446058687,
+      "max_steps": 745,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "d1db303c34db2e6053b440000ac133729c1761cebb01767a208904d3b784f1de"
+    },
+    {
+      "range": [
+        447000001,
+        448000000
+      ],
+      "max_n": 447017287,
+      "max_steps": 882,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "a6ef0e0414eb31932c3d38f5f79e20c8531cb37c163b9d5900af45499d1c3fd7"
+    },
+    {
+      "range": [
+        448000001,
+        449000000
+      ],
+      "max_n": 448722540,
+      "max_steps": 745,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "b16a286d579f28c4cd4f95663faaea5865b5d85bca2ebe71441f3b14d0bb58f8"
+    },
+    {
+      "range": [
+        449000001,
+        450000000
+      ],
+      "max_n": 449270124,
+      "max_steps": 776,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "6902ea2805e9cff53201624291fc22b53d19e93a26687fc807c32132fc2b4d7d"
+    },
+    {
+      "range": [
+        450000001,
+        451000000
+      ],
+      "max_n": 450288043,
+      "max_steps": 807,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "06e02a3999b48488fa414caf62faaad3ae36d66db9678107e26c62d7b1b9332d"
+    },
+    {
+      "range": [
+        451000001,
+        452000000
+      ],
+      "max_n": 451526652,
+      "max_steps": 763,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "695d8a6afcf2660f1605aa45e40f6975beef02f17e1aa3728b512bc653bef955"
+    },
+    {
+      "range": [
+        452000001,
+        453000000
+      ],
+      "max_n": 452543486,
+      "max_steps": 727,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "c75cf935aced814daebb4c91d94dd3dd2348bfaddce725dc689125a85584207b"
+    },
+    {
+      "range": [
+        453000001,
+        454000000
+      ],
+      "max_n": 453177793,
+      "max_steps": 957,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "77c83b2f8f411234812f2ad7e612662fcae26432f252652ed7b36b2a78258eb9"
+    },
+    {
+      "range": [
+        454000001,
+        455000000
+      ],
+      "max_n": 454767855,
+      "max_steps": 714,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "ba3694fcfb176d189dbc9523969faf041fdfb73102f4d727e73e7d83c7d894ca"
+    },
+    {
+      "range": [
+        455000001,
+        456000000
+      ],
+      "max_n": 455177694,
+      "max_steps": 789,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "85e453c02e1c6b21e4e38e369cd8c4e260e368cd01dd30bf8b77a62f5d3d3a60"
+    },
+    {
+      "range": [
+        456000001,
+        457000000
+      ],
+      "max_n": 456654817,
+      "max_steps": 745,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "271d89c0bbd6df4715706f0292884fd5376ad6ec7e0a715c8ee1001d388c52df"
+    },
+    {
+      "range": [
+        457000001,
+        458000000
+      ],
+      "max_n": 457595695,
+      "max_steps": 745,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "a8ccd5080d75d0990dea56e79406902dbf6b63a10fb6e5a8522b8ab47bc64a4b"
+    },
+    {
+      "range": [
+        458000001,
+        459000000
+      ],
+      "max_n": 458720081,
+      "max_steps": 802,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "edfa5af735a92be284b7eb6fe826aa6d93232338c38d6a21db21f6cd70342fa7"
+    },
+    {
+      "range": [
+        459000001,
+        460000000
+      ],
+      "max_n": 459298050,
+      "max_steps": 820,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "670a0d703851e0d5b53a5b4a21f5dcca4b0142c6a8e6306403b4d5ad439fb379"
+    },
+    {
+      "range": [
+        460000001,
+        461000000
+      ],
+      "max_n": 460999222,
+      "max_steps": 745,
+      "verification": "ledger-yuuka-keisan-yuuka-verify",
+      "commitment_hash": "a70ffbaefa2146939c7bcafd45f322f1e9c17da9c914c62b1e290ce675e75a1d"
+    },
+    {
+      "range": [
+        461000001,
+        462000000
+      ],
+      "max_n": 461919679,
+      "max_steps": 851,
+      "verification": "ledger-yuuka-keisan-yuuka-verify",
+      "commitment_hash": "25532de0265ab6392ca103763377f8a7fa81f7667de927eecd97077718b12503"
+    },
+    {
+      "range": [
+        462000001,
+        463000000
+      ],
+      "max_n": 462283643,
+      "max_steps": 727,
+      "verification": "ledger-yuuka-keisan-yuuka-verify",
+      "commitment_hash": "0a456a70f420c8acde042cfc58c68e862b216f894a0ee781ccd77dfc6b02b445"
+    },
+    {
+      "range": [
+        463000001,
+        464000000
+      ],
+      "max_n": 463624446,
+      "max_steps": 758,
+      "verification": "ledger-yuuka-keisan-yuuka-verify",
+      "commitment_hash": "534d51126256bbe4137c5ffa5abebffbec42a0389a78300fad404b40f375e8c9"
+    },
+    {
+      "range": [
+        464000001,
+        465000000
+      ],
+      "max_n": 464928935,
+      "max_steps": 771,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "5487ae1f643b4d2e3125a5ef18786a313ee1caf6e663bf003cf2e282c792ae38"
+    },
+    {
+      "range": [
+        465000001,
+        466000000
+      ],
+      "max_n": 465117662,
+      "max_steps": 758,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "9af8cae32bde3a269f47e7f2a2ff58f2917dd37e87673b245900773db7465ae2"
+    },
+    {
+      "range": [
+        466000001,
+        467000000
+      ],
+      "max_n": 466285906,
+      "max_steps": 789,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "1e62c0683fba46a33baaef12194729f0fccf6c3a2b2a64cb97a48d718de94db4"
+    },
+    {
+      "range": [
+        467000001,
+        468000000
+      ],
+      "max_n": 467556839,
+      "max_steps": 727,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "46922545103fae045d8d99a46d1d10c4512ab3c93bafd5e71a615e83deed11aa"
+    },
+    {
+      "range": [
+        468000001,
+        469000000
+      ],
+      "max_n": 468776175,
+      "max_steps": 745,
+      "verification": "ledger-yuuka-keisan-yuuka-verify",
+      "commitment_hash": "792d8228f228977402550ab0947ccf1672a0c2fcbf6f251d46a8ee9b2067c402"
+    },
+    {
+      "range": [
+        469000001,
+        470000000
+      ],
+      "max_n": 469832985,
+      "max_steps": 758,
+      "verification": "ledger-yuuka-keisan-yuuka-verify",
+      "commitment_hash": "da2287f8cb5f7525395ab4eced4df97d448f2b4d1432d4e76d4429ab8da9352e"
+    },
+    {
+      "range": [
+        470000001,
+        471000000
+      ],
+      "max_n": 470931790,
+      "max_steps": 895,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "d7f596caedc67368f6a55afa623e51059c3f897b24aacb23913852d0e58b8e7c"
+    },
+    {
+      "range": [
+        471000001,
+        472000000
+      ],
+      "max_n": 471856575,
+      "max_steps": 740,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "73e4066d1e193de92a00dd5b5ae091a3583a7d9ebacc3fbd58f472b625a25466"
+    },
+    {
+      "range": [
+        472000001,
+        473000000
+      ],
+      "max_n": 472444241,
+      "max_steps": 727,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "a8eec26c6421738415f79172add5c491c8a84b37b74ae918644a0e5a9d33ae8f"
+    },
+    {
+      "range": [
+        473000001,
+        474000000
+      ],
+      "max_n": 473935844,
+      "max_steps": 696,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "4bd52659bdef0a8224dde28c7c71ed5f8f308ea1fc150a2cfc848f936c142621"
+    },
+    {
+      "range": [
+        474000001,
+        475000000
+      ],
+      "max_n": 474609851,
+      "max_steps": 789,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "46b04254a1c8ae53c33d040bbb4b97f6e84aad525fb55e9dbede97ecd0bcc978"
+    },
+    {
+      "range": [
+        475000001,
+        476000000
+      ],
+      "max_n": 475682398,
+      "max_steps": 776,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "5c3d4ebe182dc403c8ebc61c4ad46cec97db10cfe6d8e7aea037129f67e186a4"
+    },
+    {
+      "range": [
+        476000001,
+        477000000
+      ],
+      "max_n": 476753630,
+      "max_steps": 740,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "8a757d13d9274e8ed65c3055b0911c516b4fef3167e2c0a7a6fa524a36f62884"
+    },
+    {
+      "range": [
+        477000001,
+        478000000
+      ],
+      "max_n": 477356841,
+      "max_steps": 864,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "233066ebfb0f38a15ff19926257ebc22c0895ed8880bed08e10a3a6ddee04338"
+    },
+    {
+      "range": [
+        478000001,
+        479000000
+      ],
+      "max_n": 478609622,
+      "max_steps": 696,
+      "verification": "ledger-yuuka-keisan-yuuka-verify",
+      "commitment_hash": "651055477c6c77d4009c5ff6883eb73e7a2cbf08dad6904492f53863ed9de141"
+    },
+    {
+      "range": [
+        479000001,
+        480000000
+      ],
+      "max_n": 479399783,
+      "max_steps": 802,
+      "verification": "ledger-yuuka-keisan-yuuka-verify",
+      "commitment_hash": "ae0687b23d2f7ba260edbc83ba85a72177a6089ed05da73dbc38882c5c110a7c"
+    },
+    {
+      "range": [
+        480000001,
+        481000000
+      ],
+      "max_n": 480116671,
+      "max_steps": 683,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "e396abad3afbcbb671d72c9529543dddce0556ebec0a2a720a67cc3392de8ae6"
+    },
+    {
+      "range": [
+        481000001,
+        482000000
+      ],
+      "max_n": 481084907,
+      "max_steps": 758,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "178dbfcc96627428afc3451ed6e3e2313f12d57001d47d853aff44d21899ce35"
+    },
+    {
+      "range": [
+        482000001,
+        483000000
+      ],
+      "max_n": 482850975,
+      "max_steps": 771,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "df5dd08bc766b6a1bac8e6a650084fc792e5886f4812e7ce64b9eba716015628"
+    },
+    {
+      "range": [
+        483000001,
+        484000000
+      ],
+      "max_n": 483935471,
+      "max_steps": 939,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "c3bd9cc53bc90c55c8bc5550346420eb91906f20cf9cc787c6ab5e99e885a008"
+    },
+    {
+      "range": [
+        484000001,
+        485000000
+      ],
+      "max_n": 484215561,
+      "max_steps": 696,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "9130efdb66d24db069e15c7dbdffd67f1db350f0dcce4aafdafbd2d78f27034c"
+    },
+    {
+      "range": [
+        485000001,
+        486000000
+      ],
+      "max_n": 485940351,
+      "max_steps": 771,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "158bd40126a929bc956e0c7520de1332fdabd74a5e1893e9dd7b0609c6fd1a2c"
+    },
+    {
+      "range": [
+        486000001,
+        487000000
+      ],
+      "max_n": 486080676,
+      "max_steps": 727,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "e3eea94c2f9f2912dd1e91b1d860e8288c0e8585bac0561e3f7f9bb9b810b5ee"
+    },
+    {
+      "range": [
+        487000001,
+        488000000
+      ],
+      "max_n": 487302889,
+      "max_steps": 758,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "07526b4e86c5d6543fcb5f0ce49aab08a469a9855520e06d7f8a1981447ec23e"
+    },
+    {
+      "range": [
+        488000001,
+        489000000
+      ],
+      "max_n": 488653217,
+      "max_steps": 727,
+      "verification": "ledger-yuuka-keisan-yuuka-verify",
+      "commitment_hash": "1cb8107b72b57ae78390d97ae7cabc34daa34cabbc1f561a883d0480be2d768c"
+    },
+    {
+      "range": [
+        489000001,
+        490000000
+      ],
+      "max_n": 489915035,
+      "max_steps": 789,
+      "verification": "ledger-yuuka-keisan-yuuka-verify",
+      "commitment_hash": "ef1b7093186a78a000dd9ecd59123e282c7dfc43dc4a3239cb501dae3fa5d7df"
+    },
+    {
+      "range": [
+        490000001,
+        491000000
+      ],
+      "max_n": 490471118,
+      "max_steps": 802,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "a7a67b78391125ee096669d0fe9442dab164b6d1ad43c0606aab104911bbc066"
+    },
+    {
+      "range": [
+        491000001,
+        492000000
+      ],
+      "max_n": 491231241,
+      "max_steps": 802,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "027fcfc31d41d78136109133db4efe28ada024a46bcbd6a54c8f664ca3bae5c9"
+    },
+    {
+      "range": [
+        492000001,
+        493000000
+      ],
+      "max_n": 492570166,
+      "max_steps": 740,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "1d6276eaf0336bb11e44d2ebfc82bdce7ce916f34662045ebd58bf68ea083bc3"
+    },
+    {
+      "range": [
+        493000001,
+        494000000
+      ],
+      "max_n": 493170335,
+      "max_steps": 740,
+      "verification": "ledger-calculator-y-yuuka-keisan",
+      "commitment_hash": "36e12bc165b883bc37a57830cbef0d06883a4bc9d7a07b4d963acaa5e5248953"
+    },
+    {
+      "range": [
+        494000001,
+        495000000
+      ],
+      "max_n": 494059794,
+      "max_steps": 727,
+      "verification": "ledger-calculator-y-yuuka-keisan",
+      "commitment_hash": "aaa988179dd94dd4d40623c610873fd4bbbece253d91f74d9070585c2fddcf16"
+    },
+    {
+      "range": [
+        495000001,
+        496000000
+      ],
+      "max_n": 495828478,
+      "max_steps": 802,
+      "verification": "ledger-calculator-y-yuuka-keisan",
+      "commitment_hash": "e9d8cfdcf626abce515f7e2a1cecc140a415cbfcd3a30cd59b491cec8c9e9f4e"
+    },
+    {
+      "range": [
+        496000001,
+        497000000
+      ],
+      "max_n": 496666678,
+      "max_steps": 740,
+      "verification": "ledger-calculator-y-yuuka-keisan",
+      "commitment_hash": "60f244777fadf93bc7208784b97fd1ec6fe1a2e263b6b07d9e0ff711a4f58bb5"
+    },
+    {
+      "range": [
+        497000001,
+        498000000
+      ],
+      "max_n": 497719035,
+      "max_steps": 740,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "72f411dd26833a730ca5614410359cd4c75d7654fb61c3ab2c90eaede5b125ae"
+    },
+    {
+      "range": [
+        498000001,
+        499000000
+      ],
+      "max_n": 498347183,
+      "max_steps": 696,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "5785cc53257c29e74a503f3298a916896c10309a7a559e503f776b6268eda493"
+    },
+    {
+      "range": [
+        499000001,
+        500000000
+      ],
+      "max_n": 499290434,
+      "max_steps": 709,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "7154130aa8ce386eb2442bf42d26fbebb2217650a8a29dae76cb704390901426"
+    },
+    {
+      "range": [
+        500000001,
+        501000000
+      ],
+      "max_n": 500000498,
+      "max_steps": 802,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "867385bbf16d5122cc23efdc5991a9c0e91ac422dac597c3d02b9fcf193713a5"
+    },
+    {
+      "range": [
+        501000001,
+        502000000
+      ],
+      "max_n": 501130425,
+      "max_steps": 789,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "06ecae8557cf22a3d0881981b8322968d8826113b3edde2b8eaecf912a3ed919"
+    },
+    {
+      "range": [
+        502000001,
+        503000000
+      ],
+      "max_n": 502287807,
+      "max_steps": 709,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "b9ef20012477f07c88a07c04ee8f43c17d64589e78f473d6e55c1ea829c5a84c"
+    },
+    {
+      "range": [
+        503000001,
+        504000000
+      ],
+      "max_n": 503257835,
+      "max_steps": 722,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "c0b81a864e1e09efa969231d25145faa097346bb3330f009c594e1681c921688"
+    },
+    {
+      "range": [
+        504000001,
+        505000000
+      ],
+      "max_n": 504757095,
+      "max_steps": 802,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "89ffce67fc655113be061799e69a82c30d94b80f5a2ebd7794bfc82b69237178"
+    },
+    {
+      "range": [
+        505000001,
+        506000000
+      ],
+      "max_n": 505428892,
+      "max_steps": 771,
+      "verification": "ledger-yuuka-keisan-yuuka-verify",
+      "commitment_hash": "75af75f9e73cdf27e64b803b8a57706e27b19f4903c83050a12958db7ed2ca1f"
+    },
+    {
+      "range": [
+        506000001,
+        507000000
+      ],
+      "max_n": 506574049,
+      "max_steps": 802,
+      "verification": "ledger-yuuka-keisan-yuuka-verify",
+      "commitment_hash": "1052792c12f231bb9eef51c58ee3417dbaa0fb9d8a08fdb1e783f193761e2bb3"
+    },
+    {
+      "range": [
+        507000001,
+        508000000
+      ],
+      "max_n": 507967486,
+      "max_steps": 758,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "c7044895eba2f143e6e6e44edf41c24304fd36357874beaa66078358e7c4482e"
+    },
+    {
+      "range": [
+        508000001,
+        509000000
+      ],
+      "max_n": 508040459,
+      "max_steps": 722,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "437845d46acce5c9b24565fae6d7655aa410b71c28b42cac9010d8344dd0652d"
+    },
+    {
+      "range": [
+        509000001,
+        510000000
+      ],
+      "max_n": 509825016,
+      "max_steps": 952,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "10e4d36209add726b3a76ae1fbadb26c4b4fb12dd69d149cab07c75110206239"
+    },
+    {
+      "range": [
+        510000001,
+        511000000
+      ],
+      "max_n": 510312431,
+      "max_steps": 709,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "9beb45114070d715c4c76d8899163ff7b29e9e16c4447cf5c512786229f3cb99"
+    },
+    {
+      "range": [
+        511000001,
+        512000000
+      ],
+      "max_n": 511475833,
+      "max_steps": 771,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "253c4d54a79ea2357a0be57ba528b807b69fcbb963175b1034e69457f6be38f2"
+    },
+    {
+      "range": [
+        512000001,
+        513000000
+      ],
+      "max_n": 512074907,
+      "max_steps": 784,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "1d40b9498373034317372d3168cd1f14e6322612484aedf75d8b9099c6d9c6a2"
+    },
+    {
+      "range": [
+        513000001,
+        514000000
+      ],
+      "max_n": 513830247,
+      "max_steps": 753,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "cd12b523af958ebaffc28738caf44ec414f5d662a1e3ee60c1ea508c8239ef86"
+    },
+    {
+      "range": [
+        514000001,
+        515000000
+      ],
+      "max_n": 514795163,
+      "max_steps": 740,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "23742bdbc506240299fe394ba9b23f58cab11791e340a082a14a1953d34ade57"
+    },
+    {
+      "range": [
+        515000001,
+        516000000
+      ],
+      "max_n": 515205915,
+      "max_steps": 722,
+      "verification": "ledger-yuuka-keisan-yuuka-verify",
+      "commitment_hash": "6acfe780a5d623610fb9d809ac4c211f9d5347aadbbc5cce0a099fadd2af52e8"
+    },
+    {
+      "range": [
+        516000001,
+        517000000
+      ],
+      "max_n": 516710308,
+      "max_steps": 815,
+      "verification": "ledger-yuuka-keisan-yuuka-verify",
+      "commitment_hash": "3c83f736a1c9b0b94a7ec4b100958a434629d374d189395a3d52299f7d2ebbf8"
+    },
+    {
+      "range": [
+        517000001,
+        518000000
+      ],
+      "max_n": 517511103,
+      "max_steps": 815,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "b2b48a9deeb58f36d7a8505bdc6a41fcc654e81a1c80247d402206381aa09e97"
+    },
+    {
+      "range": [
+        518000001,
+        519000000
+      ],
+      "max_n": 518921654,
+      "max_steps": 753,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "e664b3382a7450a88d081c1605fb22c4bb838a2cde517bda6f838f9676646d50"
+    },
+    {
+      "range": [
+        519000001,
+        520000000
+      ],
+      "max_n": 519659641,
+      "max_steps": 846,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "2e03cc714be4590c2e32f6f823515c82b3d6617d9da7cc50ce5055f13e218a1e"
+    },
+    {
+      "range": [
+        520000001,
+        521000000
+      ],
+      "max_n": 520731759,
+      "max_steps": 771,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "e94458ce4897543009a753a65d7e9d933598b70b2514115e8729f5868f99d650"
+    },
+    {
+      "range": [
+        521000001,
+        522000000
+      ],
+      "max_n": 521577503,
+      "max_steps": 753,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "0c3bfcbf6aee28ae26240612f0f506b54bfb27aeecc7b4597486a0ba1b00216f"
+    },
+    {
+      "range": [
+        522000001,
+        523000000
+      ],
+      "max_n": 522354281,
+      "max_steps": 815,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "10bdb3c91c5a27f1c4666477b3b3900fea48dc9175ccdeb87bbfb98fc998836d"
+    },
+    {
+      "range": [
+        523000001,
+        524000000
+      ],
+      "max_n": 523100841,
+      "max_steps": 766,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "0f913e2731ca8f998dc2d2cdb739b04284194fc91dd214f461fe541ffc11d7d0"
+    },
+    {
+      "range": [
+        524000001,
+        525000000
+      ],
+      "max_n": 524571646,
+      "max_steps": 784,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "b0ef22095e6caff329dc1e3763d7b3efd61b3a154696db4ca34f5f033caa53db"
+    },
+    {
+      "range": [
+        525000001,
+        526000000
+      ],
+      "max_n": 525055771,
+      "max_steps": 815,
+      "verification": "ledger-yuuka-keisan-yuuka-verify",
+      "commitment_hash": "4e6ab8e0263651951c2e716a3a73e93bbff47d52c2fbdc0266f70fd017d69c29"
+    },
+    {
+      "range": [
+        526000001,
+        527000000
+      ],
+      "max_n": 526749494,
+      "max_steps": 815,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "0a49b6657c1134c93b09bd153c0efbd0241f7a20f2b84ef3d808b75a79ab783a"
+    },
+    {
+      "range": [
+        527000001,
+        528000000
+      ],
+      "max_n": 527939871,
+      "max_steps": 802,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "22249b814abb15dc1b026df95dc02fdd58a7f02fd9f4a245abc383ee391ad209"
+    },
+    {
+      "range": [
+        528000001,
+        529000000
+      ],
+      "max_n": 528562108,
+      "max_steps": 753,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "779912e79e0ab2ee500656f4dc65a55f3e7747b317e9750295ad6ff70669397a"
+    },
+    {
+      "range": [
+        529000001,
+        530000000
+      ],
+      "max_n": 529798265,
+      "max_steps": 890,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "d8613a2ba37adb62861e1bd2d1f68482bf9964dc38eeff1f038e9de8ed847fc8"
+    },
+    {
+      "range": [
+        530000001,
+        531000000
+      ],
+      "max_n": 530396305,
+      "max_steps": 722,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "d628f5f700af172b765e0d1af9e05cff40e8a012d117d54e86cbff49f220bfd1"
+    },
+    {
+      "range": [
+        531000001,
+        532000000
+      ],
+      "max_n": 531819307,
+      "max_steps": 753,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "eaeb84449e38635413e1a74d0feffc5eff9d8b4740b1b7fee810038c0b1674c1"
+    },
+    {
+      "range": [
+        532000001,
+        533000000
+      ],
+      "max_n": 532468297,
+      "max_steps": 784,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "3fdd2806e7b963b617bbe42a790a0faa65b12742c1c0915006351cd1964eb91e"
+    },
+    {
+      "range": [
+        533000001,
+        534000000
+      ],
+      "max_n": 533936082,
+      "max_steps": 784,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "cfc507cefc750b036fdbb2387521775020a08add7df37f3f32ded3fb3e60fb09"
+    },
+    {
+      "range": [
+        534000001,
+        535000000
+      ],
+      "max_n": 534442479,
+      "max_steps": 753,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "80b60daabc1de6c3157c74d3336f9e9941073324689431f47015359d7cf41160"
+    },
+    {
+      "range": [
+        535000001,
+        536000000
+      ],
+      "max_n": 535142699,
+      "max_steps": 771,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "e3b5e26fa35194bf7a291b9a87c3747d626084e36e4a80d53ee3e12a8df2c62a"
+    },
+    {
+      "range": [
+        536000001,
+        537000000
+      ],
+      "max_n": 536347835,
+      "max_steps": 735,
+      "verification": "ledger-yuuka-keisan-calculator-y",
+      "commitment_hash": "6aa9dad5e276af7839b96b0cad579741cdb2d5f64c8f69fda8a1c0eb79b65b73"
+    },
+    {
+      "range": [
+        537000001,
+        538000000
+      ],
+      "max_n": 537099606,
+      "max_steps": 965,
+      "verification": "ledger-calculator-y-yuuka-keisan",
+      "commitment_hash": "834caaa84dbf1b1fc8a265b75cce0f1116222d25015bed165482eccc1f046d46"
+    },
+    {
+      "range": [
+        538000001,
+        539000000
+      ],
+      "max_n": 538952841,
+      "max_steps": 722,
+      "verification": "ledger-calculator-y-yuuka-keisan",
+      "commitment_hash": "73c531b773d30c0637f0dac8eceeaaa4cd9f568109ee0d71b77786d0fad71184"
+    },
+    {
+      "range": [
+        539000001,
+        540000000
+      ],
+      "max_n": 539530921,
+      "max_steps": 753,
+      "verification": "ledger-yuuka-yuuka-keisan",
+      "commitment_hash": "39373f0e5c736cb94a0f7f7e7660e07783282e41039164420314dccc8b43f21e"
+    },
+    {
+      "range": [
+        540000001,
+        541000000
+      ],
+      "max_n": 540232574,
+      "max_steps": 797,
+      "verification": "ledger-yuuka-yuuka-keisan",
+      "commitment_hash": "71a3ff7d831935ac5226b2ac4e80ec84af5cdfc380dc2cae4af382c2f1162215"
+    },
+    {
+      "range": [
+        541000001,
+        542000000
+      ],
+      "max_n": 541208553,
+      "max_steps": 753,
+      "verification": "ledger-calculator-y-yuuka-keisan",
+      "commitment_hash": "5ac7446feb9bc6a458a53ec828627a73dec0a5e1566a18cd8b3ef6acd0fcc4dc"
+    },
+    {
+      "range": [
+        542000001,
+        543000000
+      ],
+      "max_n": 542521726,
+      "max_steps": 704,
+      "verification": "ledger-calculator-y-yuuka-keisan",
+      "commitment_hash": "6a23f0adb513914db1fd49bb01191782aed224196df0b4536c31e41a2b6ccae7"
+    },
+    {
+      "range": [
+        543000001,
+        544000000
+      ],
+      "max_n": 543668242,
+      "max_steps": 810,
+      "verification": "ledger-calculator-y-yuuka-keisan",
+      "commitment_hash": "807c47bcffc626bc8cfcfeda77e3a89529500fa0f3839f9dd1c4a0e8fbc0921d"
+    },
+    {
+      "range": [
+        544000001,
+        545000000
+      ],
+      "max_n": 544353249,
+      "max_steps": 828,
+      "verification": "ledger-calculator-y-yuuka-keisan",
+      "commitment_hash": "2fd41f8101a63c19c3f5816d08eff0bcafaa9c20fe6096b13caa6f3cfa5babca"
+    },
+    {
+      "range": [
+        545000001,
+        546000000
+      ],
+      "max_n": 545161586,
+      "max_steps": 691,
+      "verification": "ledger-calculator-y-yuuka-keisan",
+      "commitment_hash": "0a598f5b8f5fff4efce95c2d35777973af76fa5b06ab2dffb1da8e09581d3210"
+    },
+    {
+      "range": [
+        546000001,
+        547000000
+      ],
+      "max_n": 546829993,
+      "max_steps": 766,
+      "verification": "ledger-calculator-y-yuuka-keisan",
+      "commitment_hash": "4dfce043654f627f7735439680c60e1da64c222c3a4a11e766ff3613854d78b2"
+    },
+    {
+      "range": [
+        547000001,
+        548000000
+      ],
+      "max_n": 547460361,
+      "max_steps": 859,
+      "verification": "ledger-calculator-y-yuuka-keisan",
+      "commitment_hash": "47c8bcd373cb5b627834472951b02b195787822115467bf43de1daa33c6b6f50"
+    },
+    {
+      "range": [
+        548000001,
+        549000000
+      ],
+      "max_n": 548215743,
+      "max_steps": 753,
+      "verification": "ledger-calculator-y-yuuka-keisan",
+      "commitment_hash": "f8ac43de64a30bbcb35e285ca5bace79d3e1d83938f808024e32f2ac6cf69b98"
+    },
+    {
+      "range": [
+        549000001,
+        550000000
+      ],
+      "max_n": 549480825,
+      "max_steps": 766,
+      "verification": "ledger-calculator-y-yuuka-keisan",
+      "commitment_hash": "a3b82bd26d43ba9a04512a03f56f70a0dfe022a0901f6601b83f175f37b839c5"
+    },
+    {
+      "range": [
+        550000001,
+        551000000
+      ],
+      "max_n": 550409383,
+      "max_steps": 766,
+      "verification": "ledger-calculator-y-yuuka-keisan",
+      "commitment_hash": "14c861a775fe566ad5c8b46fd0926db87102f3581e09c682b2cab934df493772"
+    },
+    {
+      "range": [
+        551000001,
+        552000000
+      ],
+      "max_n": 551780009,
+      "max_steps": 797,
+      "verification": "ledger-calculator-y-yuuka-keisan",
+      "commitment_hash": "9ab5cce14abfcf3ba303eda870f6c1e5091c40e8c71ee2832f3753d35741a070"
+    },
+    {
+      "range": [
+        552000001,
+        553000000
+      ],
+      "max_n": 552635147,
+      "max_steps": 797,
+      "verification": "ledger-calculator-y-yuuka-keisan",
+      "commitment_hash": "13688255ebf89df2238dbadef818b089e76df4aff4bb868fdf83b1e1f82b31e5"
+    },
+    {
+      "range": [
+        553000001,
+        554000000
+      ],
+      "max_n": 553700082,
+      "max_steps": 722,
+      "verification": "ledger-calculator-y-yuuka-keisan",
+      "commitment_hash": "5b6052d44b24368eb41a7864022dc0ca28dd79ab980e8fda42175608a0403954"
+    },
+    {
+      "range": [
+        554000001,
+        555000000
+      ],
+      "max_n": 554929511,
+      "max_steps": 828,
+      "verification": "ledger-calculator-y-yuuka-keisan",
+      "commitment_hash": "423f6eeab04665619758f9eb579d1b3977611333d3b3f3a32237747292285599"
+    },
+    {
+      "range": [
+        555000001,
+        556000000
+      ],
+      "max_n": 555484478,
+      "max_steps": 735,
+      "verification": "ledger-calculator-y-yuuka-keisan",
+      "commitment_hash": "e7596fbc9b68a7d64cdfc7a53a514ebec9ac02408677b804c4e7c4083252bcfd"
+    },
+    {
+      "range": [
+        556000001,
+        557000000
+      ],
+      "max_n": 556014969,
+      "max_steps": 704,
+      "verification": "ledger-calculator-y-yuuka-keisan",
+      "commitment_hash": "1d73b140d48c3d1a10c4a5a853f1a0e78bd67dfe1499b57c8e88b382723f2c52"
+    },
+    {
+      "range": [
+        557000001,
+        558000000
+      ],
+      "max_n": 557807039,
+      "max_steps": 797,
+      "verification": "ledger-calculator-y-yuuka-keisan",
+      "commitment_hash": "08688578c88a43bb47a1867e78e50a69cf50b924e8a613aab47da5057be2d5fe"
+    },
+    {
+      "range": [
+        558000001,
+        559000000
+      ],
+      "max_n": 558141378,
+      "max_steps": 903,
+      "verification": "ledger-calculator-y-yuuka-keisan",
+      "commitment_hash": "f05c0bd25c699e76c8c38617a14ebf4581d1b1a95f2920a9bf8de92a77204c89"
+    },
+    {
+      "range": [
+        559000001,
+        560000000
+      ],
+      "max_n": 559544479,
+      "max_steps": 735,
+      "verification": "ledger-calculator-y-yuuka-keisan",
+      "commitment_hash": "17651a2492ad01e097e032ab02b925cebf29aab186c5ad799cbad7cb4a6c97a0"
+    },
+    {
+      "range": [
+        560000001,
+        561000000
+      ],
+      "max_n": 560100306,
+      "max_steps": 735,
+      "verification": "ledger-calculator-y-yuuka-keisan",
+      "commitment_hash": "439caffe97a79aff353564a486ee47c9b90916c6f9ce11bf2786c89518034bc9"
+    },
+    {
+      "range": [
+        561000001,
+        562000000
+      ],
+      "max_n": 561688687,
+      "max_steps": 704,
+      "verification": "ledger-calculator-y-yuuka-keisan",
+      "commitment_hash": "bc1048d53bba5d68fd13c22b5fd3498e1a3d2b9a5b74f85db4d4a4b35982fc20"
+    },
+    {
+      "range": [
+        562000001,
+        563000000
+      ],
+      "max_n": 562500562,
+      "max_steps": 797,
+      "verification": "ledger-calculator-y-yuuka-keisan",
+      "commitment_hash": "fc5db6ec91a4bdc637146c9759f2a6834072e8e986fc77951d22a824d483c191"
+    },
+    {
+      "range": [
+        563000001,
+        564000000
+      ],
+      "max_n": 563771729,
+      "max_steps": 784,
+      "verification": "ledger-calculator-y-yuuka-keisan",
+      "commitment_hash": "b9426e2d1c0243b7e7895c7951cf95263d969c1042c3688653c467f2764bc868"
+    },
+    {
+      "range": [
+        564000001,
+        565000000
+      ],
+      "max_n": 564436201,
+      "max_steps": 735,
+      "verification": "ledger-calculator-y-yuuka-keisan",
+      "commitment_hash": "02c4c395067fa9f05901aeed5156a7aff3d7f331f7d5d2fe97e77ffb07b53e3a"
+    },
+    {
+      "range": [
+        565000001,
+        566000000
+      ],
+      "max_n": 565756254,
+      "max_steps": 872,
+      "verification": "ledger-calculator-y-yuuka-keisan",
+      "commitment_hash": "3b26553315a7c58a212959620a63cffb3b0b1724c4b5f747be5b7efee1d372ce"
+    },
+    {
+      "range": [
+        566000001,
+        567000000
+      ],
+      "max_n": 566469307,
+      "max_steps": 766,
+      "verification": "ledger-calculator-y-yuuka-keisan",
+      "commitment_hash": "15bee093a8c12d238a713ab1d46d924f7b738a2db8bb65b26fc402b6d5502765"
+    },
+    {
+      "range": [
+        567000001,
+        568000000
+      ],
+      "max_n": 567665499,
+      "max_steps": 797,
+      "verification": "ledger-calculator-y-yuuka-keisan",
+      "commitment_hash": "90c99cf2cd79cdac92382c95d0662fdb88a10d0c0dd77724005c03f61f1066a0"
+    },
+    {
+      "range": [
+        568000001,
+        569000000
+      ],
+      "max_n": 568097511,
+      "max_steps": 841,
+      "verification": "ledger-calculator-y-yuuka-keisan",
+      "commitment_hash": "c972d8faa430aec215852b8e0e2eb068ab44d47a76c23a01b58228310665d582"
+    },
+    {
+      "range": [
+        569000001,
+        570000000
+      ],
+      "max_n": 569895806,
+      "max_steps": 797,
+      "verification": "ledger-calculator-y-yuuka-keisan",
+      "commitment_hash": "ecd527932a6e2478bcd28700f1f9b10f050c4c600a419dd522cd459e8e68b34c"
+    },
+    {
+      "range": [
+        570000001,
+        571000000
+      ],
+      "max_n": 570174911,
+      "max_steps": 766,
+      "verification": "ledger-calculator-y-yuuka-keisan",
+      "commitment_hash": "d8b3bd17a098c119091eed3d735fb14e8ff1764eba9704def31dfc7e722a4c53"
+    },
+    {
+      "range": [
+        571000001,
+        572000000
+      ],
+      "max_n": 571463423,
+      "max_steps": 753,
+      "verification": "ledger-calculator-y-yuuka-keisan",
+      "commitment_hash": "27b2c3230ec0b727ab318d47f87ba9c041c847bbcaaf1bfe201e24b2b35517ef"
+    },
+    {
+      "range": [
+        572000001,
+        573000000
+      ],
+      "max_n": 572747887,
+      "max_steps": 717,
+      "verification": "ledger-calculator-y-yuuka-keisan",
+      "commitment_hash": "6f8111982d01331de33b36d7faa0512ac5b0cac8c15e2563a82bb6556413fe2d"
+    },
+    {
+      "range": [
+        573000001,
+        574000000
+      ],
+      "max_n": 573553148,
+      "max_steps": 947,
+      "verification": "ledger-calculator-y-yuuka-keisan",
+      "commitment_hash": "61f301e68b123bbd7c7b21374ce960ab69ff3ffedeb8a6b63b1e1d5df400556b"
+    },
+    {
+      "range": [
+        574000001,
+        575000000
+      ],
+      "max_n": 574197801,
+      "max_steps": 735,
+      "verification": "ledger-calculator-y-yuuka-keisan",
+      "commitment_hash": "af0d326640593482cf5db61fa9de1040ac096b0c49390b942e8d52e7e38df008"
+    },
+    {
+      "range": [
+        575000001,
+        576000000
+      ],
+      "max_n": 575410313,
+      "max_steps": 766,
+      "verification": "ledger-calculator-y-yuuka-keisan",
+      "commitment_hash": "aaa1483e67a72af2614109370bf2358bc7f4ce517171741d39a01f2deb2c3da8"
+    },
+    {
+      "range": [
+        576000001,
+        577000000
+      ],
+      "max_n": 576084271,
+      "max_steps": 779,
+      "verification": "ledger-calculator-y-yuuka-keisan",
+      "commitment_hash": "696ed7305ee43c0f70522a637931da3f88fe2fa153ba8bb6e653fc77fcd32772"
+    },
+    {
+      "range": [
+        577000001,
+        578000000
+      ],
+      "max_n": 577940971,
+      "max_steps": 735,
+      "verification": "ledger-calculator-y-yuuka-keisan",
+      "commitment_hash": "6ec503e3ed7758eea4d6f452baa6f413e2d6c3998df24ebf2de5e6951c92e10c"
+    },
+    {
+      "range": [
+        578000001,
+        579000000
+      ],
+      "max_n": 578201671,
+      "max_steps": 704,
+      "verification": "ledger-calculator-y-yuuka-keisan",
+      "commitment_hash": "90b32c779945a183914aa85d4dbb7391bb5145607ea2a66d5688cb5b2afee430"
+    },
+    {
+      "range": [
+        579000001,
+        580000000
+      ],
+      "max_n": 579144553,
+      "max_steps": 735,
+      "verification": "ledger-calculator-y-yuuka-keisan",
+      "commitment_hash": "1fea23186883d61fbf3ee96623f8d095e25f6dfefcad49f8bcce8e6d142c0d8a"
+    },
+    {
+      "range": [
+        580000001,
+        581000000
+      ],
+      "max_n": 580640041,
+      "max_steps": 797,
+      "verification": "ledger-calculator-y-yuuka-keisan",
+      "commitment_hash": "3abbfedfb644d30c67b0c7bf2543e3ec3a3b63691354ccd576d252960f4b7d5d"
+    },
+    {
+      "range": [
+        581000001,
+        582000000
+      ],
+      "max_n": 581299100,
+      "max_steps": 810,
+      "verification": "ledger-calculator-y-yuuka-keisan",
+      "commitment_hash": "f7a9f27eff7530b9e3fc1d8952ffb4fd62d83bd0c629f2f6a645227697ece271"
+    },
+    {
+      "range": [
+        582000001,
+        583000000
+      ],
+      "max_n": 582751335,
+      "max_steps": 691,
+      "verification": "ledger-calculator-y-yuuka-keisan",
+      "commitment_hash": "43ff8df77ff505d4812b38b443457b304e9fea84b72f87387727756273219acf"
+    },
+    {
+      "range": [
+        583000001,
+        584000000
+      ],
+      "max_n": 583786860,
+      "max_steps": 748,
+      "verification": "ledger-calculator-y-yuuka-keisan",
+      "commitment_hash": "3be51b84b64e8fda01965a338ceb5c1239914c89fa709b2ff80b253007399583"
+    },
+    {
+      "range": [
+        584000001,
+        585000000
+      ],
+      "max_n": 584617097,
+      "max_steps": 841,
+      "verification": "ledger-calculator-y-yuuka-keisan",
+      "commitment_hash": "da386704e6a95ebf4d3d6d65ddfe6b8c00d7216fe85584b1da74a2c2a611feb2"
+    },
+    {
+      "range": [
+        585000001,
+        586000000
+      ],
+      "max_n": 585423745,
+      "max_steps": 735,
+      "verification": "ledger-calculator-y-yuuka-keisan",
+      "commitment_hash": "0cdcd87701dd8bfb0b3f3f5019aec9246edf3ff8aee94015832d9c50ad5f56a3"
+    },
+    {
+      "range": [
+        586000001,
+        587000000
+      ],
+      "max_n": 586739871,
+      "max_steps": 779,
+      "verification": "ledger-calculator-y-yuuka-keisan",
+      "commitment_hash": "8c41cb86e61dc7b8e4717e91a498c05a526316b2f072681777594c1b1b896019"
+    },
+    {
+      "range": [
+        587000001,
+        588000000
+      ],
+      "max_n": 587648566,
+      "max_steps": 810,
+      "verification": "ledger-calculator-y-yuuka-keisan",
+      "commitment_hash": "9615e23438eaabffd7900bd81eb721b959ba2d6d03aeed2c881a64eed05ada26"
+    },
+    {
+      "range": [
+        588000001,
+        589000000
+      ],
+      "max_n": 588488447,
+      "max_steps": 761,
+      "verification": "ledger-calculator-y-yuuka-keisan",
+      "commitment_hash": "80eda85bc1d0456f71da168edcd2b71f61b296a134d50dd8376ef753764140b7"
+    },
+    {
+      "range": [
+        589000001,
+        590000000
+      ],
+      "max_n": 589714503,
+      "max_steps": 717,
+      "verification": "ledger-calculator-y-yuuka-keisan",
+      "commitment_hash": "742232d6df626922ec0c2d00bad3522fc434224fd89728f9eaa81ec274f7ff5c"
+    },
+    {
+      "range": [
+        590000001,
+        591000000
+      ],
+      "max_n": 590687742,
+      "max_steps": 810,
+      "verification": "ledger-calculator-y-yuuka-keisan",
+      "commitment_hash": "567acbd94a292cc24fe120cdc566f0436b44d81f2b8208887894e891e75c6bd6"
+    },
+    {
+      "range": [
+        591000001,
+        592000000
+      ],
+      "max_n": 591751625,
+      "max_steps": 717,
+      "verification": "ledger-calculator-y-yuuka-keisan",
+      "commitment_hash": "ac37737151bfd88b3be23f16fa1a834de1aab4cf0fa1f539a1a87f4078dbfb5c"
+    },
+    {
+      "range": [
+        592000001,
+        593000000
+      ],
+      "max_n": 592593180,
+      "max_steps": 810,
+      "verification": "ledger-calculator-y-yuuka-keisan",
+      "commitment_hash": "8cad9806326c29bac0c0bdcbb9bdfff4f72c58117a141033020bb689d1532089"
+    },
+    {
+      "range": [
+        593000001,
+        594000000
+      ],
+      "max_n": 593185819,
+      "max_steps": 717,
+      "verification": "ledger-calculator-y-yuuka-keisan",
+      "commitment_hash": "e514040c6a9d7b2ca0840759b9977d0018695fbd49b26e5a6dbd1cf3e946690b"
+    },
+    {
+      "range": [
+        594000001,
+        595000000
+      ],
+      "max_n": 594632374,
+      "max_steps": 748,
+      "verification": "ledger-calculator-y-yuuka-keisan",
+      "commitment_hash": "b4a361390407be2b8f257d113a6d7398a98265555e8a345455c92163ca52f02b"
+    },
+    {
+      "range": [
+        595000001,
+        596000000
+      ],
+      "max_n": 595053871,
+      "max_steps": 717,
+      "verification": "ledger-calculator-y-yuuka-keisan",
+      "commitment_hash": "26b4af67e879a41ac9cf1189b4c1f70c151d2fd75248e908d09b547510f8f688"
+    },
+    {
+      "range": [
+        596000001,
+        597000000
+      ],
+      "max_n": 596023049,
+      "max_steps": 885,
+      "verification": "ledger-calculator-y-yuuka-keisan",
+      "commitment_hash": "21b5904860927a41f60b6f8d78eb4ddf933f0fbf43fe7397dbb99efb398fbf2b"
+    },
+    {
+      "range": [
+        597000001,
+        598000000
+      ],
+      "max_n": 597937246,
+      "max_steps": 717,
+      "verification": "ledger-calculator-y-yuuka-keisan",
+      "commitment_hash": "e276161a83fa106d866b881596bda6905e480b7b56aca2230f55289abc876a44"
+    },
+    {
+      "range": [
+        598000001,
+        599000000
+      ],
+      "max_n": 598230631,
+      "max_steps": 810,
+      "verification": "ledger-calculator-y-yuuka-keisan",
+      "commitment_hash": "8a82afc1c03f92f7d84b26bc29f1d34449a6c7a53506c5f45f564bb7ba131ba4"
+    },
+    {
+      "range": [
+        599000001,
+        600000000
+      ],
+      "max_n": 599026833,
+      "max_steps": 779,
+      "verification": "ledger-calculator-y-yuuka-keisan",
+      "commitment_hash": "976de019a69ec33abe081ff4af0ce6aa41a3418142e67b23f756f42112c01d26"
+    },
+    {
+      "range": [
+        600000001,
+        601000000
+      ],
+      "max_n": 600384057,
+      "max_steps": 810,
+      "verification": "ledger-calculator-y-yuuka-keisan",
+      "commitment_hash": "c15a1bfbf8378c6868b71a645ed97cbd4310f68557aac066fbd3f1a6260eeac1"
+    },
+    {
+      "range": [
+        601000001,
+        602000000
+      ],
+      "max_n": 601153499,
+      "max_steps": 686,
+      "verification": "ledger-calculator-y-yuuka-keisan",
+      "commitment_hash": "32a29c9eac61ee00b97321e72c33c65a333c0f6e230323763d3a6470137e09d8"
+    },
+    {
+      "range": [
+        602000001,
+        603000000
+      ],
+      "max_n": 602035537,
+      "max_steps": 766,
+      "verification": "ledger-calculator-y-yuuka-keisan",
+      "commitment_hash": "adcb6a6099728166906a63d30c95bd56043254407cca3d8ee9bc2fcf9e3b07c3"
+    },
+    {
+      "range": [
+        603000001,
+        604000000
+      ],
+      "max_n": 603776491,
+      "max_steps": 748,
+      "verification": "ledger-yuuka-verify-yuuka-keisan",
+      "commitment_hash": "addf7655e9afa80a376c0ef4aebeebaf0181abd7a6ede375a383ac76a929f285"
+    },
+    {
+      "range": [
+        604000001,
+        605000000
+      ],
+      "max_n": 604237057,
+      "max_steps": 960,
+      "verification": "ledger-yuuka-verify-yuuka-keisan",
+      "commitment_hash": "bae7fa1a2eef20b931e50957f74806c93e64e73c4dc33c3d70811fe8e1063f66"
+    },
+    {
+      "range": [
+        605000001,
+        606000000
+      ],
+      "max_n": 605051899,
+      "max_steps": 717,
+      "verification": "ledger-yuuka-verify-yuuka-keisan",
+      "commitment_hash": "df4cd7af78983e06914a8de83fcc834f39a6eddb4fe9913c93bb9cc17e569f15"
+    },
+    {
+      "range": [
+        606000001,
+        607000000
+      ],
+      "max_n": 606903593,
+      "max_steps": 792,
+      "verification": "ledger-yuuka-verify-yuuka-keisan",
+      "commitment_hash": "8344cf363b0e739e0516a8e8d86bfb8e10dee9641b224fde0fa491ec6cf49921"
+    },
+    {
+      "range": [
+        607000001,
+        608000000
+      ],
+      "max_n": 607428729,
+      "max_steps": 792,
+      "verification": "ledger-yuuka-verify-yuuka-keisan",
+      "commitment_hash": "372babed4371e766bd23336407c5fa0ad8b163fa2fe162861761c6c2958b6e76"
+    },
+    {
+      "range": [
+        608000001,
+        609000000
+      ],
+      "max_n": 608575259,
+      "max_steps": 779,
+      "verification": "ledger-yuuka-verify-yuuka-keisan",
+      "commitment_hash": "304fe55c5b6870523b6e9ff7d560b1988a9ae69626ec75265569dc5721baf317"
+    },
+    {
+      "range": [
+        609000001,
+        610000000
+      ],
+      "max_n": 609319905,
+      "max_steps": 717,
+      "verification": "ledger-yuuka-verify-yuuka-keisan",
+      "commitment_hash": "ccdcf6e646c0a6b8e77a21aab9f520ba48ddb93fc7b44814b1a50eee1c3627f1"
+    },
+    {
+      "range": [
+        610000001,
+        611000000
+      ],
+      "max_n": 610127593,
+      "max_steps": 748,
+      "verification": "ledger-yuuka-verify-yuuka-keisan",
+      "commitment_hash": "2c75fad1ba492984aa140b2fecf2fbf71f6bb74a7f8d8a7aca2aeb7c78c5774a"
+    },
+    {
+      "range": [
+        611000001,
+        612000000
+      ],
+      "max_n": 611703087,
+      "max_steps": 810,
+      "verification": "ledger-yuuka-verify-yuuka-keisan",
+      "commitment_hash": "4e427fbdb993d763d042d31ee729068a02bdc1086d9de7349625514506e1b33e"
+    },
+    {
+      "range": [
+        612000001,
+        613000000
+      ],
+      "max_n": 612397401,
+      "max_steps": 823,
+      "verification": "ledger-yuuka-verify-yuuka-keisan",
+      "commitment_hash": "460c567425aac7a4a5cd51a60554a4a4c48ad1f11af19ffd0169cff338b2c53b"
+    },
+    {
+      "range": [
+        613000001,
+        614000000
+      ],
+      "max_n": 613066382,
+      "max_steps": 686,
+      "verification": "ledger-yuuka-verify-yuuka-keisan",
+      "commitment_hash": "6ae0e6e350a871855b1b8201d1d5838fbaaf667c45e9a7d71f2befde12a43f11"
+    },
+    {
+      "range": [
+        614000001,
+        615000000
+      ],
+      "max_n": 614665628,
+      "max_steps": 748,
+      "verification": "ledger-yuuka-verify-yuuka-keisan",
+      "commitment_hash": "29a0e1dae8256918cee37cce88eb2bddd23a7cc7258cebd2425b13f73e198c69"
+    },
+    {
+      "range": [
+        615000001,
+        616000000
+      ],
+      "max_n": 615892905,
+      "max_steps": 854,
+      "verification": "ledger-yuuka-verify-yuuka-keisan",
+      "commitment_hash": "bafcbeb65e08a360899a353093889ed7d9d6217cc271909f434c239ca324218e"
+    },
+    {
+      "range": [
+        616000001,
+        617000000
+      ],
+      "max_n": 616378190,
+      "max_steps": 730,
+      "verification": "ledger-yuuka-verify-yuuka-keisan",
+      "commitment_hash": "e6b22efa31631a2f43a50e1fb43419a0075de7d611a576669c29de65e4af9d65"
+    },
+    {
+      "range": [
+        617000001,
+        618000000
+      ],
+      "max_n": 617545499,
+      "max_steps": 730,
+      "verification": "ledger-yuuka-verify-yuuka-keisan",
+      "commitment_hash": "a7e2aa619b7e05d98a587c879557b03f1a09e3bcee7d4904346b1e4a6f8b4174"
+    },
+    {
+      "range": [
+        618000001,
+        619000000
+      ],
+      "max_n": 618165929,
+      "max_steps": 761,
+      "verification": "ledger-yuuka-verify-yuuka-keisan",
+      "commitment_hash": "b1df84ce38c76ef85436e01c4e1f9a2558c3f219e5ddf9d54dd774c9a2489cb6"
+    },
+    {
+      "range": [
+        619000001,
+        620000000
+      ],
+      "max_n": 619086555,
+      "max_steps": 823,
+      "verification": "ledger-yuuka-verify-yuuka-keisan",
+      "commitment_hash": "6c53c5e72ceea7dcf2ace50eb7bb60736047f738d1282e187339b6f865e804cc"
+    },
+    {
+      "range": [
+        620000001,
+        621000000
+      ],
+      "max_n": 620752511,
+      "max_steps": 792,
+      "verification": "ledger-yuuka-verify-yuuka-keisan",
+      "commitment_hash": "bf121c215573152a80899335ac238994202cb8d17ffab6a3c8cd07ceae05d2c8"
+    },
+    {
+      "range": [
+        621000001,
+        622000000
+      ],
+      "max_n": 621714540,
+      "max_steps": 792,
+      "verification": "ledger-yuuka-verify-yuuka-keisan",
+      "commitment_hash": "6696a66f721596849f21dafded73d91d6e39dbe47e00a6615b926a341e332640"
+    },
+    {
+      "range": [
+        622000001,
+        623000000
+      ],
+      "max_n": 622912594,
+      "max_steps": 717,
+      "verification": "ledger-yuuka-verify-yuuka-keisan",
+      "commitment_hash": "136d1a3276915c3b1bda919ef10333b75a4dc9b05b45b426e11fcce65443a230"
+    },
+    {
+      "range": [
+        623000001,
+        624000000
+      ],
+      "max_n": 623409118,
+      "max_steps": 730,
+      "verification": "ledger-yuuka-verify-yuuka-keisan",
+      "commitment_hash": "4c82f88772e578bb5fb206033e9f923d7657cb219021e8dc8ebd0525e1206bf7"
+    },
+    {
+      "range": [
+        624000001,
+        625000000
+      ],
+      "max_n": 624116379,
+      "max_steps": 730,
+      "verification": "ledger-yuuka-verify-yuuka-keisan",
+      "commitment_hash": "c23761a47d7b3d2e1efece7813059d86ae92711beab98181e32859e5d128845c"
+    },
+    {
+      "range": [
+        625000001,
+        626000000
+      ],
+      "max_n": 625157099,
+      "max_steps": 717,
+      "verification": "ledger-yuuka-verify-yuuka-keisan",
+      "commitment_hash": "3fa2509e004cac42ef178fb17aa8c43962246f4c90e1febe5576346f3bad86bf"
+    },
+    {
+      "range": [
+        626000001,
+        627000000
+      ],
+      "max_n": 626443979,
+      "max_steps": 761,
+      "verification": "ledger-yuuka-verify-yuuka-keisan",
+      "commitment_hash": "a5741b013a8e74a0a3dce5ad7047603dd868ed32053f5b9ee615b253fa3410aa"
+    },
+    {
+      "range": [
+        627000001,
+        628000000
+      ],
+      "max_n": 627909052,
+      "max_steps": 898,
+      "verification": "ledger-yuuka-verify-yuuka-keisan",
+      "commitment_hash": "72cf7d301829a60b81c6af4ef962dc1084a738bd1b2327c6fe3df888c4edd8e0"
+    },
+    {
+      "range": [
+        628000001,
+        629000000
+      ],
+      "max_n": 628700443,
+      "max_steps": 792,
+      "verification": "ledger-yuuka-verify-yuuka-keisan",
+      "commitment_hash": "dc032e4309d582e65f85101df146523cc44af68c33d096e7c384801f3b011d65"
+    },
+    {
+      "range": [
+        629000001,
+        630000000
+      ],
+      "max_n": 629925654,
+      "max_steps": 730,
+      "verification": "ledger-yuuka-verify-yuuka-keisan",
+      "commitment_hash": "f5d475982a22a015e95ace862beb4314003606602116d3777afa8287993ec191"
+    },
+    {
+      "range": [
+        630000001,
+        631000000
+      ],
+      "max_n": 630304363,
+      "max_steps": 761,
+      "verification": "ledger-yuuka-verify-yuuka-keisan",
+      "commitment_hash": "61c3f96575eea139897fe3ca84fd57f31b5e61e78e666deb8531f246e3973a1d"
+    },
+    {
+      "range": [
+        631000001,
+        632000000
+      ],
+      "max_n": 631914456,
+      "max_steps": 699,
+      "verification": "ledger-yuuka-verify-yuuka-keisan",
+      "commitment_hash": "29fee859b7d679e13313beac996ff6e4d40add52d672189f84ca6e44f1146a5c"
+    },
+    {
+      "range": [
+        632000001,
+        633000000
+      ],
+      "max_n": 632813134,
+      "max_steps": 792,
+      "verification": "ledger-yuuka-verify-yuuka-keisan",
+      "commitment_hash": "4788018523b8c4cabb3f370aa71ecd8f38aef946991c62a5c2d26f1a6d9ed7a7"
+    },
+    {
+      "range": [
+        633000001,
+        634000000
+      ],
+      "max_n": 633016167,
+      "max_steps": 699,
+      "verification": "ledger-yuuka-verify-yuuka-keisan",
+      "commitment_hash": "f7e66201b164222511bb5963834d81cb0886a94d530f75f35f25b105c789d25a"
+    },
+    {
+      "range": [
+        634000001,
+        635000000
+      ],
+      "max_n": 634243196,
+      "max_steps": 779,
+      "verification": "ledger-yuuka-verify-yuuka-keisan",
+      "commitment_hash": "446b407f65a434c6945871c7c69459762050f539943228e1baae310823cde947"
+    },
+    {
+      "range": [
+        635000001,
+        636000000
+      ],
+      "max_n": 635671495,
+      "max_steps": 743,
+      "verification": "ledger-yuuka-verify-yuuka-keisan",
+      "commitment_hash": "8ffda41f48c5000b68d8703da7f602ce85cd271e8184d08c2259aaf79a1627f9"
+    },
+    {
+      "range": [
+        636000001,
+        637000000
+      ],
+      "max_n": 636475787,
+      "max_steps": 867,
+      "verification": "ledger-yuuka-verify-yuuka-keisan",
+      "commitment_hash": "255ddb56c29f26b0bef5f5422a73e296e17f48a3b068b807375b351ca384c2c0"
+    },
+    {
+      "range": [
+        637000001,
+        638000000
+      ],
+      "max_n": 637277970,
+      "max_steps": 761,
+      "verification": "ledger-yuuka-verify-yuuka-keisan",
+      "commitment_hash": "4a91456b3a68adb417efed9096c0cf08524e298836b692149c0e837ac87921bf"
+    },
+    {
+      "range": [
+        638000001,
+        639000000
+      ],
+      "max_n": 638623687,
+      "max_steps": 792,
+      "verification": "ledger-yuuka-verify-yuuka-keisan",
+      "commitment_hash": "6592b1fd629a23cf58b765112dd2cc0ecc842c585c6f792d067d4a8c768cde0a"
+    },
+    {
+      "range": [
+        639000001,
+        640000000
+      ],
+      "max_n": 639199710,
+      "max_steps": 805,
+      "verification": "ledger-yuuka-verify-yuuka-keisan",
+      "commitment_hash": "d7e81f9ec990482165f0a2bfd0cd69558acd33c5511ed0cd5a42dbb4ef049824"
+    },
+    {
+      "range": [
+        640000001,
+        641000000
+      ],
+      "max_n": 640275643,
+      "max_steps": 805,
+      "verification": "ledger-yuuka-verify-yuuka-keisan",
+      "commitment_hash": "70c65155d4c04ab72dc6ca4c9fcf08205c9091e8095b3e1cb81bcc7293533315"
+    },
+    {
+      "range": [
+        641000001,
+        642000000
+      ],
+      "max_n": 641132783,
+      "max_steps": 792,
+      "verification": "ledger-yuuka-verify-yuuka-keisan",
+      "commitment_hash": "05669eb9e8f05f2a39397707f6a1fbfd356cd4f1345228d316f72a028db192d6"
+    },
+    {
+      "range": [
+        642000001,
+        643000000
+      ],
+      "max_n": 642272126,
+      "max_steps": 712,
+      "verification": "ledger-yuuka-verify-yuuka-keisan",
+      "commitment_hash": "18fe5bc7b9821148f106ff19b16656368c385c5cf8a1e5f30d75c82a56d33af4"
+    },
+    {
+      "range": [
+        643000001,
+        644000000
+      ],
+      "max_n": 643281147,
+      "max_steps": 743,
+      "verification": "ledger-yuuka-verify-yuuka-keisan",
+      "commitment_hash": "b77dc4a9a73b81f3b3fd38ee11d37db50f69620ece792b89a8fad725095b92d2"
+    },
+    {
+      "range": [
+        644000001,
+        645000000
+      ],
+      "max_n": 644034303,
+      "max_steps": 836,
+      "verification": "ledger-yuuka-verify-yuuka-keisan",
+      "commitment_hash": "222a6eca457ff68048f7f4302e5c3c97939671a1fdc0603a760257b6db2b071f"
+    },
+    {
+      "range": [
+        645000001,
+        646000000
+      ],
+      "max_n": 645247294,
+      "max_steps": 942,
+      "verification": "ledger-yuuka-verify-yuuka-keisan",
+      "commitment_hash": "42017e08d956b3f0263ec36ba286a50d47721f0096c96098d35dbc7e731f2608"
+    },
+    {
+      "range": [
+        646000001,
+        647000000
+      ],
+      "max_n": 646955119,
+      "max_steps": 761,
+      "verification": "ledger-yuuka-verify-yuuka-keisan",
+      "commitment_hash": "5bfad5e3182d73a1f714ba6e471a785aac59e2a32ba0b227428dd30a497dc850"
+    },
+    {
+      "range": [
+        647000001,
+        648000000
+      ],
+      "max_n": 647336603,
+      "max_steps": 761,
+      "verification": "ledger-yuuka-verify-yuuka-keisan",
+      "commitment_hash": "e1eba5935cf869ecb65f95c48d606a30d850da18410ed8b51f15df8758c641df"
+    },
+    {
+      "range": [
+        648000001,
+        649000000
+      ],
+      "max_n": 648107569,
+      "max_steps": 730,
+      "verification": "ledger-yuuka-verify-yuuka-keisan",
+      "commitment_hash": "4770b697618f18c1625d1f9c3a94d51ab9727300e976501b44125ec3c8b18cc2"
+    },
+    {
+      "range": [
+        649000001,
+        650000000
+      ],
+      "max_n": 649737185,
+      "max_steps": 761,
+      "verification": "ledger-yuuka-verify-yuuka-keisan",
+      "commitment_hash": "d66e4210a7c06763f614e12b4a2bbac7b3ba8726f9f8b7010c505e8a00bd7e3e"
+    },
+    {
+      "range": [
+        650000001,
+        651000000
+      ],
+      "max_n": 650183593,
+      "max_steps": 730,
+      "verification": "ledger-yuuka-verify-yuuka-keisan",
+      "commitment_hash": "88a0e2967be6f1602171d06bcaa40c399ef18069a56495962aee204e8652ba29"
+    },
+    {
+      "range": [
+        651000001,
+        652000000
+      ],
+      "max_n": 651176987,
+      "max_steps": 774,
+      "verification": "ledger-yuuka-keisan-yuuka-verify",
+      "commitment_hash": "5522df6591ffe58a9a6bd3c55993c735cff76f4b061de9742c5c56d159b98a18"
+    },
+    {
+      "range": [
+        652000001,
+        653000000
+      ],
+      "max_n": 652057627,
+      "max_steps": 712,
+      "verification": "ledger-yuuka-keisan-yuuka-verify",
+      "commitment_hash": "6d22cac0427c965ce17c40da9c6c96ea1a21a8fff60dd86cf7341c261e7fb643"
+    },
+    {
+      "range": [
+        653000001,
+        654000000
+      ],
+      "max_n": 653961490,
+      "max_steps": 805,
+      "verification": "ledger-yuuka-keisan-yuuka-verify",
+      "commitment_hash": "401f0ca0c391ed9399fe27553dda1187c3aafe5a2584a770bad9fc1ad0db8a3d"
+    },
+    {
+      "range": [
+        654000001,
+        655000000
+      ],
+      "max_n": 654648347,
+      "max_steps": 761,
+      "verification": "ledger-yuuka-keisan-yuuka-verify",
+      "commitment_hash": "6dda5329edb4c2c40b11ef5f6a7675663e84476497fde9d98aa8c3dbf70062ce"
+    },
+    {
+      "range": [
+        655000001,
+        656000000
+      ],
+      "max_n": 655364430,
+      "max_steps": 699,
+      "verification": "ledger-yuuka-keisan-yuuka-verify",
+      "commitment_hash": "942535d21879778fd560416b0937dc9b4040c091a147bd7dde83f928e9a914e6"
+    },
+    {
+      "range": [
+        656000001,
+        657000000
+      ],
+      "max_n": 656055295,
+      "max_steps": 849,
+      "verification": "ledger-yuuka-keisan-yuuka-verify",
+      "commitment_hash": "c5f1baec9e2faeb5f0e351bd4b66467ebfe74078861a5951aa1973879a9f6fe3"
+    },
+    {
+      "range": [
+        657000001,
+        658000000
+      ],
+      "max_n": 657694235,
+      "max_steps": 836,
+      "verification": "ledger-yuuka-keisan-yuuka-verify",
+      "commitment_hash": "96a9b9e93642079661be149a50f517b849a64cb4ef785b066502edcff7bc63fd"
+    },
+    {
+      "range": [
+        658000001,
+        659000000
+      ],
+      "max_n": 658601714,
+      "max_steps": 730,
+      "verification": "ledger-yuuka-keisan-yuuka-verify",
+      "commitment_hash": "42d0e44a649abeb3710a1087b5c673af66c94a98e4a9ef3af7ca1c789a983892"
+    },
+    {
+      "range": [
+        659000001,
+        660000000
+      ],
+      "max_n": 659180527,
+      "max_steps": 823,
+      "verification": "ledger-yuuka-keisan-yuuka-verify",
+      "commitment_hash": "9b13335f4602bd488c38ac7fc703fa18c0b1d03153ab9608fba40ba45e5405af"
+    },
+    {
+      "range": [
+        660000001,
+        661000000
+      ],
+      "max_n": 660347679,
+      "max_steps": 743,
+      "verification": "ledger-yuuka-keisan-yuuka-verify",
+      "commitment_hash": "59ee40c88065357f2950efaf52ba50aca2ab4579cc4817a04a5b940a4aafd718"
+    },
+    {
+      "range": [
+        661000001,
+        662000000
+      ],
+      "max_n": 661104636,
+      "max_steps": 805,
+      "verification": "ledger-yuuka-keisan-yuuka-verify",
+      "commitment_hash": "a9bbb0192eee19086a4efc0095c836f227086e39ddb905a26b63a8ac9c783060"
+    },
+    {
+      "range": [
+        662000001,
+        663000000
+      ],
+      "max_n": 662222236,
+      "max_steps": 743,
+      "verification": "ledger-yuuka-keisan-yuuka-verify",
+      "commitment_hash": "9f278bfc0145e9b7ad8881b0a9066aca9d788ffdf71bddd5df21339e5c435f79"
+    },
+    {
+      "range": [
+        663000001,
+        664000000
+      ],
+      "max_n": 663625383,
+      "max_steps": 743,
+      "verification": "ledger-yuuka-keisan-yuuka-verify",
+      "commitment_hash": "48630e3b0427e281bc9b93124090d30cc97b28818372696df1528272105f10c5"
+    },
+    {
+      "range": [
+        664000001,
+        665000000
+      ],
+      "max_n": 664523711,
+      "max_steps": 805,
+      "verification": "ledger-yuuka-keisan-yuuka-verify",
+      "commitment_hash": "6c8650e781485314af2b0a30ef17bb71bb350ebfc14d7d6148b362c184016fa3"
+    },
+    {
+      "range": [
+        665000001,
+        666000000
+      ],
+      "max_n": 665720578,
+      "max_steps": 712,
+      "verification": "ledger-yuuka-keisan-yuuka-verify",
+      "commitment_hash": "b48e805b461bb527c5fafcb1778219399239c364185a7e7f5a1a6b49329dba7f"
+    },
+    {
+      "range": [
+        666000001,
+        667000000
+      ],
+      "max_n": 666582811,
+      "max_steps": 818,
+      "verification": "ledger-yuuka-keisan-yuuka-verify",
+      "commitment_hash": "14aac861ebaf84734a722de74bd51893c6b55d5ff97d68619d6767ada280075e"
+    },
+    {
+      "range": [
+        667000001,
+        668000000
+      ],
+      "max_n": 667292999,
+      "max_steps": 712,
+      "verification": "ledger-yuuka-keisan-yuuka-verify",
+      "commitment_hash": "391c20885e27c3d56bff4202727d8b05342b7d241a4e4a8a9d5c2cdca3c74a1f"
+    },
+    {
+      "range": [
+        668000001,
+        669000000
+      ],
+      "max_n": 668173902,
+      "max_steps": 792,
+      "verification": "ledger-yuuka-keisan-yuuka-verify",
+      "commitment_hash": "6ffba58167dcd90fbcb2c57008e758de8814ec33c90a1fa5bc8f7dfaff0c4dc0"
+    }
+  ],
+  "overall": {
+    "range": [
+      1,
+      669000000
+    ],
+    "max_n": 537099606,
+    "max_steps": 965
+  },
+  "trust_stage": {
+    "full_verification_consecutive_matches": 3,
+    "sampling_verification_consecutive_matches": 109,
+    "solo_full_verification_matches": 24
+  }
+}
